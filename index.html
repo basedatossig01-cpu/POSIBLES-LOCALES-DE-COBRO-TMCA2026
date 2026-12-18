@@ -52,13 +52,22 @@
     #map.sin-etiquetas .lbl-wu { display: none; }
 
     .btn-flotante { position: absolute; right: 10px; z-index: 1000; background: white; border: none; border-radius: 8px; padding: 8px 10px; box-shadow: 0 2px 8px rgba(0,0,0,.35); font-weight: bold; font-size: 12px; cursor: pointer; white-space: nowrap; }
-    .b1 { bottom: 18px; } .b2 { bottom: 58px; } .b3 { bottom: 98px; } .b4 { bottom: 138px; }
+    .b1 { bottom: 18px; } .b2 { bottom: 58px; } .b3 { bottom: 98px; } .b4 { bottom: 138px; } .b5 { bottom: 178px; }
     .btn-flotante.inactivo { background: #eee; color: #666; }
 
     .offline-box { margin-top: 12px; padding: 10px; border-radius: 10px; background: #eef8f5; border-left: 4px solid #00897b; }
     .offline-box button { width: 100%; border: none; border-radius: 8px; padding: 10px; font-weight: bold; cursor: pointer; margin-top: 6px; }
     .b-off { background: #00897b; color: white; }
     .b-off-borrar { background: #eee; color: #8e0000; }
+    .off-titulo { margin-top: 12px; font-weight: bold; }
+    .off-lista { margin-top: 4px; background: white; border-radius: 8px; }
+    .off-item { display: flex; align-items: center; gap: 6px; padding: 8px; border-bottom: 1px solid #e3ece9; }
+    .off-item:last-child { border-bottom: none; }
+    .off-item.actual { background: #e0f2f1; }
+    .off-item .off-info { flex: 1; min-width: 0; cursor: pointer; line-height: 1.3; }
+    .off-item small { color: #555; }
+    .off-item .off-tacho { flex: none; width: 38px; height: 38px; border: none; border-radius: 8px; background: #fdecea; font-size: 18px; cursor: pointer; margin: 0; padding: 0; }
+    .off-vacio { padding: 8px; color: #666; font-style: italic; }
     .barra-fondo { height: 8px; background: #ddd; border-radius: 99px; overflow: hidden; margin-top: 6px; display: none; }
     .barra { height: 100%; width: 0; background: #00897b; }
 
@@ -71,7 +80,7 @@
       .btn-panel { top: 62px; }
       .panel { top: 106px; width: calc(100% - 24px); max-height: 52vh; font-size: 12px; }
       .btn-flotante { padding: 7px 9px; font-size: 11px; right: 8px; }
-      .b2 { bottom: 54px; } .b3 { bottom: 90px; } .b4 { bottom: 126px; }
+      .b2 { bottom: 54px; } .b3 { bottom: 90px; } .b4 { bottom: 126px; } .b5 { bottom: 162px; }
       .popup-card { min-width: 220px; max-width: 270px; }
     }
   </style>
@@ -92,18 +101,21 @@
   </div>
   <div id="listaWU" class="lista-wu"></div>
 
-  <div class="offline-box">
+  <div class="offline-box" id="offBox">
     <b>📥 Sin conexión</b>
     <div id="offEstado" style="margin-top:4px">Guardá este local antes de salir, mientras tengas internet.</div>
     <div class="barra-fondo" id="offBarraFondo"><div class="barra" id="offBarra"></div></div>
     <button class="b-off" id="btnOff" onclick="guardarLocalOffline()">Guardar este local sin conexión</button>
-    <button class="b-off-borrar" onclick="borrarLocalOffline()">Eliminar el guardado de este local</button>
+    <div class="off-titulo">Locales guardados en este celular</div>
+    <div id="offLista" class="off-lista"></div>
+    <button class="b-off-borrar" id="btnBorrarTodo" onclick="borrarTodoOffline()">🗑️ Borrar todos los guardados</button>
   </div>
 </div>
 
 <button class="btn-flotante b1" onclick="centrarMiUbicacion()">📍 Ubicación</button>
 <button class="btn-flotante b2" onclick="verLocalCompleto()">🏠 Ver local</button>
 <button class="btn-flotante b3" id="btnEtiquetas" onclick="toggleEtiquetas()">🏷️ Etiquetas</button>
+<button class="btn-flotante b5" onclick="verGuardados()">📥 Guardados</button>
 <button class="btn-flotante b4" id="btnAnillos" onclick="toggleAnillos()">◎ Distancias</button>
 
 <div id="aviso" class="aviso"></div>
@@ -236,6 +248,11 @@
 
     const pedido = (params.get("local") || params.get("codigo") || location.hash.slice(1) || "").toUpperCase();
     let idx = entregas.findIndex(o => o.codigo === pedido || o.letras.toUpperCase().split(/\s*,\s*/).includes(pedido));
+    if (idx < 0) {
+      // Sin local en el link: abrir el último local guardado en este celular
+      const g = guardados(), ult = Object.keys(g).sort((a, b) => g[b].fecha.localeCompare(g[a].fecha))[0];
+      if (ult) idx = entregas.findIndex(o => o.codigo === ult);
+    }
     elegirLocal(idx >= 0 ? idx : 0);
     sel.addEventListener("change", () => elegirLocal(Number(sel.value)));
     actualizarBotonesRadio();
@@ -366,6 +383,10 @@
     });
   }
 
+  function verGuardados() {
+    document.getElementById("panel").classList.add("panel-visible");
+    document.getElementById("offBox").scrollIntoView({ behavior: "smooth", block: "start" });
+  }
   function togglePanel() { document.getElementById("panel").classList.toggle("panel-visible"); }
 
   // ---------------- ETIQUETAS / ANILLOS ----------------
@@ -416,11 +437,28 @@
   const setGuardados = g => { try { localStorage.setItem(OFF_KEY, JSON.stringify(g)); } catch (e) {} };
 
   function actualizarEstadoOffline() {
-    if (!actual) return;
-    const g = guardados()[actual.codigo];
-    document.getElementById("offEstado").innerHTML = g
-      ? `✅ Guardado el ${new Date(g.fecha).toLocaleString("es-PY")} (${g.tiles} imágenes, zoom hasta ${g.zmax}).`
+    const g = guardados();
+    const lista = Object.keys(g).sort((a, b) => g[b].fecha.localeCompare(g[a].fecha));
+    const esteGuardado = actual && g[actual.codigo];
+    document.getElementById("offEstado").innerHTML = esteGuardado
+      ? `✅ Este local ya está guardado (${new Date(g[actual.codigo].fecha).toLocaleString("es-PY")}).`
       : "Guardá este local antes de salir, mientras tengas internet.";
+    document.getElementById("btnOff").textContent = esteGuardado ? "Volver a guardar este local" : "Guardar este local sin conexión";
+    document.getElementById("btnBorrarTodo").style.display = lista.length ? "" : "none";
+    document.getElementById("offLista").innerHTML = lista.length ? lista.map(cod => {
+      const o = entregas.find(x => x.codigo === cod) || {};
+      const it = g[cod];
+      return `<div class="off-item${actual && actual.codigo === cod ? " actual" : ""}">
+        <div class="off-info" data-cod="${esc(cod)}"><b>${esc(o.letras || cod)} · ${esc(o.distrito || it.distrito || "")}</b><br>
+          <small>${esc(o.local || it.local || "")} · ${new Date(it.fecha).toLocaleDateString("es-PY")}</small></div>
+        <button class="off-tacho" data-cod="${esc(cod)}" title="Borrar" aria-label="Borrar ${esc(o.local || cod)}">🗑️</button>
+      </div>`;
+    }).join("") : `<div class="off-vacio">Todavía no guardaste ningún local.</div>`;
+    document.querySelectorAll("#offLista .off-info").forEach(el => el.onclick = () => {
+      const i = entregas.findIndex(x => x.codigo === el.dataset.cod);
+      if (i >= 0) elegirLocal(i);
+    });
+    document.querySelectorAll("#offLista .off-tacho").forEach(el => el.onclick = () => borrarLocalOffline(el.dataset.cod));
   }
 
   const lon2x = (lon, z) => Math.floor((lon + 180) / 360 * 2 ** z);
@@ -494,22 +532,34 @@
       return;
     }
     const g = guardados();
-    g[actual.codigo] = { fecha: new Date().toISOString(), tiles: urls.length, zmax, cache: nombreCache };
+    g[actual.codigo] = { fecha: new Date().toISOString(), tiles: urls.length, zmax, cache: nombreCache, local: actual.local, distrito: actual.distrito };
     setGuardados(g);
     barra.style.background = "#00897b";
     actualizarEstadoOffline();
     aviso("✅ Local guardado para usar sin conexión.");
   }
 
-  async function borrarLocalOffline() {
-    if (!actual) return;
-    const g = guardados(), item = g[actual.codigo];
-    if (!item) { aviso("Este local no está guardado."); return; }
-    await caches.delete(item.cache);
-    delete g[actual.codigo]; setGuardados(g);
+  async function borrarLocalOffline(cod) {
+    const g = guardados(), item = g[cod];
+    if (!item) return;
+    const o = entregas.find(x => x.codigo === cod) || {};
+    if (!confirm(`¿Borrar el local guardado ${o.letras || cod} · ${o.local || item.local || ""}?`)) return;
+    await caches.delete(item.cache).catch(() => {});
+    delete g[cod]; setGuardados(g);
     document.getElementById("offBarraFondo").style.display = "none";
     actualizarEstadoOffline();
-    aviso("Se eliminó el guardado de este local.");
+    aviso("Se borró el local guardado.");
+  }
+
+  async function borrarTodoOffline() {
+    const g = guardados(), cods = Object.keys(g);
+    if (!cods.length) return;
+    if (!confirm(`¿Borrar los ${cods.length} locales guardados en este celular?`)) return;
+    for (const c of cods) await caches.delete(g[c].cache).catch(() => {});
+    setGuardados({});
+    document.getElementById("offBarraFondo").style.display = "none";
+    actualizarEstadoOffline();
+    aviso("Se borraron todos los locales guardados.");
   }
 </script>
 </body>
