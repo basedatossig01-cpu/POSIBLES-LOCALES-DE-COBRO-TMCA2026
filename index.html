@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <title>Locales de cobro TMCA 2026 - PROEZA</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"></script>
+  <style>
+    html, body { height: 100%; margin: 0; font-family: Arial, sans-serif; }
+    #map { height: 100%; width: 100%; background: #1d2a1f; }
+
+    .logo-proeza { position: absolute; top: 12px; right: 12px; z-index: 1000; width: 92px; background: white; padding: 6px; border-radius: 10px; box-shadow: 0 2px 8px rgba(0,0,0,.35); }
+
+    .barra-local { position: absolute; top: 12px; left: 56px; right: 118px; z-index: 1100; display: flex; gap: 6px; }
+    .barra-local select { flex: 1; min-width: 0; height: 42px; border: none; border-radius: 8px; padding: 0 10px; font-size: 14px; font-weight: bold; box-shadow: 0 2px 8px rgba(0,0,0,.35); background: white; color: #111; }
+
+    .btn-panel { position: absolute; top: 64px; left: 12px; z-index: 1100; background: white; border: none; border-radius: 8px; padding: 9px 12px; font-weight: bold; box-shadow: 0 2px 8px rgba(0,0,0,.35); cursor: pointer; }
+
+    .panel { display: none; position: absolute; top: 110px; left: 12px; z-index: 1000; background: white; padding: 14px; border-radius: 12px; box-shadow: 0 3px 12px rgba(0,0,0,.35); width: 360px; max-width: calc(100% - 30px); max-height: calc(100% - 190px); overflow-y: auto; font-size: 13px; box-sizing: border-box; }
+    .panel.panel-visible { display: block; }
+    .panel h3 { margin: 0 0 4px 0; font-size: 18px; color: #1b5e20; }
+    .ficha div { margin-bottom: 2px; }
+    .alerta { margin-top: 8px; padding: 8px; background: #fff3c4; border-left: 4px solid #f2a900; border-radius: 6px; font-weight: bold; }
+    .radio-sel { display: flex; gap: 6px; align-items: center; margin-top: 10px; flex-wrap: wrap; }
+    .radio-sel button { border: none; border-radius: 7px; padding: 7px 10px; font-weight: bold; cursor: pointer; background: #eee; color: #333; }
+    .radio-sel button.activo { background: #1b5e20; color: white; }
+
+    .lista-wu { margin-top: 10px; border-top: 1px solid #ddd; }
+    .item-wu { padding: 8px 4px; border-bottom: 1px solid #eee; cursor: pointer; display: grid; grid-template-columns: 30px 1fr; gap: 2px 8px; line-height: 1.3; }
+    .item-wu:hover { background: #f4f4f4; }
+    .num { grid-row: span 2; width: 26px; height: 26px; border-radius: 50%; background: #fdd835; color: #111; font-weight: bold; display: flex; align-items: center; justify-content: center; border: 2px solid #333; font-size: 12px; }
+    .item-wu small { color: #555; }
+
+    .chip { display: inline-block; padding: 2px 8px; border-radius: 12px; font-size: 12px; font-weight: bold; margin-left: 4px; }
+    .c-lado { background: #1b5e20; color: white; }
+    .c-cerca { background: #c8e6c9; color: #1b5e20; }
+    .c-km { background: #e3f2fd; color: #0d47a1; }
+    .c-lejos { background: #ffccbc; color: #8e2400; }
+
+    .popup-card { min-width: 250px; max-width: 320px; color: #111; font-size: 14px; line-height: 1.5; }
+    .popup-card h3 { margin: 6px 0 8px 0; font-size: 17px; line-height: 1.2; text-transform: uppercase; border-bottom: 1px solid #ddd; padding-bottom: 6px; }
+    .badge { display: inline-block; padding: 3px 10px; border-radius: 14px; font-weight: bold; font-size: 12px; }
+    .b-wu { background: #fdd835; color: #111; }
+    .b-ent { background: #1b5e20; color: white; }
+    .distancia-box { margin-top: 8px; padding: 8px; background: #f1f8ff; border-left: 4px solid #1a73e8; border-radius: 6px; font-size: 13px; line-height: 1.35; }
+
+    .lbl-wu { background: rgba(255,255,255,.93); border: 1px solid #555; border-radius: 4px; padding: 1px 4px; font-size: 11px; font-weight: bold; color: #111; white-space: nowrap; }
+    .lbl-anillo { background: transparent; border: none; box-shadow: none; color: white; font-weight: bold; font-size: 12px; text-shadow: 0 0 3px #000, 0 0 3px #000; }
+    .lbl-anillo::before { display: none; }
+    #map.sin-etiquetas .lbl-wu { display: none; }
+
+    .btn-flotante { position: absolute; right: 10px; z-index: 1000; background: white; border: none; border-radius: 8px; padding: 8px 10px; box-shadow: 0 2px 8px rgba(0,0,0,.35); font-weight: bold; font-size: 12px; cursor: pointer; white-space: nowrap; }
+    .b1 { bottom: 18px; } .b2 { bottom: 58px; } .b3 { bottom: 98px; } .b4 { bottom: 138px; }
+    .btn-flotante.inactivo { background: #eee; color: #666; }
+
+    .offline-box { margin-top: 12px; padding: 10px; border-radius: 10px; background: #eef8f5; border-left: 4px solid #00897b; }
+    .offline-box button { width: 100%; border: none; border-radius: 8px; padding: 10px; font-weight: bold; cursor: pointer; margin-top: 6px; }
+    .b-off { background: #00897b; color: white; }
+    .b-off-borrar { background: #eee; color: #8e0000; }
+    .barra-fondo { height: 8px; background: #ddd; border-radius: 99px; overflow: hidden; margin-top: 6px; display: none; }
+    .barra { height: 100%; width: 0; background: #00897b; }
+
+    .aviso { position: absolute; left: 50%; bottom: 20px; transform: translateX(-50%); z-index: 2000; background: #222; color: white; padding: 10px 14px; border-radius: 10px; font-size: 13px; display: none; max-width: 80%; text-align: center; }
+
+    @media (max-width: 600px) {
+      .logo-proeza { width: 66px; }
+      .barra-local { right: 90px; left: 12px; }
+      .barra-local select { font-size: 13px; }
+      .btn-panel { top: 62px; }
+      .panel { top: 106px; width: calc(100% - 24px); max-height: 52vh; font-size: 12px; }
+      .btn-flotante { padding: 7px 9px; font-size: 11px; right: 8px; }
+      .b2 { bottom: 54px; } .b3 { bottom: 90px; } .b4 { bottom: 126px; }
+      .popup-card { min-width: 220px; max-width: 270px; }
+    }
+  </style>
+</head>
+<body>
+
+<div id="map"></div>
+<img src="Logo PROEZA (1).png" class="logo-proeza" alt="Logo PROEZA">
+
+<div class="barra-local"><select id="selLocal" aria-label="Local de entrega"><option>Cargando locales…</option></select></div>
+<button class="btn-panel" onclick="togglePanel()">☰ Locales de cobro</button>
+
+<div id="panel" class="panel panel-visible">
+  <h3 id="tituloLocal">Locales de cobro cercanos</h3>
+  <div id="ficha" class="ficha"></div>
+  <div class="radio-sel"><b>Mostrar hasta:</b>
+    <button data-r="2000">2 km</button><button data-r="5000">5 km</button><button data-r="10000">10 km</button><button data-r="30000">30 km</button>
+  </div>
+  <div id="listaWU" class="lista-wu"></div>
+
+  <div class="offline-box">
+    <b>📥 Sin conexión</b>
+    <div id="offEstado" style="margin-top:4px">Guardá este local antes de salir, mientras tengas internet.</div>
+    <div class="barra-fondo" id="offBarraFondo"><div class="barra" id="offBarra"></div></div>
+    <button class="b-off" id="btnOff" onclick="guardarLocalOffline()">Guardar este local sin conexión</button>
+    <button class="b-off-borrar" onclick="borrarLocalOffline()">Eliminar el guardado de este local</button>
+  </div>
+</div>
+
+<button class="btn-flotante b1" onclick="centrarMiUbicacion()">📍 Ubicación</button>
+<button class="btn-flotante b2" onclick="verLocalCompleto()">🏠 Ver local</button>
+<button class="btn-flotante b3" id="btnEtiquetas" onclick="toggleEtiquetas()">🏷️ Etiquetas</button>
+<button class="btn-flotante b4" id="btnAnillos" onclick="toggleAnillos()">◎ Distancias</button>
+
+<div id="aviso" class="aviso"></div>
+
+<script>
+  // ============================================================
+  // CONFIGURACIÓN
+  // Archivos de datos en el mismo repositorio (exportados del SHP):
+  //   locales_entrega.csv -> Codigo, Letras, Local_entrega, Distrito, Departamento, Tecnicos, Participantes, Latitud, Longitud
+  //   locales_wu.csv      -> Nombre, Direccion, Ciudad, Red, Telefono, Horario_LV, Horario_Sab, Horario_Dom, Latitud, Longitud
+  // Abrir un local directo: index.html?local=N   (N = código/letra del sobre)
+  // ============================================================
+  const params = new URLSearchParams(location.search);
+  const ARCHIVO_ENTREGA = params.get("entrega") || "locales_entrega.csv";
+  const ARCHIVO_WU = params.get("wu") || "locales_wu.csv";
+  const MIN_WU = 5;          // siempre mostrar al menos los 5 más cercanos
+  const MAX_WU = 25;
+  const ANILLOS = [300, 1000, 3000];
+  const MAX_ZOOM = 20;
+
+  let radio = Number(params.get("radio")) || 5000;
+  let entregas = [], wus = [], actual = null, seleccion = [];
+  let ubicacionActual = null, marcadorUsuario = null;
+  let etiquetas = true, anillosVisibles = true;
+
+  const FRESH = Date.now().toString();
+  const fresca = u => navigator.onLine ? `${u}${u.includes("?") ? "&" : "?"}_fresh=${FRESH}` : u;
+
+  // ---------------- MAPA: imagen satelital + referencias ----------------
+  const map = L.map("map", { maxZoom: MAX_ZOOM, preferCanvas: false }).setView([-24.6, -56.0], 8);
+  // Mapa base Google (satélite + calles y nombres de lugares)
+  const URL_GOOGLE = "https://mt1.google.com/vt/lyrs=y&x={x}&y={y}&z={z}";
+  L.tileLayer(URL_GOOGLE, { maxZoom: MAX_ZOOM, maxNativeZoom: 20, attribution: "Imágenes &copy; Google" }).addTo(map);
+
+  const capaWU = L.featureGroup().addTo(map);
+  const capaAnillos = L.layerGroup().addTo(map);
+  const capaEntrega = L.featureGroup().addTo(map);
+  const capaOtras = L.layerGroup().addTo(map);   // otros locales de entrega, tenues
+
+  // ---------------- UTILIDADES ----------------
+  const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const num = v => { const n = parseFloat(String(v ?? "").replace(",", ".")); return isNaN(n) ? null : n; };
+  const get = (row, ...nombres) => {
+    for (const n of nombres) {
+      const k = Object.keys(row).find(x => x.trim().toLowerCase() === n.toLowerCase());
+      if (k && String(row[k]).trim() !== "") return String(row[k]).trim();
+    }
+    return "";
+  };
+  function distanciaM(a, b, c, d) {
+    const R = 6371000, r = Math.PI / 180;
+    const x = Math.sin((c - a) * r / 2) ** 2 + Math.cos(a * r) * Math.cos(c * r) * Math.sin((d - b) * r / 2) ** 2;
+    return 2 * R * Math.asin(Math.sqrt(x));
+  }
+  function rumbo(a, b, c, d) {
+    const r = Math.PI / 180;
+    const y = Math.sin((d - b) * r) * Math.cos(c * r);
+    const x = Math.cos(a * r) * Math.sin(c * r) - Math.sin(a * r) * Math.cos(c * r) * Math.cos((d - b) * r);
+    const g = (Math.atan2(y, x) / r + 360) % 360;
+    return ["norte", "noreste", "este", "sureste", "sur", "suroeste", "oeste", "noroeste"][Math.round(g / 45) % 8];
+  }
+  const fmt = m => m < 1000 ? `${Math.round(m)} m` : `${(m / 1000).toFixed(1).replace(".", ",")} km`;
+  function categoria(m) {
+    if (m < 300) return ["Al lado", "c-lado"];
+    if (m < 1000) return ["Cerca", "c-cerca"];
+    if (m < 5000) return ["A pocos km", "c-km"];
+    return ["Más lejos", "c-lejos"];
+  }
+
+  function aviso(txt, ms) {
+    const el = document.getElementById("aviso");
+    el.textContent = txt; el.style.display = "block";
+    clearTimeout(aviso.t); aviso.t = setTimeout(() => el.style.display = "none", ms || 3000);
+  }
+
+  // ---------------- ÍCONOS ----------------
+  const iconoEntrega = letras => L.divIcon({
+    className: "",
+    html: `<div style="min-width:34px;height:34px;padding:0 6px;box-sizing:border-box;border-radius:8px;background:#1b5e20;border:3px solid white;color:white;font-weight:bold;font-size:14px;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 7px rgba(0,0,0,.6);white-space:nowrap">${esc(letras)}</div>`,
+    iconSize: [40, 34], iconAnchor: [20, 17]
+  });
+  const iconoWU = n => L.divIcon({
+    className: "",
+    html: `<div style="width:28px;height:28px;border-radius:50%;background:#fdd835;border:2px solid #222;color:#111;font-weight:bold;font-size:13px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 5px rgba(0,0,0,.6)">${n}</div>`,
+    iconSize: [28, 28], iconAnchor: [14, 14]
+  });
+  const iconoOtraEntrega = L.divIcon({ className: "", html: `<div style="width:14px;height:14px;border-radius:3px;background:#1b5e20;border:2px solid white;opacity:.85"></div>`, iconSize: [14, 14], iconAnchor: [7, 7] });
+
+  // ---------------- CARGA DE DATOS ----------------
+  function leerCSV(url) {
+    return new Promise((ok, mal) => Papa.parse(fresca(url), {
+      download: true, header: true, skipEmptyLines: true, delimiter: "",
+      complete: r => ok(r.data), error: mal
+    }));
+  }
+
+  Promise.all([leerCSV(ARCHIVO_ENTREGA), leerCSV(ARCHIVO_WU)]).then(([e, w]) => {
+    entregas = e.map(r => ({
+      codigo: get(r, "Codigo", "Código", "Letra").toUpperCase(),
+      letras: get(r, "Letras", "Codigo", "Código"),
+      local: get(r, "Local_entrega", "Local de entrega", "Name", "Nombre"),
+      distrito: get(r, "Distrito", "DIST_DESC_"),
+      depto: get(r, "Departamento", "DPTO_DESC"),
+      tecnicos: get(r, "Tecnicos", "Técnicos", "Tecnico"),
+      participantes: get(r, "Participantes"),
+      lat: num(get(r, "Latitud", "Y", "lat", "latitude")),
+      lon: num(get(r, "Longitud", "X", "lon", "longitude"))
+    })).filter(o => o.lat !== null && o.lon !== null);
+
+    wus = w.map(r => ({
+      nombre: get(r, "Nombre", "name"),
+      direccion: get(r, "Direccion", "Dirección", "streetAddr"),
+      ciudad: get(r, "Ciudad", "city"),
+      red: get(r, "Red", "networkNam"),
+      telefono: get(r, "Telefono", "Teléfono", "phone"),
+      lv: get(r, "Horario_LV"), sab: get(r, "Horario_Sab"), dom: get(r, "Horario_Dom"),
+      lat: num(get(r, "Latitud", "latitude", "Y")),
+      lon: num(get(r, "Longitud", "longitude", "X"))
+    })).filter(o => o.lat !== null && o.lon !== null && !/ueno/i.test(o.red));
+
+    const sel = document.getElementById("selLocal");
+    sel.innerHTML = entregas.map((o, i) =>
+      `<option value="${i}">${esc(o.letras)} · ${esc(o.distrito)} – ${esc(o.local)}</option>`).join("");
+
+    entregas.forEach(o => {
+      L.marker([o.lat, o.lon], { icon: iconoOtraEntrega }).addTo(capaOtras)
+        .bindTooltip(`${o.letras} · ${o.local}`, { direction: "top" })
+        .on("click", () => elegirLocal(entregas.indexOf(o)));
+    });
+
+    const pedido = (params.get("local") || params.get("codigo") || location.hash.slice(1) || "").toUpperCase();
+    let idx = entregas.findIndex(o => o.codigo === pedido || o.letras.toUpperCase().split(/\s*,\s*/).includes(pedido));
+    elegirLocal(idx >= 0 ? idx : 0);
+    sel.addEventListener("change", () => elegirLocal(Number(sel.value)));
+    actualizarBotonesRadio();
+  }).catch(err => {
+    console.error(err);
+    aviso("No se pudieron leer los CSV. Verificá que estén en el repositorio.", 8000);
+  });
+
+  // ---------------- SELECCIÓN DE LOCAL ----------------
+  function elegirLocal(i) {
+    actual = entregas[i];
+    if (!actual) return;
+    document.getElementById("selLocal").value = i;
+    history.replaceState(null, "", `?local=${encodeURIComponent(actual.codigo)}${radio !== 5000 ? `&radio=${radio}` : ""}`);
+    dibujar(true);
+    actualizarEstadoOffline();
+  }
+
+  function calcularSeleccion() {
+    const todos = wus.map(w => ({ ...w, m: distanciaM(actual.lat, actual.lon, w.lat, w.lon), dir: rumbo(actual.lat, actual.lon, w.lat, w.lon) }))
+      .sort((a, b) => a.m - b.m);
+    let s = todos.filter(w => w.m <= radio);
+    if (s.length < MIN_WU) s = todos.slice(0, MIN_WU);
+    return s.slice(0, MAX_WU);
+  }
+
+  function dibujar(ajustarVista) {
+    capaWU.clearLayers(); capaAnillos.clearLayers(); capaEntrega.clearLayers();
+    seleccion = calcularSeleccion();
+    const o = actual;
+
+    // Anillos de distancia
+    ANILLOS.forEach(r => {
+      L.circle([o.lat, o.lon], { radius: r, color: "#ffffff", weight: 2, dashArray: "6 6", fill: false, interactive: false }).addTo(capaAnillos);
+      const p = L.latLng(o.lat + r / 111320, o.lon);
+      L.marker(p, { opacity: 0, interactive: false }).addTo(capaAnillos)
+        .bindTooltip(fmt(r), { permanent: true, direction: "center", className: "lbl-anillo" });
+    });
+
+    // Local de entrega
+    L.marker([o.lat, o.lon], { icon: iconoEntrega(o.letras), zIndexOffset: 3000 }).addTo(capaEntrega)
+      .bindPopup(() => popupEntrega(o));
+
+    // Locales WU
+    seleccion.forEach((w, k) => {
+      const m = L.marker([w.lat, w.lon], { icon: iconoWU(k + 1), zIndexOffset: 2000 - k }).addTo(capaWU);
+      m.bindPopup(() => popupWU(w, k + 1), { autoPan: true });
+      m.bindTooltip(`${k + 1}. ${w.nombre}`, { permanent: true, direction: "top", offset: [0, -14], className: "lbl-wu" });
+      w.marker = m;
+    });
+
+    renderPanel();
+    actualizarEtiquetasPorZoom();
+    if (ajustarVista) verLocalCompleto();
+  }
+
+  function verLocalCompleto() {
+    if (!actual) return;
+    const pts = [[actual.lat, actual.lon], ...seleccion.slice(0, 8).map(w => [w.lat, w.lon])];
+    map.fitBounds(L.latLngBounds(pts), { padding: [60, 60], maxZoom: 17 });
+  }
+
+  // ---------------- POPUPS ----------------
+  function bloqueDistanciaWU(w) {
+    const [cat, cls] = categoria(w.m);
+    let txt = `🏠 Desde el local de entrega: <b>${fmt(w.m)}</b> hacia el ${w.dir} <span class="chip ${cls}">${cat}</span>`;
+    if (ubicacionActual) {
+      txt += `<br>📍 Desde donde estás: <b>${fmt(distanciaM(ubicacionActual.lat, ubicacionActual.lng, w.lat, w.lon))}</b>`;
+    }
+    return `<div class="distancia-box">${txt}</div>`;
+  }
+
+  function popupWU(w, n) {
+    return `<div class="popup-card">
+      <span class="badge b-wu">Local de cobro N° ${n}</span>
+      <h3>${esc(w.nombre)}</h3>
+      <div><b>Dirección:</b> ${esc(w.direccion || "-")}${w.ciudad ? ", " + esc(w.ciudad) : ""}</div>
+      <div><b>Horario:</b> Lun–Vie ${esc(w.lv || "-")} · Sáb ${esc(w.sab || "-")} · Dom ${esc(w.dom || "-")}</div>
+      <div><b>Teléfono:</b> ${esc(w.telefono || "-")}</div>
+      <div><b>Red:</b> ${esc(w.red || "-")}</div>
+      ${bloqueDistanciaWU(w)}
+    </div>`;
+  }
+
+  function popupEntrega(o) {
+    return `<div class="popup-card">
+      <span class="badge b-ent">Local de entrega de códigos</span>
+      <h3>${esc(o.local)}</h3>
+      <div><b>Códigos:</b> ${esc(o.letras)}</div>
+      <div><b>Distrito:</b> ${esc(o.distrito)} · ${esc(o.depto)}</div>
+      <div><b>Técnicos:</b> ${esc(o.tecnicos || "-")}</div>
+      <div><b>Participantes:</b> ${esc(o.participantes || "-")}</div>
+    </div>`;
+  }
+
+  // ---------------- PANEL ----------------
+  function renderPanel() {
+    const o = actual, cerca = seleccion[0];
+    document.getElementById("tituloLocal").textContent = `${o.letras} · ${o.local}`;
+    let html = `<div><b>Distrito:</b> ${esc(o.distrito)} · ${esc(o.depto)}</div>
+      <div><b>Técnicos:</b> ${esc(o.tecnicos || "-")}</div>
+      <div><b>Participantes:</b> ${esc(o.participantes || "-")}</div>`;
+    if (cerca) html += `<div><b>Más cercano:</b> ${esc(cerca.nombre)} (${fmt(cerca.m)})</div>`;
+    if (cerca && cerca.m > 5000) html += `<div class="alerta">⚠️ El local de cobro más cercano está a ${fmt(cerca.m)}. Explicar bien a los participantes cómo llegar.</div>`;
+    else if (seleccion.filter(w => w.m <= 2000).length === 1) html += `<div class="alerta">⚠️ Hay un solo local de cobro a menos de 2 km. Si se queda sin efectivo, el siguiente está a ${fmt(seleccion[1] ? seleccion[1].m : 0)}.</div>`;
+    document.getElementById("ficha").innerHTML = html;
+
+    document.getElementById("listaWU").innerHTML = seleccion.map((w, k) => {
+      const [cat, cls] = categoria(w.m);
+      return `<div class="item-wu" data-k="${k}">
+        <span class="num">${k + 1}</span>
+        <div><b>${esc(w.nombre)}</b><span class="chip ${cls}">${cat} · ${fmt(w.m)}</span></div>
+        <small>${esc(w.direccion)}${w.ciudad ? ", " + esc(w.ciudad) : ""} · hacia el ${w.dir}</small>
+      </div>`;
+    }).join("");
+    document.querySelectorAll(".item-wu").forEach(el => el.onclick = () => {
+      const w = seleccion[Number(el.dataset.k)];
+      if (innerWidth <= 600) document.getElementById("panel").classList.remove("panel-visible");
+      map.setView([w.lat, w.lon], Math.max(map.getZoom(), 17));
+      w.marker.openPopup();
+    });
+  }
+
+  function actualizarBotonesRadio() {
+    document.querySelectorAll(".radio-sel button").forEach(b => {
+      b.classList.toggle("activo", Number(b.dataset.r) === radio);
+      b.onclick = () => { radio = Number(b.dataset.r); actualizarBotonesRadio(); if (actual) { dibujar(true); history.replaceState(null, "", `?local=${encodeURIComponent(actual.codigo)}&radio=${radio}`); } };
+    });
+  }
+
+  function togglePanel() { document.getElementById("panel").classList.toggle("panel-visible"); }
+
+  // ---------------- ETIQUETAS / ANILLOS ----------------
+  function actualizarEtiquetasPorZoom() {
+    const mostrar = etiquetas && map.getZoom() >= 15;
+    document.getElementById("map").classList.toggle("sin-etiquetas", !mostrar);
+  }
+  map.on("zoomend", actualizarEtiquetasPorZoom);
+  function toggleEtiquetas() {
+    etiquetas = !etiquetas;
+    document.getElementById("btnEtiquetas").classList.toggle("inactivo", !etiquetas);
+    actualizarEtiquetasPorZoom();
+  }
+  function toggleAnillos() {
+    anillosVisibles = !anillosVisibles;
+    document.getElementById("btnAnillos").classList.toggle("inactivo", !anillosVisibles);
+    anillosVisibles ? map.addLayer(capaAnillos) : map.removeLayer(capaAnillos);
+  }
+
+  // ---------------- MI UBICACIÓN ----------------
+  map.locate({ setView: false, watch: true, enableHighAccuracy: true });
+  map.on("locationfound", e => {
+    ubicacionActual = e.latlng;
+    if (marcadorUsuario) marcadorUsuario.setLatLng(e.latlng);
+    else marcadorUsuario = L.circleMarker(e.latlng, { radius: 8, color: "#fff", weight: 3, fillColor: "#1a73e8", fillOpacity: 1 }).addTo(map).bindPopup("Mi ubicación actual");
+  });
+  function centrarMiUbicacion() {
+    if (ubicacionActual) { map.setView(ubicacionActual, 17); marcadorUsuario.openPopup(); }
+    else aviso("Todavía no se obtuvo tu ubicación. Permití el acceso a ubicación en el navegador.");
+  }
+
+  // ============================================================
+  // SIN CONEXIÓN: guarda imagen satelital + referencias del local
+  // (mapa base Google; usa el mismo service-worker.js del mapa semanal)
+  // ============================================================
+  const REPO_ID = (location.pathname.split("/").filter(Boolean)[0] || "raiz").toLowerCase().replace(/[^a-z0-9_-]+/g, "_").replace(/^_+|_+$/g, "") || "raiz";
+  const APP_CACHE = `proeza-app-${REPO_ID}-v1`;
+  const ZONA_PREFIX = `proeza-zona-${REPO_ID}-`;
+  const OFF_KEY = `tmca_cobro_offline_${REPO_ID}_v1`;
+  const OFF_MAX_TILES = 2500;
+
+  if ("serviceWorker" in navigator) {
+    addEventListener("load", () => navigator.serviceWorker.register("./service-worker.js", { updateViaCache: "none" })
+      .then(r => r.update().catch(() => {})).catch(e => console.warn("Service Worker:", e)));
+  }
+
+  const guardados = () => { try { return JSON.parse(localStorage.getItem(OFF_KEY) || "{}"); } catch (e) { return {}; } };
+  const setGuardados = g => { try { localStorage.setItem(OFF_KEY, JSON.stringify(g)); } catch (e) {} };
+
+  function actualizarEstadoOffline() {
+    if (!actual) return;
+    const g = guardados()[actual.codigo];
+    document.getElementById("offEstado").innerHTML = g
+      ? `✅ Guardado el ${new Date(g.fecha).toLocaleString("es-PY")} (${g.tiles} imágenes, zoom hasta ${g.zmax}).`
+      : "Guardá este local antes de salir, mientras tengas internet.";
+  }
+
+  const lon2x = (lon, z) => Math.floor((lon + 180) / 360 * 2 ** z);
+  const lat2y = (lat, z) => { const r = lat * Math.PI / 180; return Math.floor((1 - Math.asinh(Math.tan(r)) / Math.PI) / 2 * 2 ** z); };
+
+  function tilesPara(bounds, zmin, zmax) {
+    const urls = [];
+    for (let z = zmin; z <= zmax; z++) {
+      const x1 = lon2x(bounds.getWest(), z), x2 = lon2x(bounds.getEast(), z);
+      const y1 = lat2y(bounds.getNorth(), z), y2 = lat2y(bounds.getSouth(), z);
+      for (let x = x1; x <= x2; x++) for (let y = y1; y <= y2; y++)
+        urls.push(URL_GOOGLE.replace("{z}", z).replace("{y}", y).replace("{x}", x));
+    }
+    return urls;
+  }
+
+  async function guardarLocalOffline() {
+    if (!actual) return;
+    if (!navigator.onLine) { aviso("Para guardar el local necesitás internet."); return; }
+    if (!("caches" in window)) { aviso("Este navegador no permite guardar mapas sin conexión."); return; }
+
+    // Zona: el local + los locales de cobro a menos de 3 km (o los 5 más cercanos)
+    const pts = [[actual.lat, actual.lon], ...seleccion.filter((w, k) => w.m <= 3000 || k < 3).map(w => [w.lat, w.lon])];
+    const zona = L.latLngBounds(pts).pad(0.15);
+    // Zoom alto solo cerca del local; zoom medio para toda la zona
+    const nucleo = L.latLng(actual.lat, actual.lon).toBounds(2400);
+    let zmax = 19, urls;
+    do {
+      urls = [...tilesPara(zona, 12, Math.min(16, zmax)), ...(zmax > 16 ? tilesPara(nucleo, 17, zmax) : [])];
+      if (urls.length > OFF_MAX_TILES) zmax--;
+    } while (urls.length > OFF_MAX_TILES && zmax > 14);
+    urls = Array.from(new Set(urls));
+
+    const datos = [ARCHIVO_ENTREGA, ARCHIVO_WU].map(u => new URL(u, location.href).href);
+    const app = ["./", "./index.html", "./service-worker.js", "Logo PROEZA (1).png",
+      "https://unpkg.com/leaflet@1.9.4/dist/leaflet.css", "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js",
+      "https://cdn.jsdelivr.net/npm/papaparse@5.4.1/papaparse.min.js"].map(u => new URL(u, location.href).href);
+
+    const btn = document.getElementById("btnOff"), barra = document.getElementById("offBarra"), estado = document.getElementById("offEstado");
+    btn.disabled = true; document.getElementById("offBarraFondo").style.display = "block";
+    try { if (navigator.storage && navigator.storage.persist) await navigator.storage.persist(); } catch (e) {}
+
+    const nombreCache = ZONA_PREFIX + "tmca_" + actual.codigo.toLowerCase();
+    await caches.delete(nombreCache);
+    const cZona = await caches.open(nombreCache), cApp = await caches.open(APP_CACHE);
+    const tareas = [...app.map(u => [cApp, u]), ...datos.map(u => [cZona, u]), ...urls.map(u => [cZona, u])];
+    let hechos = 0, fallos = 0;
+
+    async function bajar([cache, u]) {
+      const mismo = new URL(u).origin === location.origin;
+      for (let i = 1; i <= 3; i++) {
+        try {
+          const r = await fetch(new Request(u, { mode: mismo ? "same-origin" : "no-cors", cache: "no-store" }));
+          if (r.ok || r.type === "opaque") { await cache.put(new Request(u, { mode: mismo ? "same-origin" : "no-cors" }), r); return; }
+        } catch (e) {}
+        await new Promise(res => setTimeout(res, 300 * i));
+      }
+      fallos++;
+    }
+    for (let i = 0; i < tareas.length; i += 6) {
+      await Promise.all(tareas.slice(i, i + 6).map(bajar));
+      hechos = Math.min(i + 6, tareas.length);
+      barra.style.width = `${Math.round(hechos / tareas.length * 100)}%`;
+      estado.textContent = `Descargando ${hechos} de ${tareas.length}…`;
+    }
+
+    btn.disabled = false;
+    if (fallos > tareas.length * 0.02) {
+      barra.style.background = "#c62828";
+      estado.textContent = `⚠️ Faltaron ${fallos} imágenes. Reintentá con mejor señal.`;
+      return;
+    }
+    const g = guardados();
+    g[actual.codigo] = { fecha: new Date().toISOString(), tiles: urls.length, zmax, cache: nombreCache };
+    setGuardados(g);
+    barra.style.background = "#00897b";
+    actualizarEstadoOffline();
+    aviso("✅ Local guardado para usar sin conexión.");
+  }
+
+  async function borrarLocalOffline() {
+    if (!actual) return;
+    const g = guardados(), item = g[actual.codigo];
+    if (!item) { aviso("Este local no está guardado."); return; }
+    await caches.delete(item.cache);
+    delete g[actual.codigo]; setGuardados(g);
+    document.getElementById("offBarraFondo").style.display = "none";
+    actualizarEstadoOffline();
+    aviso("Se eliminó el guardado de este local.");
+  }
+</script>
+</body>
+</html>
