@@ -1,476 +1,481 @@
-Nombre,Direccion,Ciudad,Red,Telefono,Horario_LV,Horario_Sab,Horario_Dom,Latitud,Longitud
-Abai Casa Silva,Avenida Principal Tupa Renda,Abai,Nuestra Senora De La Asuncion,(+595) 2891000,07:00-18:00,07:00-18:00,Cerrado,-25.877107,-55.63028
-Abai Maria 2 Trd,Avai 9001 Corazon De Jesus,Abai,Nuestra Senora De La Asuncion,(+595) 2891000,07:00-18:00,07:00-18:00,Cerrado,-26.046107,-55.943085
-Autoservi San Valentin,Principal Atanacio Lopez A 800mt,Abaí,Financiera El Comercio Saeca,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-26.031708,-55.955949
-Comercial Carlos,Carlos Antonio Lopez,Abaí,Financiera El Comercio Saeca,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-26.034986,-55.970285
-Cristian Cell,Calle A 100 M Del Oratorio San Luis,Abai,Financiera El Comercio Saeca,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-25.914584,-55.808098
-Despensa 6 De Enero,Avai Taruma,Taruma,Cia Interamericana Servicios,(+595) 9-72766727,07:00-19:00,07:00-19:00,08:00-12:00,-25.923142,-55.821372
-Despensa Ña Blanca,Ruta 3 De Mayo Capiitindy Caazapa,Caazapa,Financiera El Comercio Saeca,(+595) 984-777329,08:00-18:00,08:00-18:00,08:00-18:00,-26.010268,-55.900722
-Eli Cel,Ruta Departamental D044 Y Las Residentas,Abai,Financiera El Comercio Saeca,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-25.864323,-55.773815
-Inverfin Tuparenda,Distrito Abai Fracción Tuparenda,Tuparenda,Nuestra Senora De La Asuncion,(+595) 21-2891000,07:00-18:00,07:00-18:00,Cerrado,-25.87622,-55.62877
-Mil - Uli Comercia,Cesar Santiago Morel E/ San José Obrero,Abai,Nuestra Senora De La Asuncion,(+595) 21-2891000,07:00-17:00,07:00-17:00,Cerrado,-26.038552,-55.944835
-Roccel,San Agustin,Abai,Financiera El Comercio Saeca,(+595) 0981123139,06:00-18:00,06:00-18:00,Cerrado,-25.859163,-55.799638
-Alto Vera,Avda Pedro Juan Caballero Cruce Caronay,Alto Vera,Financiera El Comercio Saeca,(+595) 981-123139,07:00-20:00,07:00-20:00,09:00-20:00,-26.756935,-55.764214
-Autoservice Familiar,Acosta Ñu Casi Avda Guarani Carona,Alto Vera,Financiera El Comercio Saeca,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-26.751213,-55.769513
-Av Materiales,Vialidad 8va Linea,Alto Vera,Financiera El Comercio Saeca,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-26.637819,-55.734318
-Cde Multi Pagos,Avenida Republica Del Peru,Ciudad Del Este,Nuestra Senora De La Asuncion,(+595) 21-2891000,08:00-17:00,08:00-12:00,Cerrado,-26.699735,-55.65341
-Gomez Leguizamon Delsy,San Jose Obrero,Alto Vera,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-26.753223,-55.765936
-Moto Repuesto V & R,Calle Guarani,Alto Vera,Financiera El Comercio Saeca,(+595) 993-552851,07:00-18:00,07:00-15:00,Cerrado,-26.751753,-55.766098
-Taller De Los Amigos,Avenida Pedro Juan Caballero,Alto Vera,Financiera El Comercio Saeca,(+595) 982-148850,08:00-18:00,08:00-12:00,Cerrado,-26.750093,-55.769725
-Agroveterinaria San Juan,Ruta Py 05 Km 73,Horqueta,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.190606,-56.811257
-Chiqui Representaciones,Ruta 3 Gral Bernardino Caballero Km 139,Arroyito,Financiera El Comercio Saeca,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-23.185164,-56.797543
-Del Norte Agroveterinaria,Arroyito Km 136 Ruta V,Arroyito,Financiera El Comercio Saeca,(+595) 981-123139,07:00-18:00,07:00-13:00,Cerrado,-23.176099,-56.780562
-Ferreteria Santa Maria,Venezuela Nro 491  Arroyito Ru,Arroyito,Financiera El Comercio Saeca,(+595) 21-6188000,08:00-18:00,08:00-12:00,Cerrado,-23.177758,-56.782799
-Fisio Medik,Ruta V Km 75,Arroyito,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-23.17362,-56.772732
-Red Norte,Ruta V,Arroyito,Financiera El Comercio Saeca,(+595) 971-815759,07:00-17:00,07:00-17:00,Cerrado,-23.174966,-56.777238
-Veterinaria Punto Mascota,Ruta Py 05,Arroyito,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.177194,-56.782212
-Agroganadera Y Acopio Valentina,Horqueta,Horqueta,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-23.39881,-56.63771
-Azotey - Delsi Cell,Doctor Blas Garay Barrio Santa Ana Km 38,Azotey,Nuestra Senora De La Asuncion,(+595) 212891000,07:00-18:00,07:00-18:00,Cerrado,-23.313871,-56.488743
-Cindy Castorina Wyder Rodriguez,Ruta 8 Dr Blas Garay,Azotey,Financiera El Comercio Saeca,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-23.322974,-56.489768
-Da Cell,Ruta Py 08 Dr Blas Garay Km 382,Azotey,Financiera El Comercio Saeca,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-23.339926,-56.491898
-Despensa Luz,Calle Sin Nombre,Azotey,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.28288,-56.428966
-Elo Cell,General Elizardo Aquino 15,Azotey,Financiera El Comercio Saeca,(+595) 981757518,07:00-20:00,07:00-20:00,07:00-20:00,-23.287698,-56.491454
-Gomez Paniagua Cristian Antonio,Ruta 8 Dr Blas Garay Km 38,Azotey,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.31381,-56.488811
-Victoria Camila Beatriz Duarte Peralta,Virgen De Fatima,Azotey,Financiera El Comercio Saeca,(+595) 981123139,07:00-18:00,07:00-18:00,Cerrado,-23.323889,-56.491925
-Agro Granjero,Las Residentas Km 223,Capiibary,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.802788,-56.069113
-Agropecuaria El Progreso,Las Residenta Caapiibary 20 Mts De Ande,Capiibary,Financiera El Comercio Saeca,(+595) 0984757848,08:00-20:00,08:00-20:00,Cerrado,-24.734595,-56.024599
-Aiva Aguilar Ever Javier,Ruta Departamental D006,Capiibary,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.728008,-56.019107
-Cabicap Cell,Ruta Las Residentas C/,Capiibary,Financiera El Comercio Saeca,(+595) 21-6188000,07:00-18:00,07:00-18:00,Cerrado,-24.731373,-56.020552
-Capiibary Casa Lore,Calle 4 De Mayo Sobre Ruta 10,Capiibary,Nuestra Senora De La Asuncion,(+595) 21-2891000,07:00-18:00,07:00-18:00,Cerrado,-24.721442,-56.016076
-Capiibary Meo Center,Ruta 10 Las Residentas,Capiibary,Nuestra Senora De La Asuncion,(+595) 21-2891000,07:00-17:00,07:00-17:00,Cerrado,-24.790734,-56.061962
-Capiibary Mini Servicios Jesus Te Ama,Paz Del Chaco Y Arapyahu,Capiibary,Nuestra Senora De La Asuncion,(+595) 2891000,07:00-18:00,07:00-18:00,Cerrado,-24.59211,-56.069201
-Comercial Jorgito,Ruta 10 Las Residentas Km 217,Capiibary,Financiera El Comercio Saeca,(+595) 981757518,07:00-20:00,07:00-20:00,07:00-20:00,-24.837914,-56.114509
-Comercial Jv Ferreteria,Calle 3 De Noviembre - Lado Este,Capiibary,Financiera El Comercio Saeca,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-24.727101,-56.018658
-Comercial Salvador,Las Residentas - Capiibary,Capiibary,Financiera El Comercio Saeca,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-24.752288,-56.031455
-Copeg Kapelu,Capiibary,Capiibary,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.679073,-55.996934
-Despensa Y Carniceria San Cayetano,Capiibary,Capiibary,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.789735,-56.060315
-En Lo De Miguel,Calle 3 De Noviembre,Capiibary,Financiera El Comercio Saeca,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-24.741742,-56.025327
-Ferreteria San Miguel,Calle 14 De Mayo,Capiibary,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.622739,-56.028141
-Nsa Py Capiibary - Cell Center,Ruta 10 La Residenta Km 235,Capiibary,Nuestra Senora De La Asuncion,(+595) 21-2891000,07:00-18:00,07:00-18:00,Cerrado,-24.730708,-56.020282
-Pc Tecnologia Informatica,Camino A Yhu A De La Rotonda,Caaguazu,Financiera El Comercio Saeca,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-24.727215,-56.018735
-Telefonia Victor,Ruta 10 Las Residentas - Centro,Capiibary,Financiera El Comercio Saeca,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-24.725917,-56.020351
-Alvarenga Estudio Contable,Ruta Departamental D006,Capiibary,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.719126,-56.010324
-Capiibary Estacion Leiva,Calle 1 De Marzo,Capiibary,Nuestra Senora De La Asuncion,(+595) 021-2891000,07:00-18:00,07:00-18:00,Cerrado,-24.740687,-56.022211
-Casa Anita,Calle 3 De Noviembre,Capiibary,Financiera El Comercio Saeca,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-24.746871,-56.025736
-Jc Store,Las Residentas Casi Ruta 10,Capiibary,Financiera El Comercio Saeca,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-24.788649,-56.007313
-Maxi Shop,Ruta Departamental D008,Capiibary,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.726759,-55.966902
-Solis Cristaldo Raul Cayetano,Ruta Departamental D008,Capiibary,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.731342,-55.945434
-Tiendas Online Capiibary,Calle 3 De Noviembre,Capiibary,Financiera El Comercio Saeca,(+595) 982-921144,08:00-18:00,08:00-18:00,Cerrado,-24.741472,-56.024519
-Toledo Gonzalez Natalia Beatriz,Virgen De Fatima,Capiibary,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.726943,-56.012208
-Tu Bazar Tienda Digital,26 De Febrero-capiibary,Capiibary,Financiera El Comercio Saeca,(+595) 0981123139,08:00-17:00,08:00-12:00,Cerrado,-24.693532,-56.002768
-Comercial Princess,Carayao Bº Centro,Carayao,Financiera El Comercio Saeca,(+595) 21-6188000,08:00-18:00,08:00-18:00,08:00-18:00,-25.200564,-56.397812
-Comercial Vicky,Arroyo Guasu A,Carayao,Financiera El Comercio Saeca,(+595) 981757518,07:00-20:00,07:00-20:00,07:00-20:00,-25.190898,-56.391312
-La Tiendita,Primera Companias Minas,Emboscada,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.104852,-56.439195
-Merceria Santa Lucia,Compañia Nicolas Bo,Carayao,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.212591,-56.288666
-Ortiz Silva Carmen Lucia,Ruta Py08 Dr Blas Garay,Carayao,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.198322,-56.396271
-Adita Store,Monseñor D Aquino,Chore,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.106793,-56.583577
-Almi Celulares,Colonia Cocuera,Chore,Financiera El Comercio Saeca,(+595) 972-237120,07:00-17:00,07:00-12:00,Cerrado,-24.169397,-56.724927
-Bodega Kundy,Antoliano Dia Morel,Chore,Financiera El Comercio Saeca,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-24.185134,-56.581879
-Bodega Y Carniceria Jime,Calle Sin Nombre,Chore,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.134881,-56.592789
-Casa Tenondera,Panchito Lopez,Liberacion,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.189673,-56.517235
-Chore - A&a Comercial,Antoliano Diaz Morel Y Mcal Lopez,Chore,Nuestra Senora De La Asuncion,(+595) 21-2891000,07:00-18:00,07:00-18:00,Cerrado,-24.185213,-56.579409
-Chore Express,Avda Mariscal Lopez,Chore,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.185148,-56.585974
-Cobranzas Arazul,Capitan Rejala C Juana Maria De Lara,Chore,Financiera El Comercio Saeca,(+595) 981108179,07:00-20:00,07:00-20:00,07:00-20:00,-24.184427,-56.586857
-Comercial A Y C,Avda 11 De Diciembre,Chore,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.185832,-56.582015
-Comercial Ayp,Avda Mariscal Francisco Solano Lopez,Chore,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.18571,-56.59426
-Cruce Liberacion 2 De Gustav,Ruta 3 Km 210,Cruce Liberacion,Nuestra Senora De La Asuncion,(+595) 971-429947,07:00-18:00,07:00-18:00,Cerrado,-24.157956,-56.71656
-Despensa Geminis,Chore,Chore,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.169984,-56.722308
-Diego Eduardo Benitez Villalba,Naciente 020312,Chore,Nuestra Senora De La Asuncion,(+595) 21-2891000,07:00-17:00,07:00-17:00,Cerrado,-24.285684,-56.536294
-Distribuidora Milan,Liberacion Numero 896,Chore,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.166155,-56.638062
-Estacion De Servicios Abel,Ruta General Aquino,Pedro Chore,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.254367,-56.593477
-Farmacia San Roque,Chore,Chore,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.189534,-56.580875
-Gesa Representaciones,Mcal Lopez Esq Agustin Pio Barrios,Chore,Financiera El Comercio Saeca,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-24.184967,-56.584712
-Haz,Sof,Chore,Financiera El Comercio Saeca,(+595) 981123139,07:00-18:00,07:00-18:00,Cerrado,-24.185324,-56.588521
-Ibarra Gonzales Alfredo,11 De Diciembre Casi Rm Ortellado,Chore,Financiera El Comercio Saeca,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-24.186031,-56.582922
-July Cell,Ruta Liberacion Norte,Liberacion Norte,Financiera El Comercio Saeca,(+595) 986-198253,08:00-18:00,08:00-18:00,08:00-18:00,-24.15194,-56.652126
-Lia Novedades,Liberacion,Chore,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.191028,-56.606955
-Macedo Soria Meibel Andrea,Mariscal Lopez,Chore,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.185049,-56.583831
-Minicargas Milton,Jurumi,Chore,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.319734,-56.575749
-Minutas L Y L,Rojas Silva,Chore,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.185997,-56.587226
-Quiñonez Escobar Sinthia Paola,Calle Sin Nombre,Chore,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.185088,-56.72221
-Sebas Comercial,Chore,Chore,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.25776,-56.589512
-Super I Danna,Ruta General Aquino Chore,Chore,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.312604,-56.590192
-Sya Novedades,Ruta 147,Chore,Financiera El Comercio Saeca,(+595) 21-123139,07:00-17:00,07:00-12:00,Cerrado,-24.185092,-56.583107
-Tienda Ayb,Calle Caraguatay,Chore,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.191214,-56.573432
-Xpress Santo Tomas,Avda Mariscal Lopez,Chore,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.185377,-56.585031
-"Yicenia Ramona, Larroza Bogado",Calle Liberacion,Chore,Financiera El Comercio Saeca,(+595) 981123139,07:00-18:00,07:00-18:00,Cerrado,-24.157884,-56.659217
-Cambios Chaco Santa Rita,Avda Rodriguez De Francia N 508,Santa Rita,Nuestra Senora De La Asuncion,(+595) 21-2891000,08:00-18:00,08:00-12:00,Cerrado,-25.410791,-55.572723
-Cantero Florentin Juan Angel,Calle 1 Junta Municipal,Juan Eulogio Estigarribia,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.372831,-55.694971
-Carnes Peti So O Pora Renda,Calle Proceres De Mayo,J. Eulogio Estigarribia,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.374117,-55.695643
-Cis Dibus Multirubros,Barrio Centro.-curupayty 145,Juan Manuel Frutos,Cia Interamericana Servicios,(+9) 75424662,07:00-20:00,07:00-20:00,Cerrado,-25.376115,-55.69764
-Cis Liam Comercial,"Calle, Mcal. Jose Felix Estigarribia",J. Eulogio Estigarribia,Cia Interamericana Servicios,(+9) 71500771,06:00-21:00,06:00-21:00,06:00-21:00,-25.378683,-55.702677
-Consultoria Contable Florenciano,San Jose Obrero,Dr Juan Eulogio Estigarribia,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.377602,-55.697247
-Despensa Jose,1ro De Mayo A 500 Metros De Ruta 02,Doctor Juan Eulogio Estigarrib,Financiera El Comercio Saeca,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-25.374922,-55.698173
-Dr Eulogio Estigarribia Panambi Vera,Proceres De Mayo Y 12 De Junio,Dr Eulogio Estigarribia,Nuestra Senora De La Asuncion,(+595) 21-2891000,07:00-17:00,07:00-17:00,Cerrado,-25.374246,-55.690913
-Dr Eulogio Mini Mercado Daniela,Ruta 1 Torin Ruta Vii Km 235,Dr Eulogio Estigarribia,Nuestra Senora De La Asuncion,(+595) 2891000,07:00-17:00,07:00-17:00,Cerrado,-25.455573,-55.496459
-Emacell,Calle 1ra Junta Municipal,J. E. Estigarribia,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.37236,-55.701036
-Gyc Multiservicios,Sucursal 2 Residentas Barrio San Blas,Campo 9,Financiera El Comercio Saeca,(+595) 973-238589,08:00-21:00,08:00-21:00,08:00-21:00,-25.363734,-55.697705
-Gyc Multiservicios,Sucursal 1 Barrio Ma. Auxiliadora,Campo 9,Financiera El Comercio Saeca,(+595) 973-238589,08:00-21:00,08:00-21:00,08:00-21:00,-25.358227,-55.709362
-Gyc Multiservicios,Matriz 1de Mayo Calle Eleno Benitez,Campo 9,Financiera El Comercio Saeca,(+595) 973-238589,08:00-21:00,08:00-21:00,08:00-21:00,-25.358179,-55.719686
-Gyc Multiservicios Sucursal 4,Fraccion Marito,Dr. J. Eulogio Estigarribia,Financiera El Comercio Saeca,(+595) 81-123139,07:00-19:00,07:00-19:00,07:00-19:00,-25.364283,-55.710559
-Inverfin Juan E Estigarribia,Py07 Km 215,Juan Eulogio Estigarribia,Nuestra Senora De La Asuncion,(+595) 21-2891000,07:00-18:00,07:00-18:00,Cerrado,-25.37875,-55.69955
-Martinez Lezcano Celeste Valentina,Calle 1 De Mayo,Dr. Juan Eulogio Estigarribia,Financiera El Comercio Saeca,(+595) 981123139,07:00-18:00,07:00-18:00,Cerrado,-25.360477,-55.704979
-Metalurgica Calle 2,Independencia N Y Boqueron,Dr Eulogio Estigarribia,Nuestra Senora De La Asuncion,(+595) 2891000,08:00-18:00,08:00-18:00,Cerrado,-25.370468,-55.707099
-Miguelito Comercial,Calle Jose Asuncion Flores Entre Mariano,Dr Juan Eulogio Estigarribia,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.378675,-55.702038
-Monse Novedades Y Celulares,Independencia Nacional,Juan Eulogio Estigarribia,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.374348,-55.69431
-Movil Center,Jose Asuncion Flores,Juan Eulogio Estigarribia,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.37849,-55.705364
-Movil Center,Avenida Independencia Nacional,Juan Eulogio Estigarribia,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.377806,-55.707949
-Nl Center,Asuncion Flores C Enfr. Del Chaco,Dr. J. Eulogio Estigarribia,Financiera El Comercio Saeca,(+595) 981-123139,07:00-18:00,07:00-18:00,07:00-18:00,-25.378576,-55.706272
-Nsa Py Campo 9,Ruta 7 Km 213 Entre Jose Asuncion,Campo 9,Nuestra Senora De La Asuncion,(+595) 528-222778,07:00-17:00,07:00-17:00,Cerrado,-25.378751,-55.701969
-Refacil Cnb Campo 9,Jose Asuncion Flores Esq 15 De Agosto,Juan Eulogio Estigarribia,Nuestra Senora De La Asuncion,(+595) 2891000,08:00-18:00,08:00-18:00,Cerrado,-25.378081,-55.705163
-Richter Harder Martin Daniel,San Jose 3254,Dr Juan Eulogio Estigarribia,Nuestra Senora De La Asuncion,(+595) 21-2891000,08:00-17:00,08:00-12:00,Cerrado,-25.37591,-55.69778
-Rincon Del Tambero,Dr Juan Eulogio Estigarribia,Dr Juan Eulogio Estigarribia,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.371259,-55.713733
-Rl Multiservicios,Calle 1ro De Mayo,Dr. Juan Eulogio Estigarribia,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.357411,-55.716261
-Sosa Quiñonez Hernan,Proceres De Mayo,Dr Juan Eulogio Estigarribia,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.373377,-55.703945
-Vip Group S A,Juan Eulogio Estigarribia,Campo 9,Financiera El Comercio Saeca,(+595) 21-2377029,08:30-18:45,08:00-11:45,Cerrado,-25.377872,-55.700419
-Virtual Planet,Jose Asuncion Flores C,Doctor Juan Eulogio Estigarrib,Financiera El Comercio Saeca,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-25.378288,-55.705355
-Zulia Sa,J  Asuncion Flores Casi Enfer  Del Chaco,J E Estigarribia,Financiera El Comercio Saeca,(+595) 21-6188000,08:00-18:00,08:00-18:00,08:00-18:00,-25.378575,-55.702985
-Zulia Sa,Toledo  Centro,Toledo,Financiera El Comercio Saeca,(+595) 21-6188000,08:00-18:00,08:00-18:00,08:00-18:00,-25.37718,-55.704056
-Farmacia Cristo Rey,Ruta Departamental D005 Ex 21 De Septiem,General Resquin,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.005662,-56.296065
-Sol Naciente Market Servicel,Av 21 De Septiembre,General Resquin,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.009741,-56.298211
-Adonias Comunicaciones,Centro Gral. Resquin,Gral. Isidoro Resquin,Financiera El Comercio Saeca,(+595) 986-628514,07:00-19:00,07:00-19:00,Cerrado,-24.062533,-56.450853
-Aian Novedades,1ro De Marzo,Gral. Resquín,Financiera El Comercio Saeca,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-24.061811,-56.452111
-Ale Cell,Calle Eusebio Ayala Y Ruiz Diaz,General Resquin,Financiera El Comercio Saeca,(+595) 985-550299,08:00-18:00,08:00-18:00,08:00-18:00,-24.06258,-56.450898
-Comercial Mabelita,Centro,General Resquin,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.062578,-56.451693
-Cyber Conectatte,Ruta 3 Gral Elizardo Aquino Km 296,Gral Resquin,Nuestra Senora De La Asuncion,(+595) 21-2891000,09:00-18:00,Cerrado,Cerrado,-24.063297,-56.450886
-Despensa Dos Hermanas,Calle 8 De Diciembre 887,Gral. Resquin,Financiera El Comercio Saeca,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-24.067958,-56.455307
-Milan Activaciones,Ruta Intl Nro 3 Km 296,Gral Resquin,Financiera El Comercio Saeca,(+595) 21-6188000,08:00-18:00,08:00-12:00,Cerrado,-24.06611,-56.448192
-Nicools Service,Ruta Gral Aquino Km 296 A 100 Del Cruce,General Francisco Isidoro Resq,Financiera El Comercio Saeca,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-24.063079,-56.453415
-Roman De Arias Alicia,Ruta Departamental D005,General Resquin,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.060525,-56.448238
-Agrolab,Guayaibi 8000 Chachi,Guajayvi,Financiera El Comercio Saeca,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-24.514447,-56.491942
-Alfagrafic,Calle Sin Nombre,Guayaybi,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.550076,-56.445733
-Arifan,Toro Piru,Guajayvi,Financiera El Comercio Saeca,(+595) 984-123508,07:00-17:00,07:00-15:00,Cerrado,-24.306309,-56.423458
-Boutique D Y G,Ruta Py 8 Blas Garay Km 269,Guayaibi,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.303209,-56.422394
-Ceci Comunicaciones,Ruta 3 Gral Aquino,Guayaibi,Financiera El Comercio Saeca,(+595) 981-123139,07:00-19:00,07:00-19:00,Cerrado,-24.515569,-56.408451
-Ceci Comunicaciones Suc 1,Calle Santa Rosa,Guayaibi,Financiera El Comercio Saeca,(+595) 981-123139,07:00-08:00,07:00-08:00,Cerrado,-24.531871,-56.406948
-Comercial Amistad,Colonia Amistad,Guayaibi,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.311926,-56.267914
-Comercial Blani,Ruta Py08 Dr Blas Garay Km 258,Guayaibi,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.395472,-56.415253
-Comercial I Y T,Guajayvi,Guajayvi,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.531586,-56.397602
-Comercial J.m.,Calle San Luis A 1.2 Km. De Luz Bella,Guayaibi,Financiera El Comercio Saeca,(+595) 981-123139,08:00-19:00,08:00-19:00,Cerrado,-24.316636,-56.174413
-Comercial Mburucuya,Blas Garay,Guayaibi,Financiera El Comercio Saeca,(+595) 985-861364,07:00-17:30,07:00-17:30,Cerrado,-24.41252,-56.414135
-Comercial Raquelita,Ruta 8 Dr. Blas Garay,Guayaibi,Financiera El Comercio Saeca,(+595) 981-757518,07:00-18:00,07:00-18:00,Cerrado,-24.409589,-56.416675
-Comercial Tobias Grupo Fleitas,San Francisco,Guayaibi,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.531393,-56.446327
-Comercial Y Carniceria Jr,Ruta Departamental D004,Guayaibi,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.31737,-56.173862
-D E1000c Representaciones,Ruta Py08 Gral Elizardo Aquino Km 243,Guayaibi,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.532489,-56.404597
-Dani Informatica,Ruta Nacional Py 8,Guayaibi,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.533005,-56.40516
-Despensa Y Carniceria Carlitos,Calle Sin Nombre,Guayaibi,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.414547,-56.248622
-Elias Comunicaciones,Ruta 8 Dr Blas Garay Km 243,Guayaibi,Financiera El Comercio Saeca,(+595) 991-573435,07:00-18:00,07:00-18:00,Cerrado,-24.53169,-56.407469
-Fleitas Baez Walter Antonio,Calle 4000 Defensores Del Chaco,Guayaibi,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.549938,-56.458738
-Guajayvi Siempre Bonita,Calle 6000 Guajayvi,Guajayvi,Nuestra Senora De La Asuncion,(+595) 2891000,07:00-18:00,07:00-18:00,Cerrado,-24.583651,-56.323798
-Guayayvi - Tecno Rol,Ruta 8 Blas Garay - Calle 4000,Guayayvi,Nuestra Senora De La Asuncion,(+595) 21-2891000,07:00-17:00,07:00-12:00,Cerrado,-24.565418,-56.402755
-Jimenez Ortiz Jose Alfredo,Avda San Jose,Guayayvi,Nuestra Senora De La Asuncion,(+595) 21-2891000,07:00-17:00,07:00-17:00,Cerrado,-24.525325,-56.407606
-L & G Store,"Calle 6000 , 3ra Fraccion",San Estanislao,Financiera El Comercio Saeca,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-24.584464,-56.356783
-Libreria Y Roperia San Jose,Calle San Miguel Km 683,Guayaibi,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.416485,-56.20318
-Lumi Comunicaciones,Ruta 8 Dr. Blas Garay Km 244,Guayaibi,Financiera El Comercio Saeca,(+595) 981757518,07:00-20:00,07:00-20:00,07:00-20:00,-24.531009,-56.407646
-Merceria Bivi,Cruce 4000 Defensores Del Chac,Guajayvi,Financiera El Comercio Saeca,(+595) 21-6188000,08:00-18:00,08:00-12:00,Cerrado,-24.531882,-56.404894
-Mini Shop Los Angeles,Calle 6000 3  Fraccion,San Estanislao,Financiera El Comercio Saeca,(+595) 981108179,07:00-20:00,07:00-20:00,07:00-20:00,-24.58031,-56.376528
-Mini Shop Los Angeles Suc 1,Calle 3ra Fraccion (ruta Gral Aquino A 1,Guajayvi,Financiera El Comercio Saeca,(+595) 981-123139,08:00-18:00,08:00-15:00,Cerrado,-24.583702,-56.326378
-Minimarket,Calle Guayaivy Y San Pedro,Guayaivy,Financiera El Comercio Saeca,(+595) 975-890925,08:00-19:00,08:00-19:00,08:00-19:00,-24.567529,-56.403243
-Novedades El Rey,Ruta Gral. Elizardo Aquino,Guajayvi,Financiera El Comercio Saeca,(+595) 982-362292,08:00-18:00,08:00-18:00,Cerrado,-24.469906,-56.409845
-Pg Tu Lugar Favorito,Ruta Departamental D004,Guayaibi,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.389658,-56.389041
-Quintana Villalba Ever Joel,Ruta Py08,Guayaibi,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.534838,-56.404525
-Rca Construcciones,Ruta 8 Dr. Blas Garay,San Pedro,Financiera El Comercio Saeca,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-24.199813,-56.160433
-Restaurant De Las Delicia,Ruta 8 Blas Garay Km 259 Casi,Guajayvi,Financiera El Comercio Saeca,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-24.392512,-56.418522
-Sabores Evelyn Anexo Construcciones,Hilario Rios,Guayaibi,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.533021,-56.407944
-Todo En Regla,Ruta Py 08,Guayaibi,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.529249,-56.406555
-Toy Cell Shop,Ruta Py 08 Dr Blas Garay,Guayaibi,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.393781,-56.415796
-Trinidad Quiñonez Dilio Hernan,Ruta Py 08 Dr Blas Garay Km 244,Guayaibi,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.530525,-56.405718
-Tubos Cantina,Guajayvi,Guayayvi,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.518789,-56.407285
-Variedades Renacer,Guajayvi,Guajayvi,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.389606,-56.388881
-Vidrieria Guajayvi,Tava'i Ruta 3 Lado Oeste,Guayaibí,Financiera El Comercio Saeca,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-24.530893,-56.407503
-Villamayor Melgarejo Delio Javier,San Vicente Calle 1 De Marzo,San Vicente Pancholo,Nuestra Senora De La Asuncion,(+595) 21-2891000,07:00-18:00,07:00-18:00,Cerrado,-24.533798,-56.406888
-Adrifarma,Calle Sin Nombre,Hernandarias,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.418356,-54.644527
-Agencia 110,Av C A Lopez C Av M R Ortellado,Ciudad Del Este,Technologies Development Of Pa,(+595) 976157000,08:00-19:00,08:00-19:00,08:00-19:00,-25.29041,-54.595819
-Antoni Variedades,Nueva Fortuna Segunda Linea,Hernandarias,Financiera El Comercio Saeca,(+595) 981757518,07:00-20:00,07:00-20:00,07:00-20:00,-25.238338,-54.944988
-Arzamendia Plus Size,Fulgencio Yegros,Hernandarias,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.39052,-54.64476
-Aurora Regalos,Curupayty 3972,Hernandarias,Financiera El Comercio Saeca,(+595) 986-236875,08:00-18:00,08:00-18:00,08:00-18:00,-25.402395,-54.660868
-Brizueña Meza Cielo Maria De Los Angeles,Calle Macarena 9056,Hernandarias,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.435425,-54.643339
-Cambios Chaco Hernandarias Super Carrete,Juan E Oleary Y Ruta 7,Hernandarias,Nuestra Senora De La Asuncion,(+595) 21-2891000,08:00-19:00,08:00-18:00,Cerrado,-25.410525,-54.633611
-Cambios Chaco Itaipu,Complejo Itaipu,Hernandarias,Nuestra Senora De La Asuncion,(+595) 21-2891000,08:00-18:00,08:00-12:00,Cerrado,-25.417686,-54.617783
-Cis Mv Multi Store,"Avenida, Avda Las Acacias",Hernandarias,Cia Interamericana Servicios,(+9) 73743547,07:00-20:00,07:00-20:00,07:00-20:00,-25.380406,-54.650078
-Cis Prosegur Suc Hernandarias,Supercarretera Itaipu,Hernandarias,Cia Interamericana Servicios,(+21) 2892003,07:00-20:00,07:00-20:00,07:00-20:00,-25.408733,-54.632013
-Comercial Lujan,Avda Jamaica Esq Uruguay,Hernandarias,Financiera El Comercio Saeca,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-25.416038,-54.63015
-Comercial Portillo,Mariscal Estigarribia,Hernandarias,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.406731,-54.647903
-Comservis,Nstra. Sra. De La Asuncion,Hernandarias,Financiera El Comercio Saeca,(+595) 981-123139,08:00-20:00,08:00-20:00,Cerrado,-25.405347,-54.643863
-Cooperativa Ayacape Ltda,Calle Boqueron,Hernandarias,Financiera El Comercio Saeca,(+595) 631-22154,07:15-15:45,07:30-11:30,Cerrado,-25.409897,-54.635009
-Dabo Consultoria Seguridad Ocupacional,Nicaragua,Hernandarias,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.402117,-54.626075
-Despensa Lari,Avenida Honduras 375,Hernandarias,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.406718,-54.628449
-Despensa Nando,Km.6 Avenida Monday,Pdte Franco,Nuestra Senora De La Asuncion,(+595) 0212891000,07:00-18:00,07:00-12:00,Cerrado,-25.406056,-54.651211
-Despensa Y Cobranzas Falini,Av Trébol Casi Mburucuya .,Hernandarias,Financiera El Comercio Saeca,(+595) 981-123139,07:00-18:00,07:00-18:00,07:00-18:00,-25.387534,-54.647314
-Distribuidora Gamarra,Avda. Mcal. Lopez C Itakyry,Alto Parana,Financiera El Comercio Saeca,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-25.396791,-54.640185
-Edificio Santa Elena,Avenida Pilar,Hernandarias,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.401557,-54.649167
-Farmacia Astral,Calle Pira Vera,Hernandarias,Financiera El Comercio Saeca,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-25.430061,-54.647198
-Gmd Cobranzas,Avenida Fulgencio Yegros,Hernandarias,Financiera El Comercio Saeca,(+595) 981108179,07:00-20:00,07:00-20:00,07:00-20:00,-25.391778,-54.643473
-Hernandarias,Avda Ka A Esq Palo Santo,Hernandarias,Financiera El Comercio Saeca,(+595) 981-123139,07:00-20:00,07:00-20:00,09:00-20:00,-25.377858,-54.64943
-Hernandarias Ejogua Py,Avda Fulgencio Yegros L4m54,Hernandarias,Nuestra Senora De La Asuncion,(+595) 2891000,08:00-18:00,08:00-15:00,Cerrado,-25.393944,-54.641075
-Jjtech,Calle Brasil,Hernandarias,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.404587,-54.640778
-Lopez Bogado Anibal David,Calle Sin Nombre,Hernandarias,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.363439,-54.663918
-La Tienda De Ceci,Calle 1 A 2 Cuadras De La Upe,Hernandarias,Financiera El Comercio Saeca,(+595) 981123139,07:00-20:00,07:00-20:00,Cerrado,-25.426466,-54.644646
-Mini Mercado Tres Hermanas,Calle Sin Nombre,Hernandarias,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.430495,-54.645228
-Multitienda Boca De Cobranza,Calle Fulgencio Yegros,Hernandarias,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.386792,-54.651614
-Mym Ventas Electronica E Informatica Esp,Calle Aleman Nro 4,Hernandarias,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.430939,-54.646442
-Ovando De Acosta Ramona Ignacia,Avenida Mcal Francisco Solano Lopez,Hernandarias,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.39944,-54.64332
-Oviedo Torres Adriana Beatriz,Itaipu,Hernandarias,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.437515,-54.642915
-Pago Express Gran Via Hernandarias,Supercarretera Itaipu,Hernandarias,Netel Internacional Sa,(+595) 21-4195000,08:00-20:00,08:00-20:00,08:00-13:00,-25.38883,-54.638504
-Piel Morena,Avda Fulgencio Yegros,Hernandarias,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.393556,-54.641325
-Punto Cell,Avda. Juan B Flores,Hernandarias,Financiera El Comercio Saeca,(+595) 981-123139,08:00-17:30,08:00-12:00,Cerrado,-25.403742,-54.641122
-Samudio Franco Karen Ramona,Calle Sin Nombre,Hernandarias,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.198105,-54.925304
-Silvia Cell,Cara Cara,Hernandarias,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.43204,-54.645287
-Star Electrónica,Av Fulgencio Yegros,Hernandarias,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.390225,-54.645221
-Star Fashion,Gral Fulgencio Yegros Esq Tape Ryba,Hernandarias,Financiera El Comercio Saeca,(+595) 975-163298,08:00-20:00,08:00-20:00,Cerrado,-25.390092,-54.645412
-Store E21,Acosta Ñu Y Tuyuti,Hernandarias,Financiera El Comercio Saeca,(+595) 981123139,07:00-20:00,07:00-20:00,07:00-20:00,-25.400024,-54.641757
-Tecno Store Py,Paraguari 5,Hernandarias,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.393731,-54.641734
-Tecnocell,Juan Bautista Flores Nro 225,Hernandarias,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.405187,-54.641137
-Tienda 3h Novedades,Avenidada Fulgencio Yegros,Hernandarias,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.391146,-54.643817
-Tito Multiservicios,Curupayty 1055,Hernandarias,Financiera El Comercio Saeca,(+595) 981-123139,08:00-19:00,08:00-19:00,Cerrado,-25.401376,-54.645472
-Tp Boca De Cobranzas,Juan E. Oleary Casi Colombia,Hernandarias,Financiera El Comercio Saeca,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-25.405017,-54.643562
-Vital Pagos Mas,Avenida Las Acacias,Hernandarias,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.379513,-54.650955
-Xiofarma,Bº Santa Teresa,Hernandarias,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.385583,-54.657889
-Ñande Tienda Petro Mbarete,Ruta 1 Km 26,Hernandarias,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.389076,-54.646553
-Acea Novedades,Ruta Belen Horqueta,Horqueta,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.356932,-57.063533
-Ana Novedades,Barrio San Marcos,Horqueta,Financiera El Comercio Saeca,(+595) 971-159434,08:00-18:00,08:00-18:00,08:00-18:00,-23.353909,-57.062145
-Ana Novedades,Calle Mariscal Lopez Barrio Centro,Horqueta,Financiera El Comercio Saeca,(+595) 971-159434,08:00-18:00,08:00-18:00,08:00-18:00,-23.343074,-57.048933
-Autoservicio Yanibel,"Costa Romero, Ruta V Km 52",Horqueta,Financiera El Comercio Saeca,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-23.302706,-56.967286
-Ayr Cell,Mcal Francisco Lopez Nro 692,Horqueta,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.346196,-57.047017
-Bc Fotocopiadora,Virgen Del Rosario Entre Hermano,Horqueta,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.343792,-57.049087
-Cis Tani Cell,Avenida Presidente Franco,Horqueta,Cia Interamericana Servicios,(+9) 72237516,07:00-18:00,07:00-18:00,Cerrado,-23.344453,-57.057334
-Comercial Josse,Ruta Horqueta,Horqueta,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-23.369573,-57.048695
-Copimax,Calle Iturbe,Horqueta,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.349545,-57.047597
-Copycenter De Derlis Irala,Capitan Gumercindo Sosa,Horqueta,Financiera El Comercio Saeca,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-23.348005,-57.05983
-Digital Service,Curupayty,Horqueta,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.344625,-57.04653
-Farma Luma,Calle Nanawa,Horqueta,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.33858,-57.054171
-Farmacia Asuncion,Mcal Francisco Solano Lopez,Horqueta,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.342506,-57.048737
-Gael Cell,General Resquin,Horqueta,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.349255,-57.049953
-Hidalgo De Busto Eulalia,Calle Guaho Typy Ex Ruta V Santa Librada,Horqueta,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.423079,-56.903355
-Inverfin Horqueta,Mcal. Lopez Esq. Hno. Felix Aldunate,Horqueta,Nuestra Senora De La Asuncion,(+595) 21-2891000,07:00-18:00,07:00-18:00,Cerrado,-23.34273,-57.04834
-La Tiendida De Forever,Pte. Franco Casi Virgen Del Rosario,Horqueta,Financiera El Comercio Saeca,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-23.341805,-57.050601
-Multi Farma,Presidente Franco,Horqueta,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.34462,-57.061705
-Nb Multiservicios,Ruta Horqueta,Horqueta,Technologies Development Of Pa,(+595) 157000,08:00-17:00,07:00-12:00,Cerrado,-23.401189,-57.020708
-Nb Multiservicios,Ruta Horqueta,Horqueta,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.400867,-57.020793
-Nb Servicios,Dr Rodriguez Francia C Avi Del Chaco,Horqueta,Nuestra Senora De La Asuncion,(+595) 21-2891000,08:00-16:00,08:00-12:00,Cerrado,-23.349273,-57.045195
-Nsa Py Horqueta,Mcal Lopez 1040 Casi Presidente Franco,Horqueta,Nuestra Senora De La Asuncion,(+595) 32-222876,07:00-17:00,07:00-12:00,08:00-12:00,-23.34096,-57.049275
-Salinas Duarte Sergio,Teniente Rojas Silva,Horqueta,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.342624,-57.064185
-Solis Ramirez Gabriel Odilio,Hermano Jose Luis Arbues,Horqueta,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.345278,-57.052847
-Vidal Gonzalez Rivas,Mariscal Lopez,Horqueta,Financiera El Comercio Saeca,(+595) 32-222259,07:00-17:00,07:00-12:00,Cerrado,-23.347715,-57.046027
-Antunez Adriano,"Calle Itakyry, A 630 Mts De Escuela",Itakyry,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.815949,-55.205627
-Br Cellpago,Avenida El Mensu,Itakyry,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.985926,-55.150085
-Digital Center Itakyry,Avda Del Mensu Y F Solano Lopez,Itakyry,Financiera El Comercio Saeca,(+595) 981123139,07:00-20:00,07:00-20:00,07:00-20:00,-24.984521,-55.152824
-Farmavip,Avda. El Menzu,Itakyry,Financiera El Comercio Saeca,(+595) 983-527638,07:00-18:00,07:00-18:00,Cerrado,-24.985585,-55.150441
-Itakyry Cv Creaciones Vilma,Ruta Py21,Itakyry,Nuestra Senora De La Asuncion,(+595) 2891000,07:00-18:00,07:00-18:00,Cerrado,-25.062779,-54.979352
-Parana Electronicos,Cruce Mbaracayu,Mbaracayu,Financiera El Comercio Saeca,(+595) 983-382645,08:00-17:00,08:00-12:00,Cerrado,-25.09598,-54.958391
-Vivi Celulares,Km 60 Super Carretera Itaipu,Cruce Itakyry,Financiera El Comercio Saeca,(+595) 21-6188000,08:00-18:00,08:00-12:00,Cerrado,-25.093685,-54.95843
-Aline Novedades,Ruta Py08 Doctor Blas Garay,Liberacion,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.192566,-56.43581
-Comercial Niño Jesus,Liberacion,Liberacion,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.13402,-56.48511
-Comercial San Ramon,Calle San Ramon Colonia Natalio Bascon,Liberacion,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.290979,-56.365905
-Copi Nolo,Ruta 3 Gral. Elizardo Aquino 4520,Cruce Liberacion,Financiera El Comercio Saeca,(+595) 981123139,07:00-20:00,07:00-20:00,Cerrado,-24.277971,-56.424992
-Dali Comunicaciones,Ruta Liberacion Koe Pyta,Cruce Liberacion,Financiera El Comercio Saeca,(+595) 971-861967,08:00-18:00,08:00-18:00,08:00-18:00,-24.191444,-56.469988
-Electrocell,Barrio San Agustin,Liberacion,Financiera El Comercio Saeca,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-24.193489,-56.438058
-Electrodomesticos San Isidro,Ruta Py 03 Gral Aquino,Cruce Liberacion,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.30224,-56.42302
-Ero Autoservi,Ruta 8 Blas Garay Km 281 3,Cruce Liberacion,Financiera El Comercio Saeca,(+595) 973-732392,08:00-18:00,08:00-18:00,08:00-18:00,-24.195945,-56.435089
-Ferreteria Gonzalez,Ruta 8 Dr. Blas Garay 288,Liberacion,Financiera El Comercio Saeca,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-24.135223,-56.445355
-Guadamultitienda,Ruta Py 08 Dr Blas Garay Km 282,Liberacion,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.19497,-56.435284
-Las Estrellas,Ruta Gral Elizardo Aquino,Liberacion,Financiera El Comercio Saeca,(+595) 983-477897,07:30-17:30,07:30-12:00,Cerrado,-24.192423,-56.43515
-Libreria Lapiz Y Papel,Ruta Py08,Liberacion,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.230505,-56.429191
-Libreria San Jorge,Ruta Py08,Liberacion,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.158883,-56.441341
-Minimarket Vanessa,Jovenes Por La Democracia,Coronel Oviedo,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.193178,-56.436161
-Novedades Santander,Calle Virgen De Fatima Liberacion,Liberacion,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.18885,-56.416264
-Ogapy Electrotienda,Carretera Ruta Py 08 Dr Blas Garay,Liberacion,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.189401,-56.435793
-Olmedo Estigarribia Paolo Sebastian,Ruta Py08 Km 370,Liberacion,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.293528,-56.424048
-Papeleria Liberacion,Liberacion,Cruce Liberacion,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.191599,-56.43736
-Pereira Gonzalez Domiciano,Calle Liberacion,Liberacion,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.189528,-56.500048
-Rodi Multi Services,Ruta Nacional Py08 Dr Blas Garay Km 280,Cruce Liberacion,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.199468,-56.434349
-Urunaga Rojas Albert Aristides,Ruta Py 08 Dr Blas Garay,Liberación,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.191189,-56.435953
-Cis Despensa Y Carniceria 3 Hermanos,"Calle, San Pedro Lima",Lima,Cia Interamericana Servicios,(+595) 985987669,07:00-20:00,07:00-20:00,07:00-20:00,-23.88672,-56.480471
-Tanaka Accesorios,General Diaz Y Mcal Estigarribia,Lima,Financiera El Comercio Saeca,(+595) 982-731651,08:00-18:00,08:00-18:00,08:00-18:00,-23.882462,-56.483885
-Cis Comercial Urbieta,"Calle, Segundo Encuadre",Maracana,Cia Interamericana Servicios,(+9) 86131755,07:00-20:00,07:00-20:00,07:00-20:00,-24.090352,-56.070657
-Comercial San Miguel,Calle San Francisco Colonia Luz Bella,Guayaibi,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.188798,-56.084408
-Comercial San Ramon,Maracana 3 Encuadre,Maracana,Financiera El Comercio Saeca,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-24.183843,-56.027237
-Gauto Casco Yenes,Suizo Cue Maracana,Maracana,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.18769,-56.083393
-Inverfin Maracana,Calle Maracana 2º Escuadre,Maracana,Nuestra Senora De La Asuncion,(+595) 21-2891000,07:00-18:00,07:00-18:00,Cerrado,-24.11132,-56.05146
-Kiosco Jc,Maracana 1er Encuadre,Maracana,Financiera El Comercio Saeca,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-24.189611,-56.119215
-Maco Electronicos,Ruta 3 Py,Yasy Cañy,Financiera El Comercio Saeca,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-24.25951,-55.88983
-Maracana Comercial San Cayetano,4to Encuadre 6546,Curuguaty,Nuestra Senora De La Asuncion,(+595) 212891000,07:00-19:00,07:00-19:00,07:00-19:00,-24.193346,-55.958612
-Novedades Damaris,Segundo Encuadre,Maracana,Financiera El Comercio Saeca,(+595) 973-846118,08:00-18:00,08:00-18:00,Cerrado,-24.186384,-56.086632
-Og Novedades,Calle Virgen De Los Milagros Suiso Kue,Maracana,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.281087,-56.086919
-Sadi Farma,Virgen De Los Milagros,Maracana,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.273378,-56.08128
-Centro Comercial San Antonio,Nueva Toledo,Nueva Toledo,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.99209,-55.471837
-Hotel Sch,Nueva Toledo,Nueva Toledo,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.970539,-55.62275
-Toto Cell,Paso Barreto Barrio San Salvador,Paso Barreto,Financiera El Comercio Saeca,(+595) 0981123139,07:00-18:00,07:00-18:00,07:00-18:00,-23.055057,-57.127766
-Agroveterinaria El Campo,San Marcos,Paso Yobai,Financiera El Comercio Saeca,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-25.712381,-55.782045
-Comercial Valdez Chaparro Mundo Express,Ruta Nacional Py10 Las Residentas,Mauricio Jose Troche,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.723944,-56.002464
-Coop Itaju Ltda Suc Matriz,Ruta Py 10 Las Residentas,Paso Yobai,Financiera El Comercio Saeca,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-25.716987,-56.001226
-Coop Itaju Suc 1,A 300 Mts De La Esc 1931,Paso Yobai,Financiera El Comercio Saeca,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-25.820029,-55.917634
-Despensa Aquino,Nuestra Señora De La Asuncion,Paso Yobai,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.717031,-56.001358
-Enrriqueta Gimenez,Manuel O. Guerrero Y Ntra. Sra.,Paso Yobai,Financiera El Comercio Saeca,(+595) 981-123139,07:00-20:00,07:00-20:00,07:00-20:00,-25.717066,-56.001988
-Gonzalez Silvero Maria Emilia,Ruta Py10,Paso Yobay,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.81933,-55.91656
-La Economia Autoservice,Avda. La Victoria Esq. Calle Amambay,Abai,Financiera El Comercio Saeca,(+595) 981-123139,07:00-18:00,07:00-18:00,07:00-18:00,-25.845925,-55.902498
-La Tiendita De Ailen,Jose Dolores Resquin,Paso Yobai,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.714682,-56.001303
-Libreria Y Fotocopias Ysaias,Calle Sin Nombre Paralela A La Ruta 10,Paso Yobay,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.819096,-55.915738
-Novedades Yohana,Calle Colonia El Triunfo,Paso Yobay,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.697106,-55.892301
-Paso Yob Ysak De Luis Troa,Manuel Guerrero De Nuestra Se,Paso Yobai,Nuestra Senora De La Asuncion,(+595) 552-252312,08:00-18:00,08:00-18:00,Cerrado,-25.713285,-56.001554
-Paso Yobai Comercial Davalos,3 De Noviembre Curuzu,Paso Yobai,Nuestra Senora De La Asuncion,(+595) 2891000,08:00-18:00,08:00-18:00,Cerrado,-25.747194,-55.887617
-Paso Yobai Comercial El Amigo,Rodriguez De Francia Esq Mcal,Paso Yobai,Nuestra Senora De La Asuncion,(+595) 021-2891000,07:00-17:00,07:00-12:00,Cerrado,-25.841788,-55.898493
-Planchada Comercial Gonzalito,Virgen De Lourdes Planchada,Paso Yobai,Nuestra Senora De La Asuncion,(+595) 212891000,07:00-18:00,07:00-18:00,Cerrado,-25.678202,-56.079579
-Planeta Express,Torres Cue Nro 5006 Al Oeste,Paso Yobai,Financiera El Comercio Saeca,(+595) 981-123139,08:00-18:00,08:00-18:00,Cerrado,-25.832749,-55.953536
-San Miguel Comercial,Arroyo Moroti Casi Potrero Del Carmen,Paso Yobai,Nuestra Senora De La Asuncion,(+595) 21-2891000,07:00-17:00,07:00-17:00,Cerrado,-25.680224,-56.050115
-Zulma Comercial,Fulgencio Yegros,Jose Fassardi,Financiera El Comercio Saeca,(+595) 985-232078,08:00-17:00,08:00-12:00,Cerrado,-25.844608,-55.889106
-"Cantero Gonzalez, Osmar",11 De Septiembre,Raul Arcenio Oviedo,Financiera El Comercio Saeca,(+595) 981123139,07:00-18:00,07:00-18:00,Cerrado,-25.197705,-55.690524
-Comercial Micaela,Avenida Primera Lineas Mil Palo,Nueva Toledo,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.014485,-55.481138
-Pavon Batte Angela Tathiana,Dr Jose Gaspar Rodriguez De Francia,Raul A. Oviedo,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.197488,-55.600918
-R Oviedo Comercial Luz Tathiana,Carlos R Vega Y Dr Rodriguez De Francia,Raul Arcenio Oviedo,Nuestra Senora De La Asuncion,(+595) 2891000,08:00-18:00,08:00-12:00,Cerrado,-25.197444,-55.600897
-Raul Arsenio Oviedo,Calle 2da Linea 11 De Septiembre,Raul Arsenio Oviedo,Financiera El Comercio Saeca,(+595) 981-123139,07:00-20:00,07:00-20:00,09:00-20:00,-25.196791,-55.608095
-Sol Comercial,Adela Esperati A 100 Metros,Raul Arsenio Oviedo,Financiera El Comercio Saeca,(+595) 981123139,07:00-20:00,07:00-20:00,07:00-20:00,-25.196593,-55.607228
-Zulia Sa,Rodri  De Francia Esq Herm Gimenez,Raul Arsernio Oviedo,Financiera El Comercio Saeca,(+595) 21-6188000,08:00-18:00,08:00-18:00,08:00-18:00,-25.194393,-55.601835
-Almacen Consumo San Vicente,San Vicente,Repatriacion,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.566999,-55.74138
-Chacofarma,Arroyito Chacore,Repatriacion,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.550564,-55.815261
-Cis Despensa Ab,"Calle, Culantrillo",Repatriacion,Cia Interamericana Servicios,(+9) 971467564,07:00-20:00,07:00-20:00,07:00-20:00,-25.545101,-55.629402
-Cis Repa Eventos,"Avenida, Roberto Mac Namara",Repatriacion,Cia Interamericana Servicios,(+595) 9-83465433,07:00-17:00,07:00-17:00,Cerrado,-25.539331,-55.992302
-Comercial El Morocho,3ra Linea,Repatriacion,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.662913,-55.839999
-Comercial San Antonio,2da Línea - El Triunfo,Repatriación,Financiera El Comercio Saeca,(+595) 0981123139,08:00-08:00,08:00-08:00,08:00-08:00,-25.662091,-55.842219
-Cooperativa San Andres Ltda Sucursal,Frente Al Supermercado San Andres,Repatriacion,Financiera El Comercio Saeca,(+595) 981-123139,07:00-17:00,07:00-15:00,Cerrado,-25.539027,-55.890048
-Despensa Iturbe,Iturbe Linea 5ta Linea,Repatriacion,Financiera El Comercio Saeca,(+595) 984-576019,08:00-18:00,08:00-18:00,08:00-18:00,-25.589098,-55.939913
-Despensa Niño Salvador,Calle Barrientos Cue,Repatriacion,Technologies Development Of Pa,(+595) 157000,08:00-17:00,07:00-12:00,Cerrado,-25.609699,-55.847314
-Gimenez Leguizamon David Tomasa,Ruta Caaguazu A Repatriacion,Repatriacion,Financiera El Comercio Saeca,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-25.551676,-55.945263
-Hace Info,Repatriacion Planta Urbana,Repatriacion,Financiera El Comercio Saeca,(+595) 976-460037,08:00-18:00,08:00-18:00,Cerrado,-25.534893,-55.989301
-Inverfin Repatriacion,Defen Del Chaco Y 1º Junta Municipal,Repatriacion,Nuestra Senora De La Asuncion,(+595) 21-2891000,07:00-18:00,07:00-18:00,Cerrado,-25.54019,-55.99233
-Leivan Servicios,Avda.gral Bernardino Caballero,Repatriación,Financiera El Comercio Saeca,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-25.535072,-55.991774
-Lugo Cell,Repatriacion,Repatriacion,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.538325,-55.89421
-Margarita Ines Cañete Rodas,1ra Linea Eugenio A. Garay,Repatriacion,Financiera El Comercio Saeca,(+595) 981123139,07:00-18:00,07:00-18:00,Cerrado,-25.549852,-55.993116
-Multiservice Cuba,Avda. Bernardino Caballero,Repatriación,Financiera El Comercio Saeca,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-25.535174,-55.991785
-Panaderia La Esquina,Calle Segunda Linea,Repatriacion,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.609847,-56.095283
-Peralta Vazquez Laboratorio,"Avenida, Manuel A. Godoy Y E. O`leary",Caaguazu,Financiera El Comercio Saeca,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-25.538591,-55.892468
-Tino's Chopp,Irrazabal,Repatriacion,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.53858,-55.89129
-Tu Farmacia,Arroyito,Repatriacion,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.550397,-55.815651
-Yahari Cell,Repatriacion,Repatriacion,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.662198,-55.840267
-Agro Insumos Chokokue,Jose Asuncion Flores Y Tte. Rojas Silva,San Joaquin,Financiera El Comercio Saeca,(+595) 981-958481,08:00-18:00,08:00-18:00,08:00-18:00,-25.027006,-56.041418
-Ar Comercial,Colonia Juan Sinforiano Bogarii,Coronel Oviedo,Financiera El Comercio Saeca,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-25.112813,-56.053798
-"Brunito, Ferreteria",Jose Asuncion Flores,San Joaquin,Financiera El Comercio Saeca,(+595) 981123139,07:00-18:00,07:00-18:00,Cerrado,-25.027973,-56.04792
-Cis Oscar Cell,"Calle, C. Asuncion Flores",San Joaquin,Cia Interamericana Servicios,(+9) 71806715,07:00-19:00,07:00-19:00,Cerrado,-25.027359,-56.043252
-Comercial Niño Jesus,Calle Americo Martinez,San Joaquin,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.023922,-56.050619
-Comercial Virgen De Fatima,Ruta Carpacue San Joaquin,San Joaquin,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.112764,-56.05165
-Despensa Comercial Y Carniceria Katheri,San Joaquin,San Joaquin,Technologies Development Of Pa,(+595) 976-157000,08:00-17:00,08:00-12:00,Cerrado,-25.114262,-56.049184
-Despensa Ri6,San Joaquin Ri6,San Joaquin,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.031366,-56.048454
-Farmacia San Sebastian,San Joaquin,San Joaquin,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.112296,-56.052993
-Megacositas Josias,Piripoty,San Joaquin,Financiera El Comercio Saeca,(+595) 981-698442,07:00-18:00,07:00-18:00,Cerrado,-25.03861,-56.063431
-San Joaquin Oscar Cell,Carlos Asuncion Flores Y Pancha Garmedia,San Joaquin,Nuestra Senora De La Asuncion,(+595) 2891000,08:00-18:00,08:00-12:00,Cerrado,-25.027456,-56.042908
-San Cayetano Cell,Calle Barrio Centro Calle Asuncion Flore,San Joaquin,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.028066,-56.048923
-Despensa Y Carniceria Danielito,Despensa Y Carniceria Danielito Matriz,San Pablo,Financiera El Comercio Saeca,(+595) 981757518,07:00-20:00,07:00-20:00,07:00-20:00,-24.129633,-56.888515
-Offitronic,"Avenida Jejui,25 De Enero",San Pablo,Financiera El Comercio Saeca,(+959) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-24.103537,-56.868591
-Comercial 3 Bocas,Calle San Juan,San Vicente Pancholo,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.034665,-56.094647
-Computronix,Calle 25 De Dicembre San Jose Del Norte,San Vicente Pancholo,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.10149,-56.17503
-Lopez Cell,Isidro Resquin,San Vicente,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.002505,-56.131189
-Masqueda Vazquez Karen Beatriz,Calle San Juan,San Vicente Pancholo,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.072124,-56.149158
-Milamar Novedades,Avenida Primero De Mayo   Barrio Obrero,San Vicente Pancholo,Nuestra Senora De La Asuncion,(+595) 21-2891000,07:00-17:00,07:00-17:00,Cerrado,-24.005306,-56.123372
-Ortellado Sanabria Alder,Calle Sin Nombre,San Vicente Pancholo,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.005412,-56.131666
-Soluciones Dima,Calle Santa Lucia (ex Nueva Esperanza),San Vicente Pancholo,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.062678,-56.177047
-Sso Electrodomesticos,Avda San Jose,San Vicente Pancholo,Nuestra Senora De La Asuncion,(+595) 21-2891000,07:00-17:00,07:00-17:00,Cerrado,-24.009128,-56.14075
-Tienda Analia,Calle San Jose Y Petereby,San Vicente Pancholo,Financiera El Comercio Saeca,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-23.998303,-56.132621
-Trinidad Campuzano Marcelo Ariel,Av San Jose,San Vicente Pancholo,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.009246,-56.144777
-Virgo Center,San Jose Del Norte,San Jose Del Norte,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.116167,-56.17338
-Virgo Eas Unipersonal,Jejui Y Las Mercedes,San Vicente Pancholo,Nuestra Senora De La Asuncion,(+595) 21-2891000,07:00-17:00,07:00-17:00,Cerrado,-24.11613,-56.17351
-3b Reparaciones,Ruta Py 11 Juana De Lara,Santa Rosa Del Aguaray,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.827932,-56.521662
-Bodega Rey Hielo,Ruta Paraguay 11,Santa Rosa Del Aguaray,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.82737,-56.521877
-C.r Comunicaciones,Santa Rosa Del Aguaray,Santa Rosa Del Aguaray,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-23.827413,-56.521659
-Cesarito Cell,Centro Urbano,Santa Rosa Del Aguaray,Technologies Development Of Pa,(+595) 157000,08:00-17:00,07:00-12:00,Cerrado,-23.84318,-56.274614
-Cis Gestoria Inmobiliaria Dyg,"Carretera, Ruta 11 Juana Maria De Lara",Santa Rosa Del Aguaray,Cia Interamericana Servicios,(+9) 86887772,07:00-20:00,07:00-20:00,07:00-20:00,-23.826492,-56.520632
-Despensa Nae,Ruta Py 08 Dr Blas Garay Km 425,Santa Rosa Del Aguaray,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.818468,-56.513157
-Despensa Y Carniceria 2 Hermanas,Villa Del Maestro Km324,Santa Rosa Del Aguaray,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.823841,-56.512295
-Distribuidora La Familia,Ruta Nacional Py 11 Juana De Lara Km 138,Santa Rosa Del Aguaray,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.824428,-56.530554
-Emma Cell,Ruta Py11 Juana De Lara,Santa Rosa Del Aguaray,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.827938,-56.518452
-Euca Plak,Ruta 8 Doctor Blas Garay Km 423,Santa Rosa Del Aguaray,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.820704,-56.51638
-Fenix Motorepuestos Y Equipamientos,Ruta Nacional Py08 Dr Blas Garay,Santa Rosa Del Aguaray,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.822835,-56.517841
-Gap Beer Chop,Ruta Nº 8 Dr Blas Garay,Santa Rosa Del Aguaray,Financiera El Comercio Saeca,(+595) 981-123139,07:00-18:00,07:00-18:00,07:00-18:00,-23.827176,-56.518485
-Gato Instalaciones,Calle Sin Nombre,Santa Rosa Del Aguaray,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.823332,-56.518973
-Gimenez Navarro Jessica Adriana,Ruta 8 Dr Blas Garay Km 327,Santa Rosa Del Aguaray,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.811654,-56.504594
-Hd Servicios Contables,Ruta 11 Juana Maria De Lara,Sta Rosa Del Aguaray,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.827642,-56.517982
-Hg Comercial,Ruta 11 Juana Maria De Lara A 100 Metros,Santa Rosa Del Aguaray,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.830397,-56.42819
-Inverfin Santa Rosa Del Aguaray,Ruta Iii Km.324,Santa Rosa Del Aguaray,Nuestra Senora De La Asuncion,(+595) 21-2891000,07:00-18:00,07:00-18:00,Cerrado,-23.829403,-56.518715
-L Y G Comercial,Calle San Isidro,Santa Rosa Del Aguaray,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.852689,-56.298021
-Marycell,Ruta Py 08 Dr Blas Garay Km 322,Santa Rosa Del Aguaray,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.828808,-56.519043
-Minimarket Cely,Ruta Nro 8 Dr Blas Garay,Santa Rosa Del Aguaray,Financiera El Comercio Saeca,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-23.814817,-56.508072
-Novedades Bea,Ruta Py08,Santa Rosa Del Aguaray,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.779283,-56.499009
-Pelozo Sartorio Moises,Ruta 11 Juana Maria De Lara Km 130,Santa Rosa Del Aguaray,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.824704,-56.503192
-San Roque Cell,Ruta Nro 8 Blas Garay Km 327,Santa Rosa Del Aguaray,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.807589,-56.50495
-Santa Rosa Abicell Celulares,Dr. Candia C/ Primeros Concejales,Santa Rosa Del Aguaray,Nuestra Senora De La Asuncion,(+595) 21-2891000,07:00-17:00,07:00-17:00,Cerrado,-23.828795,-56.520015
-Santa Rosa Pagos Facil 2h,Ruta 8 Dr Blas Garay Km 326,Santa Rosa Del Aguaray,Nuestra Senora De La Asuncion,(+595) 2891000,07:00-18:00,07:00-18:00,Cerrado,-23.810589,-56.505652
-Sta Rosa Novaimperio,Py08 Y Py11,Santa Rosa Del Aguaray,Nuestra Senora De La Asuncion,(+595) 021-2891000,07:00-18:00,07:00-18:00,Cerrado,-23.827885,-56.518602
-Variedades Store,Avenida Santa Barbara,Santa Rosa Del Aguaray,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.841225,-56.281284
-Comercial Araceli,Calle Sin Nombre,Santa Rosa Del Aguaray,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.777582,-56.030154
-Comercial Avalos,Calle Nucleo 5 162 Asent Felipe Osorio,Santa Rosa,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.793223,-56.082257
-Despensa Meli,Ruta Py 11 Km 89 Maria Auxiliadora,Santa Rosa Del Aguaray,Financiera El Comercio Saeca,(+595) 981-123139,07:00-20:00,07:00-20:00,07:00-20:00,-23.793299,-56.083476
-Despensa Y Carniceria Hilda,Ruta 11 Juana M. De Lara Km 50,Santa Rosa Del Aguaray,Financiera El Comercio Saeca,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-23.810353,-56.062042
-Jordam Cell,Santa Rosa Del Aguaray,Santa Rosa Del Aguaray,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-23.63506,-56.025609
-Bodega Kike Josu Cell,Ruta Departamental D002 Ex Calle Ypane,Tacuati,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.45384,-56.736683
-Farmacia San Lucas Daniel,Tacuati Poty 2da Calle,Tacuati,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-23.49725,-56.806658
-Fotocopiadora Amparito,Calle Amambay,Tacuati,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.454474,-56.735535
-Fronteras Comercial,Cruce Tacuati 892,Tacuati,Financiera El Comercio Saeca,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-23.467817,-56.488611
-H Y M Emprendimientos,Calle Sin Nombre,Tacuati,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.463397,-56.739221
-Rodriguez Burgos Rigoberto,Calle Sin Nombre,Tacuati,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.698671,-56.887816
-Roperia Adri,Ypane,Tacuati,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-23.66691,-56.62132
-Comercial Alice,Toro Blanco,Toro Blanco,Financiera El Comercio Saeca,(+595) 981123139,07:00-20:00,07:00-20:00,Cerrado,-26.231997,-55.68644
-"El Toke, Super Mercado",Nuestra Señora De Las Mercedes,Abai,Financiera El Comercio Saeca,(+595) 981-123139,07:00-18:00,07:00-18:00,07:00-18:00,-26.17731,-55.496891
-Neo Multitiendas,Ntra. Sra De Las Mercedes Y Fundadores,Tavai,Financiera El Comercio Saeca,(+595) 981-387818,08:00-18:00,08:00-18:00,08:00-18:00,-26.179216,-55.507223
-Novedades Lujan,Virgen Del Carmen,Tavai,Financiera El Comercio Saeca,(+595) 981123139,07:00-20:00,07:00-20:00,07:00-20:00,-26.232281,-55.688017
-Ventas De Repuestos La Solucion,Virgen Del Carmen,Tavai,Financiera El Comercio Saeca,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-26.23218,-55.690654
-Veterinaria Fanny Luz,Avenida Nuestra Senora De Las,Tavai,Financiera El Comercio Saeca,(+595) 981-601929,07:00-17:00,07:00-17:00,Cerrado,-26.17775,-55.499237
-Alexis Comunicaciones,Mariscal Jose Felix Estigarribia,Curuguaty,Financiera El Comercio Saeca,(+595) 981757518,07:00-20:00,07:00-20:00,07:00-20:00,-24.465991,-55.696714
-Alvarenga Velazquez Maria Concepcion,Ruta Py13,Curuguaty,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.471907,-55.693893
-Carniceria J Y C,Ruta Py13 Guarani Rape Av 14 De Mayo,Curuguaty,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.47481,-55.690727
-Casa Real,Tandey Ex Jejui Guazu,San Isidro Del Curuguaty,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.478687,-55.690572
-Comercial Yostin,5ta Linea - Pastoral 0,Curuguaty,Financiera El Comercio Saeca,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-24.678194,-55.655826
-David Comunicaciones,34 Curuguatenos,Curuguaty,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.46261,-55.699333
-Fg Comunicaciones,Ruta 13 Esq Juan Jose Rotela,Curuguaty,Nuestra Senora De La Asuncion,(+595) 21-2891000,09:00-18:00,Cerrado,Cerrado,-24.474984,-55.690763
-Inverfin Curuguaty,Ygatymi 3470,Curuguaty,Nuestra Senora De La Asuncion,(+595) 21-2891000,07:00-18:00,07:00-18:00,Cerrado,-24.47101,-55.69335
-Isma Comunicaciones,Avenida Ruta Nacional Py 13,Curuguaty,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.483858,-55.686954
-Isma Comunicaciones,Mariscal Estigarribia Nro 691,Curuguaty,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.47137,-55.69426
-Nokia Cel,Julia Miranda Cueto,Curuguaty,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.472375,-55.692375
-Ruiz Diaz Gonzalez Carlos Antonio,14 De Mayo,Curuguaty,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.470982,-55.69297
-Sanchez Comercial,Nanawa,San Isidro Del Curuguaty,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.471935,-55.693742
-An Novedades,Mcal Jose Felix Estigarribia,Villa Ygatimi,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.125755,-55.644466
-Carniceria Novillo De Oro,Mariscal Estigarribia,Villa Ygatimi,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.130047,-55.645409
-Casa Lyon,Sagrada Familia,Villa Ygatimí,Financiera El Comercio Saeca,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-24.128044,-55.647416
-Farmacentro,Pedro Juan Caballero,Villa Ygatimi,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.12352,-55.643535
-Lyon Novedades,Mariscal Estigarribia,Villa Ygatimi,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.128003,-55.644802
-Magali Novedades,Doctor Raul Peña,Villa Ygatimi,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.129877,-55.64551
-Punto Market,Mariscal Estigarribia,Villa Ygatimi,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.118293,-55.643592
-Ña Norma Comercial,Ruta Departamental D005,Villa Ygatimi,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.122646,-55.650322
-Arlan Novedades,Centro Urbano,Jasy Cañy,Financiera El Comercio Saeca,(+595) 981123139,07:00-20:00,07:00-20:00,07:00-20:00,-24.522725,-55.874887
-Comercial La Rosanita,Ruta 13 Guarani Rape Ex 4ta Linea Acepar,Yasy Kany,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.634938,-55.816425
-Comercial Liz Car,Calle Sin Nombre,Yasy Cany,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.708855,-55.785368
-Comercial Soar,Las Residentas Ruta 1245,Jasy Cany,Financiera El Comercio Saeca,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-24.53558,-55.893738
-Despensa Y Carniceria N Y E,Calle Sin Nombre,Yasy Cany,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.438463,-55.975269
-Emi Cell Y Anexo Bodega,Ruta Py13,Yasy Kañy,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.618963,-55.810386
-Lidi Car,Ruta 10 Casi San Luis,Yasy Cany,Financiera El Comercio Saeca,(+595) 981-380161,07:00-20:00,08:00-18:00,08:00-14:00,-24.522438,-55.881855
-Luna Todo Ventas,Calle Sidepar Tablita,Yhu,Technologies Development Of Pa,(+595) 157000,08:00-17:00,07:00-12:00,Cerrado,-24.760879,-55.793332
-Ng Novedades,Ruta Nacional Py 13,Ruta Nacional Py 13,Financiera El Comercio Saeca,(+595) 981-123139,07:00-18:00,07:00-18:00,07:00-18:00,-24.618286,-55.813101
-Punto De Ventas Alejandrina,Frente A La Capilla San Miguel Al Norte,Yasy Kañy,Financiera El Comercio Saeca,(+595) 981123139,07:00-20:00,07:00-20:00,07:00-20:00,-24.529795,-55.888081
-Alci Cell,Cruce Ybypyta Casi Caruperami,Ybypyta,Nuestra Senora De La Asuncion,(+595) 21-2891000,09:00-18:00,Cerrado,Cerrado,-24.346832,-55.388703
-Cis Fred Cell,San Luis Yvy Pyta,Yvy Pyta,Cia Interamericana Servicios,(+595) 9-85989182,06:00-20:00,06:00-20:00,08:00-12:00,-24.338053,-55.363716
-Despensa Y Carniceria Grano De Mostaza,4 De Octubre,Yvy Pyta,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.278353,-55.272719
-Despensa Y Carpinteria Dylan,Yvypyta 1500,Yby Pyta,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.411432,-55.413138
-Dm Store,Calle Ybypyta,Yby Pyta,Financiera El Comercio Saeca,(+595) 0981123139,07:00-18:00,07:00-18:00,07:00-18:00,-24.407484,-55.396378
-Mb Punto Hogar,Calle Ybypyta 1,Yby Pyta,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.409075,-55.394863
-Ozorio Figueredo Cristian,Ruta Yby Pyta,Yby Pyta,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.40139,-55.393871
-Veterinaria Guarani,Calle Sin Nombre,Yvy Pyta,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.291742,-55.271615
-Agroveterinaria Santo Tomas,Emiliano R. 9302,Caaguazu,Financiera El Comercio Saeca,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-25.063532,-55.923488
-Despensa Fernandito,Calle Mariscal Lopez,Yhu,Technologies Development Of Pa,(+595) 157000,08:00-17:00,07:00-12:00,Cerrado,-24.856898,-55.835599
-Javis Store,Toro Kangue Central,Yhu,Financiera El Comercio Saeca,(+595) 981-123139,08:00-17:00,08:00-12:00,Cerrado,-25.171804,-55.704966
-La Esquina De Isa,Julia Miranda Cueto De Estigarribia,Yhu,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.059071,-55.921043
-Libreria Santa Teresa,1ra Linea Mcal Lopez,Yhu,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.846319,-55.811906
-Milmar Cell,Avda Virgen Del Rosario Centro,Yhu,Financiera El Comercio Saeca,(+595) 986-282869,08:00-18:00,08:00-18:00,08:00-18:00,-24.748634,-55.522761
-Ofertazo La Familia,Ruta Departamental D008 Ex Mcal Lopez,Yhu,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.858371,-55.80733
-Sandra Multiservicios,Avda. Jose Felix Estigarribia Gustavo Al,Yhu,Financiera El Comercio Saeca,(+595) 981-942913,07:00-19:30,07:00-19:30,Cerrado,-25.056699,-55.919629
-Insaurralde Arguello Wilson Gustavo,Ruta Nacional Py17,Ypehu,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.892792,-55.438481
-Kids Novedades Y Utencilios,Mcal Estigarribia,Ypehu,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.893324,-55.439607
-Meza Claudia Viviane,Mcal Estigarribia,Ypehu,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.895442,-55.44013
-Velazquez Aranda Dionisio,Ara Vera,Ypehu,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.923832,-55.993878
-Bodega La Previa,Defensores Del Chaco,San Juan Del Paraná,Financiera El Comercio Saeca,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-24.479724,-56.086355
-Comercial Elie,Defensores Del Chaco,Yrybucua,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.479557,-56.08382
-Dario Cell,Defensores Del Chaco Y San Roque,Yrybycua,Nuestra Senora De La Asuncion,(+595) 21-2891000,07:00-17:00,07:00-17:00,Cerrado,-24.479658,-56.08284
-Despensa Y Carniceria San Isidro,Centro,Yrybucua,Technologies Development Of Pa,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.50961,-56.183615
-Lopez Baez Deisy Mariela,Calle Vya Renda,Yrybucua,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.514931,-56.185095
-Medicfarma,Avda San Roque Gonzalez De Sta Cruz Y,Yrybucua,Financiera El Comercio Saeca,(+595) 976-252964,07:00-18:00,07:00-18:00,Cerrado,-24.480101,-56.083608
-Novedades Las Gemelas,Ruta Nacional 03 Gral. Aquino,Yrybucua,Financiera El Comercio Saeca,(+595) 973-883045,08:00-18:00,08:00-18:00,Cerrado,-24.52303,-56.050618
-Parra Orue Priciliano,Calle Sin Nombre,Yrybucua,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.441276,-56.163357
-San Pedro Yrybycua - Novedades Robinson,San Roque Gonzalez Y Mayor Otano,Yrybycua,Nuestra Senora De La Asuncion,(+595) 21-2891000,07:00-18:00,07:00-18:00,07:00-18:00,-24.480574,-56.082781
-Telefonia Victor Ii,San Roque Gonzalez De Santacruz,Yrybucua,Netel Internacional Sa,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.481117,-56.082874
+﻿Nombre,Direccion,Referencia,Ciudad,Departamento_WU,Red,Telefono,Horario_LV,Horario_Sab,Horario_Dom,Latitud,Longitud,Departamento,Distrito,Local_entrega
+ADRIFARMA,Calle Sin Nombre,A 2 CUADRAS DE LA CALLE 12 DE JUNIO,Hernandarias,ALTO PARANA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.418356,-54.644527,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+AGENCIA 110,Av C A Lopez C Av M R Ortellado,,Ciudad Del Este,ALTO PARANA,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-19:00,08:00-19:00,08:00-19:00,-25.29041,-54.595819,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+ANTONI VARIEDADES,Nueva Fortuna Segunda Linea,A 1000 METROS DE LA COMISARIA,Hernandarias,ALTO PARANA,FINANCIERA EL COMERCIO SAECA,(+595) 981757518,07:00-20:00,07:00-20:00,07:00-20:00,-25.238338,-54.944988,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+ARZAMENDIA PLUS SIZE,Fulgencio Yegros,ENTRE TAPE RYBA Y SAN ANTONIO,Hernandarias,ALTO PARANA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.39052,-54.64476,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+AURORA REGALOS,Curupayty 3972,CERRO CORA,Hernandarias,Alto Parana,FINANCIERA EL COMERCIO SAECA,(+595) 986-236875,08:00-18:00,08:00-18:00,08:00-18:00,-25.402395,-54.660868,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+BRIZUEÑA MEZA CIELO MARIA DE LOS ANGELES,Calle Macarena 9056,CASI PARANAGUA,Hernandarias,ALTO PARANA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.435425,-54.643339,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+CAMBIOS CHACO HERNANDARIAS SUPER CARRETE,Juan E Oleary Y Ruta 7,,Hernandarias,ALTO PARANA,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,08:00-19:00,08:00-18:00,Cerrado,-25.410525,-54.633611,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+CAMBIOS CHACO ITAIPU,Complejo Itaipu,,Hernandarias,ALTO PARANA,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,08:00-18:00,08:00-12:00,Cerrado,-25.417686,-54.617783,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+CIS MV MULTI STORE,"Avenida, Avda Las Acacias",CASI TAJY,Hernandarias,ALTO PARANA,CIA INTERAMERICANA SERVICIOS,(+9) 73743547,07:00-20:00,07:00-20:00,07:00-20:00,-25.380406,-54.650078,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+CIS PROSEGUR SUC HERNANDARIAS,Supercarretera Itaipu,"Y CONCEPCIÓN, ÁREA 6",Hernandarias,ALTO PARANA,CIA INTERAMERICANA SERVICIOS,(+21) 2892003,07:00-20:00,07:00-20:00,07:00-20:00,-25.408733,-54.632013,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+COMERCIAL LUJAN,Avda Jamaica Esq Uruguay,,Hernandarias,ALTO PARANA,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-25.416038,-54.63015,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+COMERCIAL PORTILLO,Mariscal Estigarribia,ENTRE SALTOS DEL GUAIRA Y ALTO PARANA,Hernandarias,ALTO PARANA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.406731,-54.647903,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+COMSERVIS,Nstra. Sra. De La Asuncion,Y AV. JUAN B,Hernandarias,ALTO PARANA,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,08:00-20:00,08:00-20:00,Cerrado,-25.405347,-54.643863,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+COOPERATIVA AYACAPE LTDA,Calle Boqueron,CORONEL BOGADO,Hernandarias,ALTO PARANA,FINANCIERA EL COMERCIO SAECA,(+595) 631-22154,07:15-15:45,07:30-11:30,Cerrado,-25.409897,-54.635009,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+DABO CONSULTORIA SEGURIDAD OCUPACIONAL,Nicaragua,ESQUINA ESTADOS UNIDOS,Hernandarias,ALTO PARANA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.402117,-54.626075,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+DESPENSA LARI,Avenida Honduras 375,ENTRE GUYANA Y PUERTO RICO,Hernandarias,ALTO PARANA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.406718,-54.628449,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+DESPENSA NANDO,Km.6 Avenida Monday,,Pdte Franco,ALTO PARANA,NUESTRA SENORA DE LA ASUNCION,(+595) 0212891000,07:00-18:00,07:00-12:00,Cerrado,-25.406056,-54.651211,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+DESPENSA Y COBRANZAS FALINI,Av Trébol Casi Mburucuya .,. BO. MCAL LÓPEZ,Hernandarias,ALTO PARANA,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-18:00,07:00-18:00,07:00-18:00,-25.387534,-54.647314,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+DISTRIBUIDORA GAMARRA,Avda. Mcal. Lopez C Itakyry,,Alto Parana,HERNANDARIAS,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-25.396791,-54.640185,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+EDIFICIO SANTA ELENA,Avenida Pilar,CASI BOQUERON MANZANA 11,Hernandarias,ALTO PARANA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.401557,-54.649167,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+Farmacia Astral,Calle Pira Vera,,Hernandarias,Alto Parana,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-25.430061,-54.647198,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+GMD COBRANZAS,Avenida Fulgencio Yegros,FERNANDO DE LA MORA,Hernandarias,ALTO PARANA,FINANCIERA EL COMERCIO SAECA,(+595) 981108179,07:00-20:00,07:00-20:00,07:00-20:00,-25.391778,-54.643473,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+HERNANDARIAS,Avda Ka A Esq Palo Santo,,Hernandarias,ALTO PARANA,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-20:00,07:00-20:00,09:00-20:00,-25.377858,-54.64943,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+HERNANDARIAS EJOGUA PY,Avda Fulgencio Yegros L4m54,,Hernandarias,ALTO PARANA,NUESTRA SENORA DE LA ASUNCION,(+595) 2891000,08:00-18:00,08:00-15:00,Cerrado,-25.393944,-54.641075,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+JJTECH,Calle Brasil,ESQUINA JUAN B. FLORES,Hernandarias,ALTO PARANA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.404587,-54.640778,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+LOPEZ BOGADO ANIBAL DAVID,Calle Sin Nombre,A 350MTS DE LA GRANJA LA FAMILIA,Hernandarias,ALTO PARANA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.363439,-54.663918,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+La Tienda De Ceci,Calle 1 A 2 Cuadras De La Upe,BARRIO STA. ANA,Hernandarias,ALTO PARANA,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,07:00-20:00,07:00-20:00,Cerrado,-25.426466,-54.644646,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+MINI MERCADO TRES HERMANAS,Calle Sin Nombre,A 366 METROS DE LA RUTA ACCESO CALLE 1,Hernandarias,ALTO PARANA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.430495,-54.645228,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+MULTITIENDA BOCA DE COBRANZA,Calle Fulgencio Yegros,TIMBO,Hernandarias,ALTO PARANA,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.386792,-54.651614,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+MYM VENTAS ELECTRONICA E INFORMATICA ESP,Calle Aleman Nro 4,A 100 METROS DE FARMACIA ASTRAL,Hernandarias,ALTO PARANA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.430939,-54.646442,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+OVANDO DE ACOSTA RAMONA IGNACIA,Avenida Mcal Francisco Solano Lopez,ESQUINA GRAL BRUGUEZ,Hernandarias,ALTO PARANA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.39944,-54.64332,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+OVIEDO TORRES ADRIANA BEATRIZ,Itaipu,ESQUINA CALLE SIN NOMBRE,Hernandarias,ALTO PARANA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.437515,-54.642915,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+PAGO EXPRESS GRAN VIA HERNANDARIAS,Supercarretera Itaipu,COLONIA FELIX DE AZARA,Hernandarias,ALTO PARANA,NETEL INTERNACIONAL SA,(+595) 21-4195000,08:00-20:00,08:00-20:00,08:00-13:00,-25.38883,-54.638504,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+PIEL MORENA,Avda Fulgencio Yegros,CASI PARAGUARI,Hernandarias,ALTO PARANA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.393556,-54.641325,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+PUNTO CELL,Avda. Juan B Flores,BRASIL,Hernandarias,ALTO PARANA,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,08:00-17:30,08:00-12:00,Cerrado,-25.403742,-54.641122,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+SAMUDIO FRANCO KAREN RAMONA,Calle Sin Nombre,FRENTE A LA CANCHA SINTETICA,Hernandarias,ALTO PARANA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.198105,-54.925304,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+SILVIA CELL,Cara Cara,CASI MARACANA,Hernandarias,ALTO PARANA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.43204,-54.645287,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+STAR ELECTRÓNICA,Av Fulgencio Yegros,TAPE RYBA,Hernandarias,ALTO PARANA,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.390225,-54.645221,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+STAR FASHION,Gral Fulgencio Yegros Esq Tape Ryba,,Hernandarias,ALTO PARANA,FINANCIERA EL COMERCIO SAECA,(+595) 975-163298,08:00-20:00,08:00-20:00,Cerrado,-25.390092,-54.645412,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+STORE E21,Acosta Ñu Y Tuyuti,,Hernandarias,ALTO PARANA,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,07:00-20:00,07:00-20:00,07:00-20:00,-25.400024,-54.641757,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+TECNO STORE PY,Paraguari 5,CASI FULGENCIO YEGROS,Hernandarias,ALTO PARANA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.393731,-54.641734,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+TECNOCELL,Juan Bautista Flores Nro 225,CASI AV. CESAR GIANOTTI,Hernandarias,ALTO PARANA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.405187,-54.641137,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+TIENDA 3H NOVEDADES,Avenidada Fulgencio Yegros,ENTRE R DE FRANCIA Y FDO DE LA MORA,Hernandarias,ALTO PARANA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.391146,-54.643817,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+TITO MULTISERVICIOS,Curupayty 1055,,Hernandarias,ALTO PARANA,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,08:00-19:00,08:00-19:00,Cerrado,-25.401376,-54.645472,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+TP BOCA DE COBRANZAS,Juan E. Oleary Casi Colombia,,Hernandarias,ALTO PARANA,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-25.405017,-54.643562,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+VITAL PAGOS MAS,Avenida Las Acacias,CASI KA A,Hernandarias,ALTO PARANA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.379513,-54.650955,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+XIOFARMA,Bº Santa Teresa,HERNANDARIAS,Hernandarias,ALTO PARANA,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.385583,-54.657889,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+ÑANDE TIENDA PETRO MBARETE,Ruta 1 Km 26,CASI 12 DE JUNIO,Hernandarias,ALTO PARANA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.389076,-54.646553,ALTO PARANÁ,HERNANDARIAS,Credito Agricola de Cruce Itakyry
+ANTUNEZ ADRIANO,"Calle Itakyry, A 630 Mts De Escuela",ASENTAMIENTO CHINO-KUE ITAKYRY,Itakyry,ALTO PARANA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.815949,-55.205627,ALTO PARANÁ,ITAKYRY,Lote F: Local 1 : Local de Ministerio de Agricultura de Itakyry
+BR CELLPAGO,Avenida El Mensu,CASI CALLE CERRO CORA,Itakyry,ALTO PARANA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.985926,-55.150085,ALTO PARANÁ,ITAKYRY,Lote F: Local 1 : Local de Ministerio de Agricultura de Itakyry
+DIGITAL CENTER ITAKYRY,Avda Del Mensu Y F Solano Lopez,,Itakyry,ALTO PARANA,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,07:00-20:00,07:00-20:00,07:00-20:00,-24.984521,-55.152824,ALTO PARANÁ,ITAKYRY,Lote F: Local 1 : Local de Ministerio de Agricultura de Itakyry
+FARMAVIP,Avda. El Menzu,,Itakyry,ALTO PARANA,FINANCIERA EL COMERCIO SAECA,(+595) 983-527638,07:00-18:00,07:00-18:00,Cerrado,-24.985585,-55.150441,ALTO PARANÁ,ITAKYRY,Lote F: Local 1 : Local de Ministerio de Agricultura de Itakyry
+ITAKYRY CV CREACIONES VILMA,Ruta Py21,FRENTE A LA ESCUELA VIRGEN DE FATIMA,Itakyry,ALTO PARANA,NUESTRA SENORA DE LA ASUNCION,(+595) 2891000,07:00-18:00,07:00-18:00,Cerrado,-25.062779,-54.979352,ALTO PARANÁ,ITAKYRY,Lote F: Local 1 : Local de Ministerio de Agricultura de Itakyry
+PARANA ELECTRONICOS,Cruce Mbaracayu,,Mbaracayu,ALTO PARANA,FINANCIERA EL COMERCIO SAECA,(+595) 983-382645,08:00-17:00,08:00-12:00,Cerrado,-25.09598,-54.958391,ALTO PARANÁ,ITAKYRY,Lote F: Local 1 : Local de Ministerio de Agricultura de Itakyry
+VIVI CELULARES,Km 60 Super Carretera Itaipu,,Cruce Itakyry,ALTO PARANA,FINANCIERA EL COMERCIO SAECA,(+595) 21-6188000,08:00-18:00,08:00-12:00,Cerrado,-25.093685,-54.95843,ALTO PARANÁ,ITAKYRY,Lote F: Local 1 : Local de Ministerio de Agricultura de Itakyry
+CAMBIOS CHACO SANTA RITA,Avda Rodriguez De Francia N 508,,Santa Rita,ALTO PARANA,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,08:00-18:00,08:00-12:00,Cerrado,-25.410791,-55.572723,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+CANTERO FLORENTIN JUAN ANGEL,Calle 1 Junta Municipal,A 350 METROS DEL CLUB SOL DEL ESTE,Juan Eulogio Estigarribia,CAAGUAZU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.372831,-55.694971,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+CARNES PETI SO O PORA RENDA,Calle Proceres De Mayo,CASI ROQUE GONZALEZ DE SANTACRUZ,J. Eulogio Estigarribia,CAAGUAZU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.374117,-55.695643,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+CIS DIBUS MULTIRUBROS,Barrio Centro.-curupayty 145,-CAMINO A SAN JORGE,Juan Manuel Frutos,CAAGUAZU,CIA INTERAMERICANA SERVICIOS,(+9) 75424662,07:00-20:00,07:00-20:00,Cerrado,-25.376115,-55.69764,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+CIS LIAM COMERCIAL,"Calle, Mcal. Jose Felix Estigarribia",CASI PANCHITO LOPEZ,J. Eulogio Estigarribia,CAAGUAZU,CIA INTERAMERICANA SERVICIOS,(+9) 71500771,06:00-21:00,06:00-21:00,06:00-21:00,-25.378683,-55.702677,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+CONSULTORIA CONTABLE FLORENCIANO,San Jose Obrero,CASI LAS RESIDENTAS,Dr Juan Eulogio Estigarribia,CAAGUAZU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.377602,-55.697247,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+DESPENSA JOSE,1ro De Mayo A 500 Metros De Ruta 02,,Doctor Juan Eulogio Estigarrib,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-25.374922,-55.698173,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+DR EULOGIO ESTIGARRIBIA PANAMBI VERA,Proceres De Mayo Y 12 De Junio,,Dr Eulogio Estigarribia,CAAGUAZU,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,07:00-17:00,07:00-17:00,Cerrado,-25.374246,-55.690913,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+DR EULOGIO MINI MERCADO DANIELA,Ruta 1 Torin Ruta Vii Km 235,,Dr Eulogio Estigarribia,CAAGUAZU,NUESTRA SENORA DE LA ASUNCION,(+595) 2891000,07:00-17:00,07:00-17:00,Cerrado,-25.455573,-55.496459,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+EMACELL,Calle 1ra Junta Municipal,ESQUINA EMILIANO R FERNANDEZ,J. E. Estigarribia,CAAGUAZU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.37236,-55.701036,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+GYC MULTISERVICIOS,Sucursal 2 Residentas Barrio San Blas,SUPERMERCADO MEGAS4.,Campo 9,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 973-238589,08:00-21:00,08:00-21:00,08:00-21:00,-25.363734,-55.697705,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+GYC MULTISERVICIOS,Sucursal 1 Barrio Ma. Auxiliadora,SUPERMERCADO LOPEZ.,Campo 9,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 973-238589,08:00-21:00,08:00-21:00,08:00-21:00,-25.358227,-55.709362,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+GYC MULTISERVICIOS,Matriz 1de Mayo Calle Eleno Benitez,SUPERMERCADO MEGAS 2.,Campo 9,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 973-238589,08:00-21:00,08:00-21:00,08:00-21:00,-25.358179,-55.719686,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+GYC MULTISERVICIOS SUCURSAL 4,Fraccion Marito,ENTRE PASO DE PATRIA,Dr. J. Eulogio Estigarribia,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 81-123139,07:00-19:00,07:00-19:00,07:00-19:00,-25.364283,-55.710559,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+INVERFIN JUAN E ESTIGARRIBIA,Py07 Km 215,,Juan Eulogio Estigarribia,CAAGUAZU,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,07:00-18:00,07:00-18:00,Cerrado,-25.37875,-55.69955,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+MARTINEZ LEZCANO CELESTE VALENTINA,Calle 1 De Mayo,CASI INDEPENDENCIA NACIONAL,Dr. Juan Eulogio Estigarribia,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,07:00-18:00,07:00-18:00,Cerrado,-25.360477,-55.704979,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+METALURGICA CALLE 2,Independencia N Y Boqueron,,Dr Eulogio Estigarribia,CAAGUAZU,NUESTRA SENORA DE LA ASUNCION,(+595) 2891000,08:00-18:00,08:00-18:00,Cerrado,-25.370468,-55.707099,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+MIGUELITO COMERCIAL,Calle Jose Asuncion Flores Entre Mariano,GONZALEZ Y EMILIANO R FERNANDEZ,Dr Juan Eulogio Estigarribia,DR JUAN EULOGIO ESTIGARRIBIA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.378675,-55.702038,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+MONSE NOVEDADES Y CELULARES,Independencia Nacional,ESQUINA JACINTO ESCOBAR,Juan Eulogio Estigarribia,CAAGUAZU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.374348,-55.69431,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+MOVIL CENTER,Jose Asuncion Flores,CASI 15 DE AGOSTO,Juan Eulogio Estigarribia,CAAGUAZU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.37849,-55.705364,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+MOVIL CENTER,Avenida Independencia Nacional,CASI JOSE ASUNCION FLORES,Juan Eulogio Estigarribia,CAAGUAZU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.377806,-55.707949,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+NL CENTER,Asuncion Flores C Enfr. Del Chaco,,Dr. J. Eulogio Estigarribia,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-18:00,07:00-18:00,07:00-18:00,-25.378576,-55.706272,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+NSA PY CAMPO 9,Ruta 7 Km 213 Entre Jose Asuncion,Y HEMILIANO FERNANDEZ,Campo 9,ALTO PARANA,NUESTRA SENORA DE LA ASUNCION,(+595) 528-222778,07:00-17:00,07:00-17:00,Cerrado,-25.378751,-55.701969,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+REFACIL CNB CAMPO 9,Jose Asuncion Flores Esq 15 De Agosto,,Juan Eulogio Estigarribia,CAAGUAZU,NUESTRA SENORA DE LA ASUNCION,(+595) 2891000,08:00-18:00,08:00-18:00,Cerrado,-25.378081,-55.705163,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+RICHTER HARDER MARTIN DANIEL,San Jose 3254,,Dr Juan Eulogio Estigarribia,CAAGUAZU,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,08:00-17:00,08:00-12:00,Cerrado,-25.37591,-55.69778,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+RINCON DEL TAMBERO,Dr Juan Eulogio Estigarribia,CAAGUAZU,Dr Juan Eulogio Estigarribia,CAAGUAZU,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.371259,-55.713733,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+RL MULTISERVICIOS,Calle 1ro De Mayo,A 471 M DE LA CALLE ELENO BENITEZ,Dr. Juan Eulogio Estigarribia,CAAGUAZU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.357411,-55.716261,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+SOSA QUIÑONEZ HERNAN,Proceres De Mayo,CASI 15 DE AGOSTO,Dr Juan Eulogio Estigarribia,CAAGUAZU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.373377,-55.703945,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+UENO X J. EULOGIO ESTIGARRIBIA,Avda. Bernardino Caballero,E SAN LORENZO,J. Eulogio Estigarribia,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,00:00-23:59,00:00-23:59,00:00-23:59,-25.378903,-55.696056,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+VIP GROUP S A,Juan Eulogio Estigarribia,,Campo 9,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 21-2377029,08:30-18:45,08:00-11:45,Cerrado,-25.377872,-55.700419,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+VIRTUAL PLANET,Jose Asuncion Flores C,CARLOS ANTONIO LOPEZ,Doctor Juan Eulogio Estigarrib,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-25.378288,-55.705355,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+ZULIA SA,J Asuncion Flores Casi Enfer Del Chaco,,J E Estigarribia,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 21-6188000,08:00-18:00,08:00-18:00,08:00-18:00,-25.378575,-55.702985,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+ZULIA SA,Toledo Centro,,Toledo,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 21-6188000,08:00-18:00,08:00-18:00,08:00-18:00,-25.37718,-55.704056,CAAGUAZÚ,DR. J. EULOGIO ESTIGARRIBIA,Salón Multiuso Juan Eulogio Estigarribia
+CENTRO COMERCIAL SAN ANTONIO,Nueva Toledo,NUEVA TOLEDO,Nueva Toledo,CAAGUAZU,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.99209,-55.471837,CAAGUAZÚ,NUEVA TOLEDO,Polideportivo Cristo Rey Nueva Toledo
+HOTEL SCH,Nueva Toledo,CASCO URBANO,Nueva Toledo,CAAGUAZU,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.970539,-55.62275,CAAGUAZÚ,NUEVA TOLEDO,Polideportivo Cristo Rey Nueva Toledo
+"CANTERO GONZALEZ, OSMAR",11 De Septiembre,,Raul Arcenio Oviedo,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,07:00-18:00,07:00-18:00,Cerrado,-25.197705,-55.690524,CAAGUAZÚ,RAÚL ARSENIO OVIEDO,Municipalidad Raúl Arsenio Oviedo
+COMERCIAL MICAELA,Avenida Primera Lineas Mil Palo,200 MTS DE LA ESCUELA LUIS ALFONSO,Nueva Toledo,CAAGUAZU,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.014485,-55.481138,CAAGUAZÚ,RAÚL ARSENIO OVIEDO,Municipalidad Raúl Arsenio Oviedo
+PAVON BATTE ANGELA TATHIANA,Dr Jose Gaspar Rodriguez De Francia,ENTRE CARLOS VEGA Y RAUL A OVIEDO,Raul A. Oviedo,CAAGUAZU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.197488,-55.600918,CAAGUAZÚ,RAÚL ARSENIO OVIEDO,Municipalidad Raúl Arsenio Oviedo
+R OVIEDO COMERCIAL LUZ TATHIANA,Carlos R Vega Y Dr Rodriguez De Francia,,Raul Arcenio Oviedo,CAAGUAZU,NUESTRA SENORA DE LA ASUNCION,(+595) 2891000,08:00-18:00,08:00-12:00,Cerrado,-25.197444,-55.600897,CAAGUAZÚ,RAÚL ARSENIO OVIEDO,Municipalidad Raúl Arsenio Oviedo
+RAUL ARSENIO OVIEDO,Calle 2da Linea 11 De Septiembre,CASI ADELA SPERATTI,Raul Arsenio Oviedo,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-20:00,07:00-20:00,09:00-20:00,-25.196791,-55.608095,CAAGUAZÚ,RAÚL ARSENIO OVIEDO,Municipalidad Raúl Arsenio Oviedo
+SOL COMERCIAL,Adela Esperati A 100 Metros,DE LA CANCHA MUNICIPAL,Raul Arsenio Oviedo,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,07:00-20:00,07:00-20:00,07:00-20:00,-25.196593,-55.607228,CAAGUAZÚ,RAÚL ARSENIO OVIEDO,Municipalidad Raúl Arsenio Oviedo
+UENO X LIMPIO,Ruta. Gral. Aquino C Mcal. Estigarribia,,Limpio,CENTRAL,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,00:00-23:59,00:00-23:59,00:00-23:59,-25.168464,-55.475509,CAAGUAZÚ,RAÚL ARSENIO OVIEDO,Municipalidad Raúl Arsenio Oviedo
+UENO X OBLIGADO,Avda. Gaspar R. De Francia Y Col. Unidas,,Obligado,ITAPUA,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,00:00-23:59,00:00-23:59,00:00-23:59,-25.059544,-55.632909,CAAGUAZÚ,RAÚL ARSENIO OVIEDO,Municipalidad Raúl Arsenio Oviedo
+ZULIA SA,Rodri De Francia Esq Herm Gimenez,,Raul Arsernio Oviedo,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 21-6188000,08:00-18:00,08:00-18:00,08:00-18:00,-25.194393,-55.601835,CAAGUAZÚ,RAÚL ARSENIO OVIEDO,Municipalidad Raúl Arsenio Oviedo
+ALMACEN CONSUMO SAN VICENTE,San Vicente,REPATRIACIÓN,Repatriacion,CAAGUAZU,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.566999,-55.74138,CAAGUAZÚ,REPATRIACIÓN,ALAT Repatriacion Agencia Local De Asistencia Tecnica
+CHACOFARMA,Arroyito Chacore,50 METROS DE LA COMISARIA 226,Repatriacion,CAAGUAZU,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.550564,-55.815261,CAAGUAZÚ,REPATRIACIÓN,ALAT Repatriacion Agencia Local De Asistencia Tecnica
+CIS DESPENSA AB,"Calle, Culantrillo",PRIMERA LINEA. INTERIOR,Repatriacion,CAAGUAZU,CIA INTERAMERICANA SERVICIOS,(+9) 971467564,07:00-20:00,07:00-20:00,07:00-20:00,-25.545101,-55.629402,CAAGUAZÚ,REPATRIACIÓN,ALAT Repatriacion Agencia Local De Asistencia Tecnica
+CIS REPA EVENTOS,"Avenida, Roberto Mac Namara",AVDA. CARLOS ANTONIO LOPEZ,Repatriacion,CAAGUAZU,CIA INTERAMERICANA SERVICIOS,(+595) 9-83465433,07:00-17:00,07:00-17:00,Cerrado,-25.539331,-55.992302,CAAGUAZÚ,REPATRIACIÓN,ALAT Repatriacion Agencia Local De Asistencia Tecnica
+COMERCIAL EL MOROCHO,3ra Linea,CASI 2DA LINEA,Repatriacion,CAAGUAZU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.662913,-55.839999,CAAGUAZÚ,REPATRIACIÓN,ALAT Repatriacion Agencia Local De Asistencia Tecnica
+COMERCIAL SAN ANTONIO,2da Línea - El Triunfo,,Repatriación,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,08:00-08:00,08:00-08:00,08:00-08:00,-25.662091,-55.842219,CAAGUAZÚ,REPATRIACIÓN,ALAT Repatriacion Agencia Local De Asistencia Tecnica
+COOPERATIVA SAN ANDRES LTDA SUCURSAL,Frente Al Supermercado San Andres,,Repatriacion,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-17:00,07:00-15:00,Cerrado,-25.539027,-55.890048,CAAGUAZÚ,REPATRIACIÓN,ALAT Repatriacion Agencia Local De Asistencia Tecnica
+DESPENSA ITURBE,Iturbe Linea 5ta Linea,,Repatriacion,Caaguazu,FINANCIERA EL COMERCIO SAECA,(+595) 984-576019,08:00-18:00,08:00-18:00,08:00-18:00,-25.589098,-55.939913,CAAGUAZÚ,REPATRIACIÓN,ALAT Repatriacion Agencia Local De Asistencia Tecnica
+DESPENSA NIÑO SALVADOR,Calle Barrientos Cue,9055 CASA,Repatriacion,CAAGUAZU,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 157000,08:00-17:00,07:00-12:00,Cerrado,-25.609699,-55.847314,CAAGUAZÚ,REPATRIACIÓN,ALAT Repatriacion Agencia Local De Asistencia Tecnica
+GIMENEZ LEGUIZAMON DAVID TOMASA,Ruta Caaguazu A Repatriacion,,Repatriacion,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-25.551676,-55.945263,CAAGUAZÚ,REPATRIACIÓN,ALAT Repatriacion Agencia Local De Asistencia Tecnica
+HACE INFO,Repatriacion Planta Urbana,,Repatriacion,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 976-460037,08:00-18:00,08:00-18:00,Cerrado,-25.534893,-55.989301,CAAGUAZÚ,REPATRIACIÓN,ALAT Repatriacion Agencia Local De Asistencia Tecnica
+INVERFIN REPATRIACION,Defen Del Chaco Y 1º Junta Municipal,,Repatriacion,CAAGUAZU,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,07:00-18:00,07:00-18:00,Cerrado,-25.54019,-55.99233,CAAGUAZÚ,REPATRIACIÓN,ALAT Repatriacion Agencia Local De Asistencia Tecnica
+LEIVAN SERVICIOS,Avda.gral Bernardino Caballero,C/ROQUE GONZÁLEZ DE SANTA CRUZ,Repatriación,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-25.535072,-55.991774,CAAGUAZÚ,REPATRIACIÓN,ALAT Repatriacion Agencia Local De Asistencia Tecnica
+LUGO CELL,Repatriacion,2DA LINEA IRRAZABAL NORTE,Repatriacion,CAAGUAZU,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.538325,-55.89421,CAAGUAZÚ,REPATRIACIÓN,ALAT Repatriacion Agencia Local De Asistencia Tecnica
+MARGARITA INES CAÑETE RODAS,1ra Linea Eugenio A. Garay,,Repatriacion,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,07:00-18:00,07:00-18:00,Cerrado,-25.549852,-55.993116,CAAGUAZÚ,REPATRIACIÓN,ALAT Repatriacion Agencia Local De Asistencia Tecnica
+MULTISERVICE CUBA,Avda. Bernardino Caballero,,Repatriación,CAAGUAZÚ,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-25.535174,-55.991785,CAAGUAZÚ,REPATRIACIÓN,ALAT Repatriacion Agencia Local De Asistencia Tecnica
+PANADERIA LA ESQUINA,Calle Segunda Linea,TACURU PYTA,Repatriacion,CAAGUAZU,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.609847,-56.095283,CAAGUAZÚ,REPATRIACIÓN,ALAT Repatriacion Agencia Local De Asistencia Tecnica
+PERALTA VAZQUEZ LABORATORIO,"Avenida, Manuel A. Godoy Y E. O`leary",SANLORENZO,Caaguazu,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-25.538591,-55.892468,CAAGUAZÚ,REPATRIACIÓN,ALAT Repatriacion Agencia Local De Asistencia Tecnica
+TINO'S CHOPP,Irrazabal,2DA LINEA,Repatriacion,CAAGUAZU,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.53858,-55.89129,CAAGUAZÚ,REPATRIACIÓN,ALAT Repatriacion Agencia Local De Asistencia Tecnica
+TU FARMACIA,Arroyito,CHACORE,Repatriacion,CAAGUAZU,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.550397,-55.815651,CAAGUAZÚ,REPATRIACIÓN,ALAT Repatriacion Agencia Local De Asistencia Tecnica
+YAHARI CELL,Repatriacion,EL TRIUNFO,Repatriacion,CAAGUAZU,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.662198,-55.840267,CAAGUAZÚ,REPATRIACIÓN,ALAT Repatriacion Agencia Local De Asistencia Tecnica
+AGRO INSUMOS CHOKOKUE,Jose Asuncion Flores Y Tte. Rojas Silva,,San Joaquin,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 981-958481,08:00-18:00,08:00-18:00,08:00-18:00,-25.027006,-56.041418,CAAGUAZÚ,SAN JOAQUÍN,Tinglado Municipal San Joaquin Piri Poty
+AR COMERCIAL,Colonia Juan Sinforiano Bogarii,,Coronel Oviedo,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-25.112813,-56.053798,CAAGUAZÚ,SAN JOAQUÍN,Tinglado Municipal San Joaquin Piri Poty
+"BRUNITO, FERRETERIA",Jose Asuncion Flores,C PALMA,San Joaquin,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,07:00-18:00,07:00-18:00,Cerrado,-25.027973,-56.04792,CAAGUAZÚ,SAN JOAQUÍN,Tinglado Municipal San Joaquin Piri Poty
+CIS OSCAR CELL,"Calle, C. Asuncion Flores",C PANCHA GARMENDIA,San Joaquin,CAAGUAZU,CIA INTERAMERICANA SERVICIOS,(+9) 71806715,07:00-19:00,07:00-19:00,Cerrado,-25.027359,-56.043252,CAAGUAZÚ,SAN JOAQUÍN,Tinglado Municipal San Joaquin Piri Poty
+COMERCIAL NIÑO JESUS,Calle Americo Martinez,CERRO CORA BARRIO YBU,San Joaquin,CAAGUAZU,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.023922,-56.050619,CAAGUAZÚ,SAN JOAQUÍN,Tinglado Municipal San Joaquin Piri Poty
+COMERCIAL VIRGEN DE FATIMA,Ruta Carpacue San Joaquin,A 50 M DEL REGISTRO CIVIL JUAN BOGARIN,San Joaquin,CAAGUAZU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.112764,-56.05165,CAAGUAZÚ,SAN JOAQUÍN,Tinglado Municipal San Joaquin Piri Poty
+DESPENSA COMERCIAL Y CARNICERIA KATHERI,San Joaquin,JUAN S BOGARIN,San Joaquin,CAAGUAZU,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976-157000,08:00-17:00,08:00-12:00,Cerrado,-25.114262,-56.049184,CAAGUAZÚ,SAN JOAQUÍN,Tinglado Municipal San Joaquin Piri Poty
+DESPENSA RI6,San Joaquin Ri6,BOQUERON,San Joaquin,CAAGUAZU,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.031366,-56.048454,CAAGUAZÚ,SAN JOAQUÍN,Tinglado Municipal San Joaquin Piri Poty
+FARMACIA SAN SEBASTIAN,San Joaquin,JUAN S BOGARIN,San Joaquin,CAAGUAZU,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.112296,-56.052993,CAAGUAZÚ,SAN JOAQUÍN,Tinglado Municipal San Joaquin Piri Poty
+MEGACOSITAS JOSIAS,Piripoty,CARLOS ANTONIO LOPEZ,San Joaquin,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 981-698442,07:00-18:00,07:00-18:00,Cerrado,-25.03861,-56.063431,CAAGUAZÚ,SAN JOAQUÍN,Tinglado Municipal San Joaquin Piri Poty
+SAN JOAQUIN OSCAR CELL,Carlos Asuncion Flores Y Pancha Garmedia,,San Joaquin,CAAGUAZU,NUESTRA SENORA DE LA ASUNCION,(+595) 2891000,08:00-18:00,08:00-12:00,Cerrado,-25.027456,-56.042908,CAAGUAZÚ,SAN JOAQUÍN,Tinglado Municipal San Joaquin Piri Poty
+San Cayetano Cell,Calle Barrio Centro Calle Asuncion Flore,OLIVA Y ESTRELLA,San Joaquin,CAAGUAZU,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.028066,-56.048923,CAAGUAZÚ,SAN JOAQUÍN,Tinglado Municipal San Joaquin Piri Poty
+ALEXIS COMUNICACIONES,Mariscal Jose Felix Estigarribia,,Curuguaty,CANINDEYU,FINANCIERA EL COMERCIO SAECA,(+595) 981757518,07:00-20:00,07:00-20:00,07:00-20:00,-24.465991,-55.696714,CAAGUAZÚ,VILLA CURUGUATY-2,Municipalidad de Curuguaty
+ALVARENGA VELAZQUEZ MARIA CONCEPCION,Ruta Py13,ESQUINA NANAWA,Curuguaty,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.471907,-55.693893,CAAGUAZÚ,VILLA CURUGUATY-2,Municipalidad de Curuguaty
+CARNICERIA J Y C,Ruta Py13 Guarani Rape Av 14 De Mayo,CASI MAYOR RAMOS,Curuguaty,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.47481,-55.690727,CAAGUAZÚ,VILLA CURUGUATY-2,Municipalidad de Curuguaty
+CASA REAL,Tandey Ex Jejui Guazu,CASI MARISCAL ESTIGARRIBIA,San Isidro Del Curuguaty,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.478687,-55.690572,CAAGUAZÚ,VILLA CURUGUATY-2,Municipalidad de Curuguaty
+COMERCIAL YOSTIN,5ta Linea - Pastoral 0,,Curuguaty,CANINDEYU,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-24.678194,-55.655826,CAAGUAZÚ,VILLA CURUGUATY-2,Municipalidad de Curuguaty
+DAVID COMUNICACIONES,34 Curuguatenos,CASI CURUPAY,Curuguaty,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.46261,-55.699333,CAAGUAZÚ,VILLA CURUGUATY-2,Municipalidad de Curuguaty
+FG COMUNICACIONES,Ruta 13 Esq Juan Jose Rotela,,Curuguaty,CANINDEYU,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,09:00-18:00,Cerrado,Cerrado,-24.474984,-55.690763,CAAGUAZÚ,VILLA CURUGUATY-2,Municipalidad de Curuguaty
+INVERFIN CURUGUATY,Ygatymi 3470,,Curuguaty,CANINDEYU,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,07:00-18:00,07:00-18:00,Cerrado,-24.47101,-55.69335,CAAGUAZÚ,VILLA CURUGUATY-2,Municipalidad de Curuguaty
+ISMA COMUNICACIONES,Avenida Ruta Nacional Py 13,CASI CALLE SIN NOMBRE,Curuguaty,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.483858,-55.686954,CAAGUAZÚ,VILLA CURUGUATY-2,Municipalidad de Curuguaty
+ISMA COMUNICACIONES,Mariscal Estigarribia Nro 691,CASI CARLOS ANTONIO LOPEZ,Curuguaty,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.47137,-55.69426,CAAGUAZÚ,VILLA CURUGUATY-2,Municipalidad de Curuguaty
+NOKIA CEL,Julia Miranda Cueto,CASI EUSEBIO AYALA,Curuguaty,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.472375,-55.692375,CAAGUAZÚ,VILLA CURUGUATY-2,Municipalidad de Curuguaty
+RUIZ DIAZ GONZALEZ CARLOS ANTONIO,14 De Mayo,ENTRE CARLOS ANTONIO LOPEZ Y NANAWA,Curuguaty,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.470982,-55.69297,CAAGUAZÚ,VILLA CURUGUATY-2,Municipalidad de Curuguaty
+SANCHEZ COMERCIAL,Nanawa,ENTRE MARISCAL ESTIGARRIBIA Y 14 DE MAYO,San Isidro Del Curuguaty,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.471935,-55.693742,CAAGUAZÚ,VILLA CURUGUATY-2,Municipalidad de Curuguaty
+UENO X CURUGUATY,Avda. 14 De Mayo Y Julia Miranda Cueto,,Curuguaty,CANINDEYU,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,00:00-23:59,00:00-23:59,00:00-23:59,-24.472707,-55.694409,CAAGUAZÚ,VILLA CURUGUATY-2,Municipalidad de Curuguaty
+AGROVETERINARIA SANTO TOMAS,Emiliano R. 9302,,Caaguazu,YHU,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-25.063532,-55.923488,CAAGUAZÚ,YHÚ-1,Municipalidad de Yhú.
+DESPENSA FERNANDITO,Calle Mariscal Lopez,YHU,Yhu,CAAGUAZU,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 157000,08:00-17:00,07:00-12:00,Cerrado,-24.856898,-55.835599,CAAGUAZÚ,YHÚ-1,Municipalidad de Yhú.
+JAVIS STORE,Toro Kangue Central,,Yhu,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,08:00-17:00,08:00-12:00,Cerrado,-25.171804,-55.704966,CAAGUAZÚ,YHÚ-1,Municipalidad de Yhú.
+LA ESQUINA DE ISA,Julia Miranda Cueto De Estigarribia,ESQUINA RAUL A. OVIEDO,Yhu,CAAGUAZU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.059071,-55.921043,CAAGUAZÚ,YHÚ-1,Municipalidad de Yhú.
+LIBRERIA SANTA TERESA,1ra Linea Mcal Lopez,YHU,Yhu,CAAGUAZU,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.846319,-55.811906,CAAGUAZÚ,YHÚ-1,Municipalidad de Yhú.
+MILMAR CELL,Avda Virgen Del Rosario Centro,,Yhu,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 986-282869,08:00-18:00,08:00-18:00,08:00-18:00,-24.748634,-55.522761,CAAGUAZÚ,YHÚ-1,Municipalidad de Yhú.
+OFERTAZO LA FAMILIA,Ruta Departamental D008 Ex Mcal Lopez,CASI CALLE SIN NOMBRE KM 113,Yhu,CAAGUAZU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.858371,-55.80733,CAAGUAZÚ,YHÚ-1,Municipalidad de Yhú.
+SANDRA MULTISERVICIOS,Avda. Jose Felix Estigarribia Gustavo Al,,Yhu,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 981-942913,07:00-19:30,07:00-19:30,Cerrado,-25.056699,-55.919629,CAAGUAZÚ,YHÚ-1,Municipalidad de Yhú.
+ABAI CASA SILVA,Avenida Principal Tupa Renda,,Abai,CAAZAPA,NUESTRA SENORA DE LA ASUNCION,(+595) 2891000,07:00-18:00,07:00-18:00,Cerrado,-25.877107,-55.63028,CAAZAPÁ,ABAÍ,La casa de la cultura
+ABAI MARIA 2 TRD,Avai 9001 Corazon De Jesus,,Abai,CAAZAPA,NUESTRA SENORA DE LA ASUNCION,(+595) 2891000,07:00-18:00,07:00-18:00,Cerrado,-26.046107,-55.943085,CAAZAPÁ,ABAÍ,La casa de la cultura
+AUTOSERVI SAN VALENTIN,Principal Atanacio Lopez A 800mt,,Abaí,CAAZAPÁ,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-26.031708,-55.955949,CAAZAPÁ,ABAÍ,La casa de la cultura
+COMERCIAL CARLOS,Carlos Antonio Lopez,,Abaí,CAAZAPÁ,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-26.034986,-55.970285,CAAZAPÁ,ABAÍ,La casa de la cultura
+CRISTIAN CELL,Calle A 100 M Del Oratorio San Luis,AL SUR - TARUMA,Abai,CAAZAPA,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-25.914584,-55.808098,CAAZAPÁ,ABAÍ,La casa de la cultura
+DESPENSA 6 DE ENERO,Avai Taruma,100 MTS DE LA ESCUELA SAN MARCOS,Taruma,CAAZAPA,CIA INTERAMERICANA SERVICIOS,(+595) 9-72766727,07:00-19:00,07:00-19:00,08:00-12:00,-25.923142,-55.821372,CAAZAPÁ,ABAÍ,La casa de la cultura
+DESPENSA ÑA BLANCA,Ruta 3 De Mayo Capiitindy Caazapa,,Caazapa,CAAZAPA,FINANCIERA EL COMERCIO SAECA,(+595) 984-777329,08:00-18:00,08:00-18:00,08:00-18:00,-26.010268,-55.900722,CAAZAPÁ,ABAÍ,La casa de la cultura
+ELI CEL,Ruta Departamental D044 Y Las Residentas,,Abai,CAAZAPA,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-25.864323,-55.773815,CAAZAPÁ,ABAÍ,La casa de la cultura
+INVERFIN TUPARENDA,Distrito Abai Fracción Tuparenda,,Tuparenda,CAAZAPA,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,07:00-18:00,07:00-18:00,Cerrado,-25.87622,-55.62877,CAAZAPÁ,ABAÍ,La casa de la cultura
+MIL - ULI COMERCIA,Cesar Santiago Morel E/ San José Obrero,,Abai,CAAZAPA,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,07:00-17:00,07:00-17:00,Cerrado,-26.038552,-55.944835,CAAZAPÁ,ABAÍ,La casa de la cultura
+ROCCEL,San Agustin,,Abai,CAAZAPA,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,06:00-18:00,06:00-18:00,Cerrado,-25.859163,-55.799638,CAAZAPÁ,ABAÍ,La casa de la cultura
+Comercial Alice,Toro Blanco,,Toro Blanco,CAAZAPA,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,07:00-20:00,07:00-20:00,Cerrado,-26.231997,-55.68644,CAAZAPÁ,TAVAÍ,Centro Comercial y Cultural de Tava'i
+"EL TOKE, SUPER MERCADO",Nuestra Señora De Las Mercedes,ESQ. INDEPENDENCIA,Abai,CAAZAPA,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-18:00,07:00-18:00,07:00-18:00,-26.17731,-55.496891,CAAZAPÁ,TAVAÍ,Centro Comercial y Cultural de Tava'i
+NEO MULTITIENDAS,Ntra. Sra De Las Mercedes Y Fundadores,,Tavai,CAAZAPA,FINANCIERA EL COMERCIO SAECA,(+595) 981-387818,08:00-18:00,08:00-18:00,08:00-18:00,-26.179216,-55.507223,CAAZAPÁ,TAVAÍ,Centro Comercial y Cultural de Tava'i
+NOVEDADES LUJAN,Virgen Del Carmen,,Tavai,CAAZAPA,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,07:00-20:00,07:00-20:00,07:00-20:00,-26.232281,-55.688017,CAAZAPÁ,TAVAÍ,Centro Comercial y Cultural de Tava'i
+VENTAS DE REPUESTOS LA SOLUCION,Virgen Del Carmen,A 200 MTS AL OESTE DEL HORATORIO,Tavai,CAAZAPA,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-26.23218,-55.690654,CAAZAPÁ,TAVAÍ,Centro Comercial y Cultural de Tava'i
+VETERINARIA FANNY LUZ,Avenida Nuestra Senora De Las,CALLE DEL MAESTRO Y BERNARDINO,Tavai,CAAZAPA,FINANCIERA EL COMERCIO SAECA,(+595) 981-601929,07:00-17:00,07:00-17:00,Cerrado,-26.17775,-55.499237,CAAZAPÁ,TAVAÍ,Centro Comercial y Cultural de Tava'i
+CIS COMERCIAL URBIETA,"Calle, Segundo Encuadre","CALLE, SEGUNDO ENCUADRE",Maracana,CANINDEYU,CIA INTERAMERICANA SERVICIOS,(+9) 86131755,07:00-20:00,07:00-20:00,07:00-20:00,-24.090352,-56.070657,CANINDEYÚ,MARACANÁ,Municipalidad de Maracana
+COMERCIAL SAN MIGUEL,Calle San Francisco Colonia Luz Bella,A 100 M DE LA MUNICIPALIDAD DE MARACANA,Guayaibi,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.188798,-56.084408,CANINDEYÚ,MARACANÁ,Municipalidad de Maracana
+COMERCIAL SAN RAMON,Maracana 3 Encuadre,,Maracana,CANINDEYU,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-24.183843,-56.027237,CANINDEYÚ,MARACANÁ,Municipalidad de Maracana
+GAUTO CASCO YENES,Suizo Cue Maracana,CASI CALLE SIN NOMBRE,Maracana,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.18769,-56.083393,CANINDEYÚ,MARACANÁ,Municipalidad de Maracana
+INVERFIN MARACANA,Calle Maracana 2º Escuadre,,Maracana,SAN PEDRO,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,07:00-18:00,07:00-18:00,Cerrado,-24.11132,-56.05146,CANINDEYÚ,MARACANÁ,Municipalidad de Maracana
+KIOSCO JC,Maracana 1er Encuadre,,Maracana,CANINDEYU,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-24.189611,-56.119215,CANINDEYÚ,MARACANÁ,Municipalidad de Maracana
+MACO ELECTRONICOS,Ruta 3 Py,A 100 METROS DE LA MUNICIPALIDAD,Yasy Cañy,CANINDEYU,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-24.25951,-55.88983,CANINDEYÚ,MARACANÁ,Municipalidad de Maracana
+MARACANA COMERCIAL SAN CAYETANO,4to Encuadre 6546,,Curuguaty,CANINDEYU,NUESTRA SENORA DE LA ASUNCION,(+595) 212891000,07:00-19:00,07:00-19:00,07:00-19:00,-24.193346,-55.958612,CANINDEYÚ,MARACANÁ,Municipalidad de Maracana
+NOVEDADES DAMARIS,Segundo Encuadre,CALLE MARIA AUXILIADORA,Maracana,CANINDEYU,FINANCIERA EL COMERCIO SAECA,(+595) 973-846118,08:00-18:00,08:00-18:00,Cerrado,-24.186384,-56.086632,CANINDEYÚ,MARACANÁ,Municipalidad de Maracana
+OG NOVEDADES,Calle Virgen De Los Milagros Suiso Kue,FRENTE A LA CAPILLA VIRGEN DEL ROSARIO,Maracana,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.281087,-56.086919,CANINDEYÚ,MARACANÁ,Municipalidad de Maracana
+SADI FARMA,Virgen De Los Milagros,CASI CALLE SIN NOMBRE,Maracana,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.273378,-56.08128,CANINDEYÚ,MARACANÁ,Municipalidad de Maracana
+AN NOVEDADES,Mcal Jose Felix Estigarribia,NUESTRA SENORA VIRGEN DEL CARMEN,Villa Ygatimi,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.125755,-55.644466,CANINDEYÚ,VILLA YGATIMÍ,Municipalidad De Villa Ygatimi- Tinglado Municipal
+CARNICERIA NOVILLO DE ORO,Mariscal Estigarribia,CASI DOCTOR RAUL PEÑA,Villa Ygatimi,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.130047,-55.645409,CANINDEYÚ,VILLA YGATIMÍ,Municipalidad De Villa Ygatimi- Tinglado Municipal
+CASA LYON,Sagrada Familia,,Villa Ygatimí,CANINDEYU,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-24.128044,-55.647416,CANINDEYÚ,VILLA YGATIMÍ,Municipalidad De Villa Ygatimi- Tinglado Municipal
+FARMACENTRO,Pedro Juan Caballero,ENTRE MARISCAL ESTIGARRIBIA Y TUYUTI,Villa Ygatimi,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.12352,-55.643535,CANINDEYÚ,VILLA YGATIMÍ,Municipalidad De Villa Ygatimi- Tinglado Municipal
+LYON NOVEDADES,Mariscal Estigarribia,CASI CANDIDO MEZA FRANCO,Villa Ygatimi,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.128003,-55.644802,CANINDEYÚ,VILLA YGATIMÍ,Municipalidad De Villa Ygatimi- Tinglado Municipal
+MAGALI NOVEDADES,Doctor Raul Peña,CASI CALLE SIN NOMBRE,Villa Ygatimi,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.129877,-55.64551,CANINDEYÚ,VILLA YGATIMÍ,Municipalidad De Villa Ygatimi- Tinglado Municipal
+PUNTO MARKET,Mariscal Estigarribia,CASI SAN JORGE,Villa Ygatimi,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.118293,-55.643592,CANINDEYÚ,VILLA YGATIMÍ,Municipalidad De Villa Ygatimi- Tinglado Municipal
+ÑA NORMA COMERCIAL,Ruta Departamental D005,CASI ITA YBATE,Villa Ygatimi,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.122646,-55.650322,CANINDEYÚ,VILLA YGATIMÍ,Municipalidad De Villa Ygatimi- Tinglado Municipal
+ARLAN NOVEDADES,Centro Urbano,JASY CAÑY,Jasy Cañy,CANINDEYU,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,07:00-20:00,07:00-20:00,07:00-20:00,-24.522725,-55.874887,CANINDEYÚ,YASY CAÑY,Asociación de productores APAPY Yasy Cañy
+COMERCIAL LA ROSANITA,Ruta 13 Guarani Rape Ex 4ta Linea Acepar,A 170 METROS DE HOSPEDAJE LOS MELLIZOS,Yasy Kany,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.634938,-55.816425,CANINDEYÚ,YASY CAÑY,Asociación de productores APAPY Yasy Cañy
+COMERCIAL LIZ CAR,Calle Sin Nombre,FRENTE AL COLEGIO SAN FRANCISCO DE ASIS,Yasy Cany,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.708855,-55.785368,CANINDEYÚ,YASY CAÑY,Asociación de productores APAPY Yasy Cañy
+COMERCIAL SOAR,Las Residentas Ruta 1245,,Jasy Cany,CANINDEYU,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-24.53558,-55.893738,CANINDEYÚ,YASY CAÑY,Asociación de productores APAPY Yasy Cañy
+DESPENSA Y CARNICERIA N Y E,Calle Sin Nombre,A 122M DEL PUESTO DE SALUD SAN BARTOLOME,Yasy Cany,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.438463,-55.975269,CANINDEYÚ,YASY CAÑY,Asociación de productores APAPY Yasy Cañy
+EMI CELL Y ANEXO BODEGA,Ruta Py13,CASI COLONIA ACEPAR,Yasy Kañy,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.618963,-55.810386,CANINDEYÚ,YASY CAÑY,Asociación de productores APAPY Yasy Cañy
+LIDI CAR,Ruta 10 Casi San Luis,,Yasy Cany,CANINDEYU,FINANCIERA EL COMERCIO SAECA,(+595) 981-380161,07:00-20:00,08:00-18:00,08:00-14:00,-24.522438,-55.881855,CANINDEYÚ,YASY CAÑY,Asociación de productores APAPY Yasy Cañy
+LUNA TODO VENTAS,Calle Sidepar Tablita,RUTA INTERNACIONAL 13,Yhu,CAAGUAZU,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 157000,08:00-17:00,07:00-12:00,Cerrado,-24.760879,-55.793332,CANINDEYÚ,YASY CAÑY,Asociación de productores APAPY Yasy Cañy
+NG NOVEDADES,Ruta Nacional Py 13,,Ruta Nacional Py 13,CANINDEYU,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-18:00,07:00-18:00,07:00-18:00,-24.618286,-55.813101,CANINDEYÚ,YASY CAÑY,Asociación de productores APAPY Yasy Cañy
+PUNTO DE VENTAS ALEJANDRINA,Frente A La Capilla San Miguel Al Norte,,Yasy Kañy,CANINDEYU,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,07:00-20:00,07:00-20:00,07:00-20:00,-24.529795,-55.888081,CANINDEYÚ,YASY CAÑY,Asociación de productores APAPY Yasy Cañy
+ALCI CELL,Cruce Ybypyta Casi Caruperami,,Ybypyta,CANINDEYU,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,09:00-18:00,Cerrado,Cerrado,-24.346832,-55.388703,CANINDEYÚ,YBY PYTA,Oficina distrital tekopora
+CIS FRED CELL,San Luis Yvy Pyta,LOCAL ROMERO,Yvy Pyta,CANINDEYU,CIA INTERAMERICANA SERVICIOS,(+595) 9-85989182,06:00-20:00,06:00-20:00,08:00-12:00,-24.338053,-55.363716,CANINDEYÚ,YBY PYTA,Oficina distrital tekopora
+DESPENSA Y CARNICERIA GRANO DE MOSTAZA,4 De Octubre,A 500 METROS DE LA PLAZA 4 DE OCTUBRE,Yvy Pyta,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.278353,-55.272719,CANINDEYÚ,YBY PYTA,Oficina distrital tekopora
+DESPENSA Y CARPINTERIA DYLAN,Yvypyta 1500,A 500 DE LA CAPILLA SAN MATIAS,Yby Pyta,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.411432,-55.413138,CANINDEYÚ,YBY PYTA,Oficina distrital tekopora
+DM STORE,Calle Ybypyta,,Yby Pyta,CANINDEYU,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,07:00-18:00,07:00-18:00,07:00-18:00,-24.407484,-55.396378,CANINDEYÚ,YBY PYTA,Oficina distrital tekopora
+MB PUNTO HOGAR,Calle Ybypyta 1,CRUCE 1500-2000,Yby Pyta,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.409075,-55.394863,CANINDEYÚ,YBY PYTA,Oficina distrital tekopora
+OZORIO FIGUEREDO CRISTIAN,Ruta Yby Pyta,A 40 M DE LA TIENDA DE ELECTRONICA E Y S,Yby Pyta,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.40139,-55.393871,CANINDEYÚ,YBY PYTA,Oficina distrital tekopora
+VETERINARIA GUARANI,Calle Sin Nombre,A 30 MTS DE LA PLAZA 4 DE OCTUBRE,Yvy Pyta,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.291742,-55.271615,CANINDEYÚ,YBY PYTA,Oficina distrital tekopora
+INSAURRALDE ARGUELLO WILSON GUSTAVO,Ruta Nacional Py17,CASI GENERAL JOSE EDUVIGIS DIAZ,Ypehu,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.892792,-55.438481,CANINDEYÚ,YPEJHÚ,Municipalidad de Ypejhu
+KIDS NOVEDADES Y UTENCILIOS,Mcal Estigarribia,ESQUINA BRASIL,Ypehu,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.893324,-55.439607,CANINDEYÚ,YPEJHÚ,Municipalidad de Ypejhu
+MEZA CLAUDIA VIVIANE,Mcal Estigarribia,ENTRE PRIMERO DE MARZO Y 15 DE MAYO,Ypehu,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.895442,-55.44013,CANINDEYÚ,YPEJHÚ,Municipalidad de Ypejhu
+VELAZQUEZ ARANDA DIONISIO,Ara Vera,A 2 KM DE AGROVETERINARIA EL PRODUCTOR,Ypehu,CANINDEYU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.923832,-55.993878,CANINDEYÚ,YPEJHÚ,Municipalidad de Ypejhu
+AGROVETERINARIA SAN JUAN,Ruta Py 05 Km 73,A 400 METROS DE LA CAPILLA SAN JUAN,Horqueta,CONCEPCION,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.190606,-56.811257,CONCEPCIÓN,ARROYITO,Salón municipal de Arroyito
+CHIQUI REPRESENTACIONES,Ruta 3 Gral Bernardino Caballero Km 139,,Arroyito,CONCEPCION,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-23.185164,-56.797543,CONCEPCIÓN,ARROYITO,Salón municipal de Arroyito
+DEL NORTE AGROVETERINARIA,Arroyito Km 136 Ruta V,,Arroyito,CONCEPCION,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-18:00,07:00-13:00,Cerrado,-23.176099,-56.780562,CONCEPCIÓN,ARROYITO,Salón municipal de Arroyito
+FERRETERIA SANTA MARIA,Venezuela Nro 491 Arroyito Ru,,Arroyito,CONCEPCION,FINANCIERA EL COMERCIO SAECA,(+595) 21-6188000,08:00-18:00,08:00-12:00,Cerrado,-23.177758,-56.782799,CONCEPCIÓN,ARROYITO,Salón municipal de Arroyito
+FISIO MEDIK,Ruta V Km 75,ARROYITO,Arroyito,CONCEPCION,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-23.17362,-56.772732,CONCEPCIÓN,ARROYITO,Salón municipal de Arroyito
+RED NORTE,Ruta V,KM.75,Arroyito,CONCEPCION,FINANCIERA EL COMERCIO SAECA,(+595) 971-815759,07:00-17:00,07:00-17:00,Cerrado,-23.174966,-56.777238,CONCEPCIÓN,ARROYITO,Salón municipal de Arroyito
+VETERINARIA PUNTO MASCOTA,Ruta Py 05,CASI CALLE 17 SUR,Arroyito,CONCEPCION,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.177194,-56.782212,CONCEPCIÓN,ARROYITO,Salón municipal de Arroyito
+AGROGANADERA Y ACOPIO VALENTINA,Horqueta,HORQUETA,Horqueta,CONCEPCION,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-23.39881,-56.63771,CONCEPCIÓN,AZOTE'Y,Municipalidad de Azote´y
+AZOTEY - DELSI CELL,Doctor Blas Garay Barrio Santa Ana Km 38,,Azotey,CONCEPCION,NUESTRA SENORA DE LA ASUNCION,(+595) 212891000,07:00-18:00,07:00-18:00,Cerrado,-23.313871,-56.488743,CONCEPCIÓN,AZOTE'Y,Municipalidad de Azote´y
+CINDY CASTORINA WYDER RODRIGUEZ,Ruta 8 Dr Blas Garay,,Azotey,CONCEPCION,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-23.322974,-56.489768,CONCEPCIÓN,AZOTE'Y,Municipalidad de Azote´y
+DA CELL,Ruta Py 08 Dr Blas Garay Km 382,,Azotey,CONCEPCION,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-23.339926,-56.491898,CONCEPCIÓN,AZOTE'Y,Municipalidad de Azote´y
+DESPENSA LUZ,Calle Sin Nombre,A 6 KM DE LA RUTA PY08,Azotey,CONCEPCION,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.28288,-56.428966,CONCEPCIÓN,AZOTE'Y,Municipalidad de Azote´y
+ELO CELL,General Elizardo Aquino 15,,Azotey,CONCEPCION,FINANCIERA EL COMERCIO SAECA,(+595) 981757518,07:00-20:00,07:00-20:00,07:00-20:00,-23.287698,-56.491454,CONCEPCIÓN,AZOTE'Y,Municipalidad de Azote´y
+GOMEZ PANIAGUA CRISTIAN ANTONIO,Ruta 8 Dr Blas Garay Km 38,FRENTE A LA ESTACION DE SERVICIO COMPASA,Azotey,CONCEPCION,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.31381,-56.488811,CONCEPCIÓN,AZOTE'Y,Municipalidad de Azote´y
+VICTORIA CAMILA BEATRIZ DUARTE PERALTA,Virgen De Fatima,,Azotey,CONCEPCION,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,07:00-18:00,07:00-18:00,Cerrado,-23.323889,-56.491925,CONCEPCIÓN,AZOTE'Y,Municipalidad de Azote´y
+ACEA NOVEDADES,Ruta Belen Horqueta,CASI CALLE SIN NOMBRE,Horqueta,CONCEPCION,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.356932,-57.063533,CONCEPCIÓN,HORQUETA,Secretaria de la Gobernación del distrito de Horqueta
+ANA NOVEDADES,Barrio San Marcos,Maria Auxiliadora,Horqueta,Concepcion,FINANCIERA EL COMERCIO SAECA,(+595) 971-159434,08:00-18:00,08:00-18:00,08:00-18:00,-23.353909,-57.062145,CONCEPCIÓN,HORQUETA,Secretaria de la Gobernación del distrito de Horqueta
+ANA NOVEDADES,Calle Mariscal Lopez Barrio Centro,,Horqueta,Concepcion,FINANCIERA EL COMERCIO SAECA,(+595) 971-159434,08:00-18:00,08:00-18:00,08:00-18:00,-23.343074,-57.048933,CONCEPCIÓN,HORQUETA,Secretaria de la Gobernación del distrito de Horqueta
+AUTOSERVICIO YANIBEL,"Costa Romero, Ruta V Km 52",,Horqueta,CONCEPCION,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-23.302706,-56.967286,CONCEPCIÓN,HORQUETA,Secretaria de la Gobernación del distrito de Horqueta
+AYR CELL,Mcal Francisco Lopez Nro 692,ESQUINA YPANE,Horqueta,CONCEPCION,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.346196,-57.047017,CONCEPCIÓN,HORQUETA,Secretaria de la Gobernación del distrito de Horqueta
+BC FOTOCOPIADORA,Virgen Del Rosario Entre Hermano,FELIX ALDUNATE CASTILLO Y CAPITAN SOSA,Horqueta,CONCEPCION,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.343792,-57.049087,CONCEPCIÓN,HORQUETA,Secretaria de la Gobernación del distrito de Horqueta
+CIS TANI CELL,Avenida Presidente Franco,TRES CUADRAS DEL IPS HORQUETA,Horqueta,CONCEPCION,CIA INTERAMERICANA SERVICIOS,(+9) 72237516,07:00-18:00,07:00-18:00,Cerrado,-23.344453,-57.057334,CONCEPCIÓN,HORQUETA,Secretaria de la Gobernación del distrito de Horqueta
+COMERCIAL JOSSE,Ruta Horqueta,BARRIO SAN PEDRO,Horqueta,CONCEPCION,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-23.369573,-57.048695,CONCEPCIÓN,HORQUETA,Secretaria de la Gobernación del distrito de Horqueta
+COPIMAX,Calle Iturbe,CASI GRAL. CABALLERO,Horqueta,CONCEPCION,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.349545,-57.047597,CONCEPCIÓN,HORQUETA,Secretaria de la Gobernación del distrito de Horqueta
+COPYCENTER DE DERLIS IRALA,Capitan Gumercindo Sosa,C PEDRO JUAN CABALLERO,Horqueta,CONCEPCION,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-23.348005,-57.05983,CONCEPCIÓN,HORQUETA,Secretaria de la Gobernación del distrito de Horqueta
+DIGITAL SERVICE,Curupayty,ENTRE CAPITAN GIMENEZ Y BRASIL,Horqueta,CONCEPCION,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.344625,-57.04653,CONCEPCIÓN,HORQUETA,Secretaria de la Gobernación del distrito de Horqueta
+FARMA LUMA,Calle Nanawa,ENTRE GENERAL. GARAY Y GENERAL. RESQUIN,Horqueta,CONCEPCION,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.33858,-57.054171,CONCEPCIÓN,HORQUETA,Secretaria de la Gobernación del distrito de Horqueta
+FARMACIA ASUNCION,Mcal Francisco Solano Lopez,ENTRE JULIA M. CUETO Y HNOS CASTILLO,Horqueta,CONCEPCION,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.342506,-57.048737,CONCEPCIÓN,HORQUETA,Secretaria de la Gobernación del distrito de Horqueta
+GAEL CELL,General Resquin,CASI COLON,Horqueta,CONCEPCION,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.349255,-57.049953,CONCEPCIÓN,HORQUETA,Secretaria de la Gobernación del distrito de Horqueta
+HIDALGO DE BUSTO EULALIA,Calle Guaho Typy Ex Ruta V Santa Librada,A 50 M DEL SOSTEN 155 AL NORTE,Horqueta,CONCEPCION,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.423079,-56.903355,CONCEPCIÓN,HORQUETA,Secretaria de la Gobernación del distrito de Horqueta
+INVERFIN HORQUETA,Mcal. Lopez Esq. Hno. Felix Aldunate,,Horqueta,CONCEPCION,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,07:00-18:00,07:00-18:00,Cerrado,-23.34273,-57.04834,CONCEPCIÓN,HORQUETA,Secretaria de la Gobernación del distrito de Horqueta
+LA TIENDIDA DE FOREVER,Pte. Franco Casi Virgen Del Rosario,,Horqueta,CONCEPCION,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-23.341805,-57.050601,CONCEPCIÓN,HORQUETA,Secretaria de la Gobernación del distrito de Horqueta
+MULTI FARMA,Presidente Franco,ENTRE TTE. FARIÑA Y EEUU,Horqueta,CONCEPCION,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.34462,-57.061705,CONCEPCIÓN,HORQUETA,Secretaria de la Gobernación del distrito de Horqueta
+NB MULTISERVICIOS,Ruta Horqueta,TACUATI,Horqueta,CONCEPCION,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 157000,08:00-17:00,07:00-12:00,Cerrado,-23.401189,-57.020708,CONCEPCIÓN,HORQUETA,Secretaria de la Gobernación del distrito de Horqueta
+NB MULTISERVICIOS,Ruta Horqueta,CASI CALLE SIN NOMBRE,Horqueta,CONCEPCION,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.400867,-57.020793,CONCEPCIÓN,HORQUETA,Secretaria de la Gobernación del distrito de Horqueta
+NB SERVICIOS,Dr Rodriguez Francia C Avi Del Chaco,,Horqueta,CENTRAL,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,08:00-16:00,08:00-12:00,Cerrado,-23.349273,-57.045195,CONCEPCIÓN,HORQUETA,Secretaria de la Gobernación del distrito de Horqueta
+NSA PY HORQUETA,Mcal Lopez 1040 Casi Presidente Franco,,Horqueta,CONCEPCION,NUESTRA SENORA DE LA ASUNCION,(+595) 32-222876,07:00-17:00,07:00-12:00,08:00-12:00,-23.34096,-57.049275,CONCEPCIÓN,HORQUETA,Secretaria de la Gobernación del distrito de Horqueta
+SALINAS DUARTE SERGIO,Teniente Rojas Silva,CASI CALLE SIN NOMBRE,Horqueta,CONCEPCION,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.342624,-57.064185,CONCEPCIÓN,HORQUETA,Secretaria de la Gobernación del distrito de Horqueta
+SOLIS RAMIREZ GABRIEL ODILIO,Hermano Jose Luis Arbues,ENTRE HNO FELIX CASTILLO Y CAP GUMERSIND,Horqueta,CONCEPCION,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.345278,-57.052847,CONCEPCIÓN,HORQUETA,Secretaria de la Gobernación del distrito de Horqueta
+VIDAL GONZALEZ RIVAS,Mariscal Lopez,ARNALDO PAREDES,Horqueta,CONCEPCION,FINANCIERA EL COMERCIO SAECA,(+595) 32-222259,07:00-17:00,07:00-12:00,Cerrado,-23.347715,-57.046027,CONCEPCIÓN,HORQUETA,Secretaria de la Gobernación del distrito de Horqueta
+TOTO CELL,Paso Barreto Barrio San Salvador,,Paso Barreto,CONCEPCION,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,07:00-18:00,07:00-18:00,07:00-18:00,-23.055057,-57.127766,CONCEPCIÓN,PASO BARRETO,CASA DEL SEGUNDO CACIQUE VICTOR FERNANDEZ
+COMERCIAL PRINCESS,Carayao Bº Centro,,Carayao,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 21-6188000,08:00-18:00,08:00-18:00,08:00-18:00,-25.200564,-56.397812,CORDILLERA,CARAYAO,Municipalidad De Carayaó
+COMERCIAL VICKY,Arroyo Guasu A,800 METROS DE LA ESCUELA LADO SUR,Carayao,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 981757518,07:00-20:00,07:00-20:00,07:00-20:00,-25.190898,-56.391312,CORDILLERA,CARAYAO,Municipalidad De Carayaó
+LA TIENDITA,Primera Companias Minas,EMBOSCADA,Emboscada,CORDILLERA,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.104852,-56.439195,CORDILLERA,CARAYAO,Municipalidad De Carayaó
+MERCERIA SANTA LUCIA,Compañía Nicolas Bo,CASI CALLE 8000,Carayao,CAAGUAZU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.212591,-56.288666,CORDILLERA,CARAYAO,Municipalidad De Carayaó
+ORTIZ SILVA CARMEN LUCIA,Ruta Py08 Dr Blas Garay,CASI CALLE JOSE ASUNCION FLORES,Carayao,CAAGUAZU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.198322,-56.396271,CORDILLERA,CARAYAO,Municipalidad De Carayaó
+AGROVETERINARIA EL CAMPO,San Marcos,,Paso Yobai,GUAIRÁ,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-25.712381,-55.782045,GUAIRÁ,PASO YOBAI,Terminal de Omnibus de Paso Yobai
+COMERCIAL VALDEZ CHAPARRO MUNDO EXPRESS,Ruta Nacional Py10 Las Residentas,CASI JOSE ASUNCION FLORES,Mauricio Jose Troche,GUAIRA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.723944,-56.002464,GUAIRÁ,PASO YOBAI,Terminal de Omnibus de Paso Yobai
+COOP ITAJU LTDA SUC MATRIZ,Ruta Py 10 Las Residentas,CASI LEON CADOGAN,Paso Yobai,GUAIRA,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-25.716987,-56.001226,GUAIRÁ,PASO YOBAI,Terminal de Omnibus de Paso Yobai
+COOP ITAJU SUC 1,A 300 Mts De La Esc 1931,COLONIA MANGRULLO - SAN JUAN BAUTISTA,Paso Yobai,GUAIRA,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-25.820029,-55.917634,GUAIRÁ,PASO YOBAI,Terminal de Omnibus de Paso Yobai
+DESPENSA AQUINO,Nuestra Señora De La Asuncion,E/ JOSE DOLORES RESQUIN Y LEON CADOGAN,Paso Yobai,GUAIRA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.717031,-56.001358,GUAIRÁ,PASO YOBAI,Terminal de Omnibus de Paso Yobai
+ENRRIQUETA GIMENEZ,Manuel O. Guerrero Y Ntra. Sra.,,Paso Yobai,GUAIRA,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-20:00,07:00-20:00,07:00-20:00,-25.717066,-56.001988,GUAIRÁ,PASO YOBAI,Terminal de Omnibus de Paso Yobai
+GONZALEZ SILVERO MARIA EMILIA,Ruta Py10,CASI CALLE SIN NOMBRE,Paso Yobay,GUAIRA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.81933,-55.91656,GUAIRÁ,PASO YOBAI,Terminal de Omnibus de Paso Yobai
+LA ECONOMIA AUTOSERVICE,Avda. La Victoria Esq. Calle Amambay,,Abai,CAAZAPA,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-18:00,07:00-18:00,07:00-18:00,-25.845925,-55.902498,GUAIRÁ,PASO YOBAI,Terminal de Omnibus de Paso Yobai
+LA TIENDITA DE AILEN,Jose Dolores Resquin,CASI 26 DE NOVIEMBRE,Paso Yobai,GUAIRA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.714682,-56.001303,GUAIRÁ,PASO YOBAI,Terminal de Omnibus de Paso Yobai
+LIBRERIA Y FOTOCOPIAS YSAIAS,Calle Sin Nombre Paralela A La Ruta 10,FRENTE A CONFITERIA Y HELADERIA JAZMIN,Paso Yobay,GUAIRA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-25.819096,-55.915738,GUAIRÁ,PASO YOBAI,Terminal de Omnibus de Paso Yobai
+NOVEDADES YOHANA,Calle Colonia El Triunfo,NUMERO YHU,Paso Yobay,GUAIRA,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-25.697106,-55.892301,GUAIRÁ,PASO YOBAI,Terminal de Omnibus de Paso Yobai
+PASO YOB YSAK DE LUIS TROA,Manuel Guerrero De Nuestra Se,,Paso Yobai,GUAIRA,NUESTRA SENORA DE LA ASUNCION,(+595) 552-252312,08:00-18:00,08:00-18:00,Cerrado,-25.713285,-56.001554,GUAIRÁ,PASO YOBAI,Terminal de Omnibus de Paso Yobai
+PASO YOBAI COMERCIAL DAVALOS,3 De Noviembre Curuzu,,Paso Yobai,GUAIRA,NUESTRA SENORA DE LA ASUNCION,(+595) 2891000,08:00-18:00,08:00-18:00,Cerrado,-25.747194,-55.887617,GUAIRÁ,PASO YOBAI,Terminal de Omnibus de Paso Yobai
+PASO YOBAI COMERCIAL EL AMIGO,Rodriguez De Francia Esq Mcal,"ESTIGARRIBIA Y MCAL LOPEZ,SAN AGUSTIN",Paso Yobai,GUAIRA,NUESTRA SENORA DE LA ASUNCION,(+595) 021-2891000,07:00-17:00,07:00-12:00,Cerrado,-25.841788,-55.898493,GUAIRÁ,PASO YOBAI,Terminal de Omnibus de Paso Yobai
+PLANCHADA COMERCIAL GONZALITO,Virgen De Lourdes Planchada,,Paso Yobai,GUAIRA,NUESTRA SENORA DE LA ASUNCION,(+595) 212891000,07:00-18:00,07:00-18:00,Cerrado,-25.678202,-56.079579,GUAIRÁ,PASO YOBAI,Terminal de Omnibus de Paso Yobai
+PLANETA EXPRESS,Torres Cue Nro 5006 Al Oeste,A 30 METROS DEL SOSTEN 129,Paso Yobai,GUAIRA,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,08:00-18:00,08:00-18:00,Cerrado,-25.832749,-55.953536,GUAIRÁ,PASO YOBAI,Terminal de Omnibus de Paso Yobai
+SAN MIGUEL COMERCIAL,Arroyo Moroti Casi Potrero Del Carmen,,Paso Yobai,GUAIRA,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,07:00-17:00,07:00-17:00,Cerrado,-25.680224,-56.050115,GUAIRÁ,PASO YOBAI,Terminal de Omnibus de Paso Yobai
+ZULMA COMERCIAL,Fulgencio Yegros,HUMAITA,Jose Fassardi,GUAIRA,FINANCIERA EL COMERCIO SAECA,(+595) 985-232078,08:00-17:00,08:00-12:00,Cerrado,-25.844608,-55.889106,GUAIRÁ,PASO YOBAI,Terminal de Omnibus de Paso Yobai
+ALTO VERA,Avda Pedro Juan Caballero Cruce Caronay,,Alto Vera,ITAPUA,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-20:00,07:00-20:00,09:00-20:00,-26.756935,-55.764214,ITAPÚA,ALTO VERÁ,Municipalidad De Alto Vera
+AUTOSERVICE FAMILIAR,Acosta Ñu Casi Avda Guarani Carona,,Alto Vera,ITAPUA,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-26.751213,-55.769513,ITAPÚA,ALTO VERÁ,Municipalidad De Alto Vera
+AV MATERIALES,Vialidad 8va Linea,,Alto Vera,ITAPUA,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-26.637819,-55.734318,ITAPÚA,ALTO VERÁ,Municipalidad De Alto Vera
+CDE MULTI PAGOS,Avenida Republica Del Peru,DON BOSCO A 100,Ciudad Del Este,ALTO PARANA,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,08:00-17:00,08:00-12:00,Cerrado,-26.699735,-55.65341,ITAPÚA,ALTO VERÁ,Municipalidad De Alto Vera
+GOMEZ LEGUIZAMON DELSY,San Jose Obrero,CASI AVENIDA PEDRO JUAN CABALLERO,Alto Vera,ITAPUA,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-26.753223,-55.765936,ITAPÚA,ALTO VERÁ,Municipalidad De Alto Vera
+MOTO REPUESTO V & R,Calle Guarani,20 DE MAYO,Alto Vera,ITAPUA,FINANCIERA EL COMERCIO SAECA,(+595) 993-552851,07:00-18:00,07:00-15:00,Cerrado,-26.751753,-55.766098,ITAPÚA,ALTO VERÁ,Municipalidad De Alto Vera
+TALLER DE LOS AMIGOS,Avenida Pedro Juan Caballero,,Alto Vera,ITAPUA,FINANCIERA EL COMERCIO SAECA,(+595) 982-148850,08:00-18:00,08:00-12:00,Cerrado,-26.750093,-55.769725,ITAPÚA,ALTO VERÁ,Municipalidad De Alto Vera
+AGRO GRANJERO,Las Residentas Km 223,A 900 METROS DE LA ESC SAGRADA FAMILIA,Capiibary,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.802788,-56.069113,SAN PEDRO,CAPIIBARY-1,Asociacion de mujeres Ara poty
+AGROPECUARIA EL PROGRESO,Las Residenta Caapiibary 20 Mts De Ande,,Capiibary,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 0984757848,08:00-20:00,08:00-20:00,Cerrado,-24.734595,-56.024599,SAN PEDRO,CAPIIBARY-1,Asociacion de mujeres Ara poty
+AIVA AGUILAR EVER JAVIER,Ruta Departamental D006,ENTRE 1RA JUNTA MUN Y CALLE SIN NOMBRE,Capiibary,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.728008,-56.019107,SAN PEDRO,CAPIIBARY-1,Asociacion de mujeres Ara poty
+CABICAP CELL,Ruta Las Residentas C/,,Capiibary,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 21-6188000,07:00-18:00,07:00-18:00,Cerrado,-24.731373,-56.020552,SAN PEDRO,CAPIIBARY-1,Asociacion de mujeres Ara poty
+CAPIIBARY CASA LORE,Calle 4 De Mayo Sobre Ruta 10,,Capiibary,SAN PEDRO,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,07:00-18:00,07:00-18:00,Cerrado,-24.721442,-56.016076,SAN PEDRO,CAPIIBARY-1,Asociacion de mujeres Ara poty
+CAPIIBARY MEO CENTER,Ruta 10 Las Residentas,,Capiibary,SAN PEDRO,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,07:00-17:00,07:00-17:00,Cerrado,-24.790734,-56.061962,SAN PEDRO,CAPIIBARY-1,Asociacion de mujeres Ara poty
+CAPIIBARY MINI SERVICIOS JESUS TE AMA,Paz Del Chaco Y Arapyahu,,Capiibary,SAN PEDRO,NUESTRA SENORA DE LA ASUNCION,(+595) 2891000,07:00-18:00,07:00-18:00,Cerrado,-24.59211,-56.069201,SAN PEDRO,CAPIIBARY-1,Asociacion de mujeres Ara poty
+COMERCIAL JORGITO,Ruta 10 Las Residentas Km 217,,Capiibary,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 981757518,07:00-20:00,07:00-20:00,07:00-20:00,-24.837914,-56.114509,SAN PEDRO,CAPIIBARY-1,Asociacion de mujeres Ara poty
+COMERCIAL JV FERRETERIA,Calle 3 De Noviembre - Lado Este,,Capiibary,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-24.727101,-56.018658,SAN PEDRO,CAPIIBARY-1,Asociacion de mujeres Ara poty
+COMERCIAL SALVADOR,Las Residentas - Capiibary,,Capiibary,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-24.752288,-56.031455,SAN PEDRO,CAPIIBARY-1,Asociacion de mujeres Ara poty
+COPEG KAPELU,Capiibary,1 DE MAYO RUTA D006,Capiibary,SAN PEDRO,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.679073,-55.996934,SAN PEDRO,CAPIIBARY-1,Asociacion de mujeres Ara poty
+DESPENSA Y CARNICERIA SAN CAYETANO,Capiibary,20 DE JUNIO,Capiibary,SAN PEDRO,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.789735,-56.060315,SAN PEDRO,CAPIIBARY-1,Asociacion de mujeres Ara poty
+EN LO DE MIGUEL,Calle 3 De Noviembre,,Capiibary,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-24.741742,-56.025327,SAN PEDRO,CAPIIBARY-1,Asociacion de mujeres Ara poty
+FERRETERIA SAN MIGUEL,Calle 14 De Mayo,CASI CALLE SIN NOMBRE,Capiibary,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.622739,-56.028141,SAN PEDRO,CAPIIBARY-1,Asociacion de mujeres Ara poty
+NSA PY CAPIIBARY - CELL CENTER,Ruta 10 La Residenta Km 235,,Capiibary,SAN PEDRO,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,07:00-18:00,07:00-18:00,Cerrado,-24.730708,-56.020282,SAN PEDRO,CAPIIBARY-1,Asociacion de mujeres Ara poty
+PC TECNOLOGIA INFORMATICA,Camino A Yhu A De La Rotonda,,Caaguazu,CAAGUAZU,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-24.727215,-56.018735,SAN PEDRO,CAPIIBARY-1,Asociacion de mujeres Ara poty
+TELEFONIA VICTOR,Ruta 10 Las Residentas - Centro,,Capiibary,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-24.725917,-56.020351,SAN PEDRO,CAPIIBARY-1,Asociacion de mujeres Ara poty
+ALVARENGA ESTUDIO CONTABLE,Ruta Departamental D006,CASI CALLE 25 DE DICIEMBRE LADO ESTE,Capiibary,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.719126,-56.010324,SAN PEDRO,CAPIIBARY-2,Local del INDERT
+CAPIIBARY ESTACION LEIVA,Calle 1 De Marzo,100 M DEL CRUCE 2 DE FEBRERO,Capiibary,SAN PEDRO,NUESTRA SENORA DE LA ASUNCION,(+595) 021-2891000,07:00-18:00,07:00-18:00,Cerrado,-24.740687,-56.022211,SAN PEDRO,CAPIIBARY-2,Local del INDERT
+CASA ANITA,Calle 3 De Noviembre,,Capiibary,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-24.746871,-56.025736,SAN PEDRO,CAPIIBARY-2,Local del INDERT
+JC STORE,Las Residentas Casi Ruta 10,,Capiibary,San Pedro,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-24.788649,-56.007313,SAN PEDRO,CAPIIBARY-2,Local del INDERT
+MAXI SHOP,Ruta Departamental D008,CASI CALLE SIN NOMBRE,Capiibary,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.726759,-55.966902,SAN PEDRO,CAPIIBARY-2,Local del INDERT
+SOLIS CRISTALDO RAUL CAYETANO,Ruta Departamental D008,A 200 M DEL PUESTO DE SALUD 1 DE MARZO,Capiibary,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.731342,-55.945434,SAN PEDRO,CAPIIBARY-2,Local del INDERT
+TIENDAS ONLINE CAPIIBARY,Calle 3 De Noviembre,,Capiibary,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 982-921144,08:00-18:00,08:00-18:00,Cerrado,-24.741472,-56.024519,SAN PEDRO,CAPIIBARY-2,Local del INDERT
+TOLEDO GONZALEZ NATALIA BEATRIZ,Virgen De Fatima,A 190 M DE LA IGLESIA EVANGELICA MENONIT,Capiibary,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.726943,-56.012208,SAN PEDRO,CAPIIBARY-2,Local del INDERT
+TU BAZAR TIENDA DIGITAL,26 De Febrero-capiibary,,Capiibary,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,08:00-17:00,08:00-12:00,Cerrado,-24.693532,-56.002768,SAN PEDRO,CAPIIBARY-2,Local del INDERT
+ADITA STORE,Monseñor D Aquino,A UNA CUADRA DE LA ESC AUGUSTO ROA BASTO,Chore,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.106793,-56.583577,SAN PEDRO,CHORE,Municipalidad De Choré
+ALMI CELULARES,Colonia Cocuera,CALLE SAN BLAS,Chore,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 972-237120,07:00-17:00,07:00-12:00,Cerrado,-24.169397,-56.724927,SAN PEDRO,CHORE,Municipalidad De Choré
+BODEGA KUNDY,Antoliano Dia Morel,CASI ROBERT MARIA ORTELLADO,Chore,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-24.185134,-56.581879,SAN PEDRO,CHORE,Municipalidad De Choré
+BODEGA Y CARNICERIA JIME,Calle Sin Nombre,A LADO DE LA IGLESIA SAN JUAN,Chore,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.134881,-56.592789,SAN PEDRO,CHORE,Municipalidad De Choré
+CASA TENONDERA,Panchito Lopez,A 100 M DE LA QUINTA SAN MIGUEL ARCANGEL,Liberacion,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.189673,-56.517235,SAN PEDRO,CHORE,Municipalidad De Choré
+CHORE - A&A COMERCIAL,Antoliano Diaz Morel Y Mcal Lopez,,Chore,SAN PEDRO,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,07:00-18:00,07:00-18:00,Cerrado,-24.185213,-56.579409,SAN PEDRO,CHORE,Municipalidad De Choré
+CHORE EXPRESS,Avda Mariscal Lopez,CHORE,Chore,SAN PEDRO,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.185148,-56.585974,SAN PEDRO,CHORE,Municipalidad De Choré
+COBRANZAS ARAZUL,Capitan Rejala C Juana Maria De Lara,,Chore,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 981108179,07:00-20:00,07:00-20:00,07:00-20:00,-24.184427,-56.586857,SAN PEDRO,CHORE,Municipalidad De Choré
+COMERCIAL A Y C,Avda 11 De Diciembre,CASI ROBERTO M ORTELLADO,Chore,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.185832,-56.582015,SAN PEDRO,CHORE,Municipalidad De Choré
+COMERCIAL AYP,Avda Mariscal Francisco Solano Lopez,A 91 METROS DEL TALLER COMPU,Chore,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.18571,-56.59426,SAN PEDRO,CHORE,Municipalidad De Choré
+CRUCE LIBERACION 2 DE GUSTAV,Ruta 3 Km 210,,Cruce Liberacion,SAN PEDRO,NUESTRA SENORA DE LA ASUNCION,(+595) 971-429947,07:00-18:00,07:00-18:00,Cerrado,-24.157956,-56.71656,SAN PEDRO,CHORE,Municipalidad De Choré
+DESPENSA GEMINIS,Chore,KOKUERA,Chore,SAN PEDRO,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.169984,-56.722308,SAN PEDRO,CHORE,Municipalidad De Choré
+DIEGO EDUARDO BENITEZ VILLALBA,Naciente 020312,,Chore,SAN PEDRO,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,07:00-17:00,07:00-17:00,Cerrado,-24.285684,-56.536294,SAN PEDRO,CHORE,Municipalidad De Choré
+DISTRIBUIDORA MILAN,Liberacion Numero 896,A 630 METROS DEL MOTEL ESCORPION CHORE,Chore,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.166155,-56.638062,SAN PEDRO,CHORE,Municipalidad De Choré
+ESTACION DE SERVICIOS ABEL,Ruta General Aquino,A 418 M DEL PUESTO DE SALUD HUGUA POTI,Pedro Chore,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.254367,-56.593477,SAN PEDRO,CHORE,Municipalidad De Choré
+FARMACIA SAN ROQUE,Chore,CHORE,Chore,SAN PEDRO,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.189534,-56.580875,SAN PEDRO,CHORE,Municipalidad De Choré
+GESA REPRESENTACIONES,Mcal Lopez Esq Agustin Pio Barrios,,Chore,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-24.184967,-56.584712,SAN PEDRO,CHORE,Municipalidad De Choré
+HAZ,Sof,,Chore,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,07:00-18:00,07:00-18:00,Cerrado,-24.185324,-56.588521,SAN PEDRO,CHORE,Municipalidad De Choré
+IBARRA GONZALES ALFREDO,11 De Diciembre Casi Rm Ortellado,,Chore,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-24.186031,-56.582922,SAN PEDRO,CHORE,Municipalidad De Choré
+July Cell,Ruta Liberacion Norte,,Liberacion Norte,San Pedro,FINANCIERA EL COMERCIO SAECA,(+595) 986-198253,08:00-18:00,08:00-18:00,08:00-18:00,-24.15194,-56.652126,SAN PEDRO,CHORE,Municipalidad De Choré
+LIA NOVEDADES,Liberacion,CASI CALLE SIN NOMBRE,Chore,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.191028,-56.606955,SAN PEDRO,CHORE,Municipalidad De Choré
+MACEDO SORIA MEIBEL ANDREA,Mariscal Lopez,CASI DR GASPAR R DE FRANCIA,Chore,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.185049,-56.583831,SAN PEDRO,CHORE,Municipalidad De Choré
+MINICARGAS MILTON,Jurumi,CHORE,Chore,SAN PEDRO,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.319734,-56.575749,SAN PEDRO,CHORE,Municipalidad De Choré
+MINUTAS L Y L,Rojas Silva,CASI MARISCAL LOPEZ,Chore,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.185997,-56.587226,SAN PEDRO,CHORE,Municipalidad De Choré
+QUIÑONEZ ESCOBAR SINTHIA PAOLA,Calle Sin Nombre,A 77 METROS DEL PARQUE DE LOS PRINCIPES,Chore,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.185088,-56.72221,SAN PEDRO,CHORE,Municipalidad De Choré
+SEBAS COMERCIAL,Chore,JHUGUA POTI,Chore,SAN PEDRO,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.25776,-56.589512,SAN PEDRO,CHORE,Municipalidad De Choré
+SUPER I DANNA,Ruta General Aquino Chore,CASI YURUMI,Chore,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.312604,-56.590192,SAN PEDRO,CHORE,Municipalidad De Choré
+SYA NOVEDADES,Ruta 147,BARRIO SAN VICENTE,Chore,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 21-123139,07:00-17:00,07:00-12:00,Cerrado,-24.185092,-56.583107,SAN PEDRO,CHORE,Municipalidad De Choré
+TIENDA AYB,Calle Caraguatay,A 200 M DE LA COSTANERA DE CHORE,Chore,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.191214,-56.573432,SAN PEDRO,CHORE,Municipalidad De Choré
+XPRESS SANTO TOMAS,Avda Mariscal Lopez,AGUSTIN PIO BARRRIO,Chore,SAN PEDRO,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.185377,-56.585031,SAN PEDRO,CHORE,Municipalidad De Choré
+"YICENIA RAMONA, LARROZA BOGADO",Calle Liberacion,,Chore,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,07:00-18:00,07:00-18:00,Cerrado,-24.157884,-56.659217,SAN PEDRO,CHORE,Municipalidad De Choré
+FARMACIA CRISTO REY,Ruta Departamental D005 Ex 21 De Septiem,BRE CASI CALLE SIN NOMBRE,General Resquin,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.005662,-56.296065,SAN PEDRO,GENERAL FRANCISCO ISIDORO RESQUÍN-1,Tinglado Multiuso Naranjito
+SOL NACIENTE MARKET SERVICEL,Av 21 De Septiembre,CASI 28 DE MAYO,General Resquin,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.009741,-56.298211,SAN PEDRO,GENERAL FRANCISCO ISIDORO RESQUÍN-1,Tinglado Multiuso Naranjito
+ADONIAS COMUNICACIONES,Centro Gral. Resquin,,Gral. Isidoro Resquin,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 986-628514,07:00-19:00,07:00-19:00,Cerrado,-24.062533,-56.450853,SAN PEDRO,GENERAL FRANCISCO ISIDORO RESQUÍN-2,Municipalidad de General Resquin
+AIAN NOVEDADES,1ro De Marzo,,Gral. Resquín,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-24.061811,-56.452111,SAN PEDRO,GENERAL FRANCISCO ISIDORO RESQUÍN-2,Municipalidad de General Resquin
+ALE CELL,Calle Eusebio Ayala Y Ruiz Diaz,,General Resquin,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 985-550299,08:00-18:00,08:00-18:00,08:00-18:00,-24.06258,-56.450898,SAN PEDRO,GENERAL FRANCISCO ISIDORO RESQUÍN-2,Municipalidad de General Resquin
+COMERCIAL MABELITA,Centro,GENERAL RESQUIN,General Resquin,SAN PEDRO,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.062578,-56.451693,SAN PEDRO,GENERAL FRANCISCO ISIDORO RESQUÍN-2,Municipalidad de General Resquin
+CYBER CONECTATTE,Ruta 3 Gral Elizardo Aquino Km 296,,Gral Resquin,SAN PEDRO,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,09:00-18:00,Cerrado,Cerrado,-24.063297,-56.450886,SAN PEDRO,GENERAL FRANCISCO ISIDORO RESQUÍN-2,Municipalidad de General Resquin
+Despensa Dos Hermanas,Calle 8 De Diciembre 887,,Gral. Resquin,San Pedro,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-24.067958,-56.455307,SAN PEDRO,GENERAL FRANCISCO ISIDORO RESQUÍN-2,Municipalidad de General Resquin
+MILAN ACTIVACIONES,Ruta Intl Nro 3 Km 296,BARRIO FATIMA,Gral Resquin,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 21-6188000,08:00-18:00,08:00-12:00,Cerrado,-24.06611,-56.448192,SAN PEDRO,GENERAL FRANCISCO ISIDORO RESQUÍN-2,Municipalidad de General Resquin
+NICOOLS SERVICE,Ruta Gral Aquino Km 296 A 100 Del Cruce,A LADO DEL HOTEL EL VIAJERO,General Francisco Isidoro Resq,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-24.063079,-56.453415,SAN PEDRO,GENERAL FRANCISCO ISIDORO RESQUÍN-2,Municipalidad de General Resquin
+ROMAN DE ARIAS ALICIA,Ruta Departamental D005,CASI RUTA 490,General Resquin,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.060525,-56.448238,SAN PEDRO,GENERAL FRANCISCO ISIDORO RESQUÍN-2,Municipalidad de General Resquin
+AGROLAB,Guayaibi 8000 Chachi,,Guajayvi,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-24.514447,-56.491942,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+ALFAGRAFIC,Calle Sin Nombre,CASI RUTA PY 03,Guayaybi,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.550076,-56.445733,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+ARIFAN,Toro Piru,A 300 METROS DE LA INPASA,Guajayvi,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 984-123508,07:00-17:00,07:00-15:00,Cerrado,-24.306309,-56.423458,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+BOUTIQUE D Y G,Ruta Py 8 Blas Garay Km 269,CASI CALLE SIN NOMBRE,Guayaibi,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.303209,-56.422394,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+CECI COMUNICACIONES,Ruta 3 Gral Aquino,,Guayaibi,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-19:00,07:00-19:00,Cerrado,-24.515569,-56.408451,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+CECI COMUNICACIONES SUC 1,Calle Santa Rosa,,Guayaibi,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-08:00,07:00-08:00,Cerrado,-24.531871,-56.406948,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+COMERCIAL AMISTAD,Colonia Amistad,A 500 METROS DE LA ESC.IDILIO CASTILLONI,Guayaibi,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.311926,-56.267914,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+COMERCIAL BLANI,Ruta Py08 Dr Blas Garay Km 258,CASI CALLE SIN NOMBRE,Guayaibi,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.395472,-56.415253,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+COMERCIAL I Y T,Guajayvi,B SANTA ROSA,Guajayvi,SAN PEDRO,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.531586,-56.397602,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+COMERCIAL J.M.,Calle San Luis A 1.2 Km. De Luz Bella,,Guayaibi,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,08:00-19:00,08:00-19:00,Cerrado,-24.316636,-56.174413,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+COMERCIAL MBURUCUYA,Blas Garay,,Guayaibi,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 985-861364,07:00-17:30,07:00-17:30,Cerrado,-24.41252,-56.414135,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+COMERCIAL RAQUELITA,Ruta 8 Dr. Blas Garay,E SAN RAFAEL,Guayaibi,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 981-757518,07:00-18:00,07:00-18:00,Cerrado,-24.409589,-56.416675,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+COMERCIAL TOBIAS GRUPO FLEITAS,San Francisco,ESQUINA CRUCE PRIMERA LINE,Guayaibi,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.531393,-56.446327,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+COMERCIAL Y CARNICERIA JR,Ruta Departamental D004,CASI CALLE SIN NOMBRE,Guayaibi,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.31737,-56.173862,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+D E1000C REPRESENTACIONES,Ruta Py08 Gral Elizardo Aquino Km 243,CASI CALLE SIN NOMBRE,Guayaibi,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.532489,-56.404597,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+DANI INFORMATICA,Ruta Nacional Py 8,CASI AV. CLORINDA GOMEZ,Guayaibi,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.533005,-56.40516,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+DESPENSA Y CARNICERIA CARLITOS,Calle Sin Nombre,A 600 M DEL COLEG NAC SAN JOSE,Guayaibi,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.414547,-56.248622,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+ELIAS COMUNICACIONES,Ruta 8 Dr Blas Garay Km 243,,Guayaibi,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 991-573435,07:00-18:00,07:00-18:00,Cerrado,-24.53169,-56.407469,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+FLEITAS BAEZ WALTER ANTONIO,Calle 4000 Defensores Del Chaco,A 76 MTS DEL RANCHO NINO CAC,Guayaibi,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.549938,-56.458738,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+GUAJAYVI SIEMPRE BONITA,Calle 6000 Guajayvi,,Guajayvi,SAN PEDRO,NUESTRA SENORA DE LA ASUNCION,(+595) 2891000,07:00-18:00,07:00-18:00,Cerrado,-24.583651,-56.323798,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+GUAYAYVI - TECNO ROL,Ruta 8 Blas Garay - Calle 4000,,Guayayvi,SAN PEDRO,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,07:00-17:00,07:00-12:00,Cerrado,-24.565418,-56.402755,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+JIMENEZ ORTIZ JOSE ALFREDO,Avda San Jose,,Guayayvi,SAN PEDRO,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,07:00-17:00,07:00-17:00,Cerrado,-24.525325,-56.407606,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+L & G STORE,"Calle 6000 , 3ra Fraccion",,San Estanislao,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-24.584464,-56.356783,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+LIBRERIA Y ROPERIA SAN JOSE,Calle San Miguel Km 683,COLONIA PRIMAVERA REAL VY A RENDA,Guayaibi,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.416485,-56.20318,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+LUMI COMUNICACIONES,Ruta 8 Dr. Blas Garay Km 244,,Guayaibi,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 981757518,07:00-20:00,07:00-20:00,07:00-20:00,-24.531009,-56.407646,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+MERCERIA BIVI,Cruce 4000 Defensores Del Chac,,Guajayvi,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 21-6188000,08:00-18:00,08:00-12:00,Cerrado,-24.531882,-56.404894,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+MINI SHOP LOS ANGELES,Calle 6000 3 Fraccion,DEFENSORES DEL CHACO,San Estanislao,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 981108179,07:00-20:00,07:00-20:00,07:00-20:00,-24.58031,-56.376528,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+MINI SHOP LOS ANGELES SUC 1,Calle 3ra Fraccion (ruta Gral Aquino A 1,,Guajayvi,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,08:00-18:00,08:00-15:00,Cerrado,-24.583702,-56.326378,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+MINIMARKET,Calle Guayaivy Y San Pedro,,Guayaivy,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 975-890925,08:00-19:00,08:00-19:00,08:00-19:00,-24.567529,-56.403243,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+NOVEDADES EL REY,Ruta Gral. Elizardo Aquino,,Guajayvi,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 982-362292,08:00-18:00,08:00-18:00,Cerrado,-24.469906,-56.409845,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+PG TU LUGAR FAVORITO,Ruta Departamental D004,A 398 M DEL CENTRO RECREATIVO LIBERTAD,Guayaibi,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.389658,-56.389041,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+QUINTANA VILLALBA EVER JOEL,Ruta Py08,CASI CALLE SIN NOMBRE A 104M DE PETROPAR,Guayaibi,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.534838,-56.404525,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+RCA CONSTRUCCIONES,Ruta 8 Dr. Blas Garay,,San Pedro,GUAJAYVI,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-24.199813,-56.160433,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+RESTAURANT DE LAS DELICIA,Ruta 8 Blas Garay Km 259 Casi,RUTA DEPARTAMENTAL,Guajayvi,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-24.392512,-56.418522,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+SABORES EVELYN ANEXO CONSTRUCCIONES,Hilario Rios,CASI CALLE 1,Guayaibi,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.533021,-56.407944,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+TODO EN REGLA,Ruta Py 08,CASI C. COMISARIA 16 GUAJAYVI,Guayaibi,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.529249,-56.406555,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+TOY CELL SHOP,Ruta Py 08 Dr Blas Garay,CASI CALLE LUZ BELLA,Guayaibi,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.393781,-56.415796,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+TRINIDAD QUIÑONEZ DILIO HERNAN,Ruta Py 08 Dr Blas Garay Km 244,CASI CALLE SIN NOMBRE,Guayaibi,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.530525,-56.405718,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+TUBOS CANTINA,Guajayvi,GUAJAYVI,Guayayvi,SAN PEDRO,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.518789,-56.407285,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+VARIEDADES RENACER,Guajayvi,B SAN PEDRO,Guajayvi,SAN PEDRO,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.389606,-56.388881,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+VIDRIERIA GUAJAYVI,Tava'i Ruta 3 Lado Oeste,,Guayaibí,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-24.530893,-56.407503,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+VILLAMAYOR MELGAREJO DELIO JAVIER,San Vicente Calle 1 De Marzo,,San Vicente Pancholo,SAN PEDRO,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,07:00-18:00,07:00-18:00,Cerrado,-24.533798,-56.406888,SAN PEDRO,GUAJAYVI,Ministerio de Agricultura y Ganaderia
+ALINE NOVEDADES,Ruta Py08 Doctor Blas Garay,CASI CALLE SIN NOMBRE,Liberacion,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.192566,-56.43581,SAN PEDRO,LIBERACIÓN,Municipalidad Cruce Liberacion
+COMERCIAL NIÑO JESUS,Liberacion,BARRIO NIÑO JESUS,Liberacion,SAN PEDRO,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.13402,-56.48511,SAN PEDRO,LIBERACIÓN,Municipalidad Cruce Liberacion
+COMERCIAL SAN RAMON,Calle San Ramon Colonia Natalio Bascon,A 200 METROS DEL COLEGIO SAN RAMON,Liberacion,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.290979,-56.365905,SAN PEDRO,LIBERACIÓN,Municipalidad Cruce Liberacion
+Copi Nolo,Ruta 3 Gral. Elizardo Aquino 4520,,Cruce Liberacion,San Pedro,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,07:00-20:00,07:00-20:00,Cerrado,-24.277971,-56.424992,SAN PEDRO,LIBERACIÓN,Municipalidad Cruce Liberacion
+DALI COMUNICACIONES,Ruta Liberacion Koe Pyta,,Cruce Liberacion,San Pedro,FINANCIERA EL COMERCIO SAECA,(+595) 971-861967,08:00-18:00,08:00-18:00,08:00-18:00,-24.191444,-56.469988,SAN PEDRO,LIBERACIÓN,Municipalidad Cruce Liberacion
+ELECTROCELL,Barrio San Agustin,,Liberacion,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-24.193489,-56.438058,SAN PEDRO,LIBERACIÓN,Municipalidad Cruce Liberacion
+ELECTRODOMESTICOS SAN ISIDRO,Ruta Py 03 Gral Aquino,ESQUINA SAN RAMON,Cruce Liberacion,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.30224,-56.42302,SAN PEDRO,LIBERACIÓN,Municipalidad Cruce Liberacion
+ERO AUTOSERVI,Ruta 8 Blas Garay Km 281 3,,Cruce Liberacion,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 973-732392,08:00-18:00,08:00-18:00,08:00-18:00,-24.195945,-56.435089,SAN PEDRO,LIBERACIÓN,Municipalidad Cruce Liberacion
+FERRETERIA GONZALEZ,Ruta 8 Dr. Blas Garay 288,,Liberacion,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-24.135223,-56.445355,SAN PEDRO,LIBERACIÓN,Municipalidad Cruce Liberacion
+GUADAMULTITIENDA,Ruta Py 08 Dr Blas Garay Km 282,AL LADO DEL HOTEL EL CONDOR,Liberacion,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.19497,-56.435284,SAN PEDRO,LIBERACIÓN,Municipalidad Cruce Liberacion
+LAS ESTRELLAS,Ruta Gral Elizardo Aquino,RUTA CHORE,Liberacion,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 983-477897,07:30-17:30,07:30-12:00,Cerrado,-24.192423,-56.43515,SAN PEDRO,LIBERACIÓN,Municipalidad Cruce Liberacion
+LIBRERIA LAPIZ Y PAPEL,Ruta Py08,A 70 METROS DE LA ESCUELA SANTA CLARA,Liberacion,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.230505,-56.429191,SAN PEDRO,LIBERACIÓN,Municipalidad Cruce Liberacion
+LIBRERIA SAN JORGE,Ruta Py08,CASI CALLE SIN NOMBRE,Liberacion,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.158883,-56.441341,SAN PEDRO,LIBERACIÓN,Municipalidad Cruce Liberacion
+MINIMARKET VANESSA,Jovenes Por La Democracia,CASI LIDIA BENITEZ,Coronel Oviedo,CAAGUAZU,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.193178,-56.436161,SAN PEDRO,LIBERACIÓN,Municipalidad Cruce Liberacion
+NOVEDADES SANTANDER,Calle Virgen De Fatima Liberacion,AL LADO DE DESPENSA SAN NICOLAS,Liberacion,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.18885,-56.416264,SAN PEDRO,LIBERACIÓN,Municipalidad Cruce Liberacion
+OGAPY ELECTROTIENDA,Carretera Ruta Py 08 Dr Blas Garay,A 500 METROS DEL CRUCE,Liberacion,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.189401,-56.435793,SAN PEDRO,LIBERACIÓN,Municipalidad Cruce Liberacion
+OLMEDO ESTIGARRIBIA PAOLO SEBASTIAN,Ruta Py08 Km 370,A 322 METROS DE FARMAPLUS,Liberacion,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.293528,-56.424048,SAN PEDRO,LIBERACIÓN,Municipalidad Cruce Liberacion
+PAPELERIA LIBERACION,Liberacion,CASI CALLE LL,Cruce Liberacion,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.191599,-56.43736,SAN PEDRO,LIBERACIÓN,Municipalidad Cruce Liberacion
+PEREIRA GONZALEZ DOMICIANO,Calle Liberacion,A 6.49 KM DEL CRUCE DE LA RUTA PY 08,Liberacion,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.189528,-56.500048,SAN PEDRO,LIBERACIÓN,Municipalidad Cruce Liberacion
+RODI MULTI SERVICES,Ruta Nacional Py08 Dr Blas Garay Km 280,CASI CALLE SIN NOMBRE,Cruce Liberacion,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.199468,-56.434349,SAN PEDRO,LIBERACIÓN,Municipalidad Cruce Liberacion
+URUNAGA ROJAS ALBERT ARISTIDES,Ruta Py 08 Dr Blas Garay,CASI LIBERACION,Liberación,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.191189,-56.435953,SAN PEDRO,LIBERACIÓN,Municipalidad Cruce Liberacion
+CIS DESPENSA Y CARNICERIA 3 HERMANOS,"Calle, San Pedro Lima",,Lima,SAN PEDRO,CIA INTERAMERICANA SERVICIOS,(+595) 985987669,07:00-20:00,07:00-20:00,07:00-20:00,-23.88672,-56.480471,SAN PEDRO,LIMA,Municipalidad de Lima
+TANAKA ACCESORIOS,General Diaz Y Mcal Estigarribia,,Lima,San Pedro,FINANCIERA EL COMERCIO SAECA,(+595) 982-731651,08:00-18:00,08:00-18:00,08:00-18:00,-23.882462,-56.483885,SAN PEDRO,LIMA,Municipalidad de Lima
+DESPENSA Y CARNICERIA DANIELITO,Despensa Y Carniceria Danielito Matriz,,San Pablo,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 981757518,07:00-20:00,07:00-20:00,07:00-20:00,-24.129633,-56.888515,SAN PEDRO,SAN PABLO,Municipalidad de San Pablo
+OFFITRONIC,"Avenida Jejui,25 De Enero",,San Pablo,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+959) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-24.103537,-56.868591,SAN PEDRO,SAN PABLO,Municipalidad de San Pablo
+COMERCIAL 3 BOCAS,Calle San Juan,ESQUINA SAN BLAS,San Vicente Pancholo,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.034665,-56.094647,SAN PEDRO,SAN VICENTE PANCHOLO,Polideportivo Municipal-San vicente pancholo
+COMPUTRONIX,Calle 25 De Dicembre San Jose Del Norte,CASI CALLE SIN NOMBRE,San Vicente Pancholo,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.10149,-56.17503,SAN PEDRO,SAN VICENTE PANCHOLO,Polideportivo Municipal-San vicente pancholo
+LOPEZ CELL,Isidro Resquin,A 100 M DE LA IGLESIA DE SAN VICENTE,San Vicente,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.002505,-56.131189,SAN PEDRO,SAN VICENTE PANCHOLO,Polideportivo Municipal-San vicente pancholo
+MASQUEDA VAZQUEZ KAREN BEATRIZ,Calle San Juan,A 1.24 KM DE LA CALLE NUEVA ESPERANZA,San Vicente Pancholo,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.072124,-56.149158,SAN PEDRO,SAN VICENTE PANCHOLO,Polideportivo Municipal-San vicente pancholo
+MILAMAR NOVEDADES,Avenida Primero De Mayo Barrio Obrero,,San Vicente Pancholo,SAN PEDRO,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,07:00-17:00,07:00-17:00,Cerrado,-24.005306,-56.123372,SAN PEDRO,SAN VICENTE PANCHOLO,Polideportivo Municipal-San vicente pancholo
+ORTELLADO SANABRIA ALDER,Calle Sin Nombre,A 300 MTS DE USF SAN VICENTE PANCHOLO,San Vicente Pancholo,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.005412,-56.131666,SAN PEDRO,SAN VICENTE PANCHOLO,Polideportivo Municipal-San vicente pancholo
+SOLUCIONES DIMA,Calle Santa Lucia (ex Nueva Esperanza),CASI LIBERTAD,San Vicente Pancholo,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.062678,-56.177047,SAN PEDRO,SAN VICENTE PANCHOLO,Polideportivo Municipal-San vicente pancholo
+SSO ELECTRODOMESTICOS,Avda San Jose,,San Vicente Pancholo,SAN PEDRO,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,07:00-17:00,07:00-17:00,Cerrado,-24.009128,-56.14075,SAN PEDRO,SAN VICENTE PANCHOLO,Polideportivo Municipal-San vicente pancholo
+TIENDA ANALIA,Calle San Jose Y Petereby,,San Vicente Pancholo,San Pedro,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-23.998303,-56.132621,SAN PEDRO,SAN VICENTE PANCHOLO,Polideportivo Municipal-San vicente pancholo
+TRINIDAD CAMPUZANO MARCELO ARIEL,Av San Jose,CASI SAN GABRIEL,San Vicente Pancholo,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.009246,-56.144777,SAN PEDRO,SAN VICENTE PANCHOLO,Polideportivo Municipal-San vicente pancholo
+VIRGO CENTER,San Jose Del Norte,SAN JOSE DEL NORTE,San Jose Del Norte,SAN PEDRO,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.116167,-56.17338,SAN PEDRO,SAN VICENTE PANCHOLO,Polideportivo Municipal-San vicente pancholo
+VIRGO EAS UNIPERSONAL,Jejui Y Las Mercedes,,San Vicente Pancholo,SAN PEDRO,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,07:00-17:00,07:00-17:00,Cerrado,-24.11613,-56.17351,SAN PEDRO,SAN VICENTE PANCHOLO,Polideportivo Municipal-San vicente pancholo
+3B REPARACIONES,Ruta Py 11 Juana De Lara,CASI CALLE SIN NOMBRE,Santa Rosa Del Aguaray,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.827932,-56.521662,SAN PEDRO,SANTA ROSA DEL AGUARAY-1,Municipalidad Santa Rosa del Aguaray
+BODEGA REY HIELO,Ruta Paraguay 11,A 400 METROS DE LA TERMINAL DE OMNIBUS,Santa Rosa Del Aguaray,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.82737,-56.521877,SAN PEDRO,SANTA ROSA DEL AGUARAY-1,Municipalidad Santa Rosa del Aguaray
+C.R COMUNICACIONES,Santa Rosa Del Aguaray,CENTRO,Santa Rosa Del Aguaray,SAN PEDRO,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-23.827413,-56.521659,SAN PEDRO,SANTA ROSA DEL AGUARAY-1,Municipalidad Santa Rosa del Aguaray
+CESARITO CELL,Centro Urbano,SANTA BARBARA,Santa Rosa Del Aguaray,SAN PEDRO,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 157000,08:00-17:00,07:00-12:00,Cerrado,-23.84318,-56.274614,SAN PEDRO,SANTA ROSA DEL AGUARAY-1,Municipalidad Santa Rosa del Aguaray
+CIS GESTORIA INMOBILIARIA DYG,"Carretera, Ruta 11 Juana Maria De Lara",AL LADO DE CA CANCHITA DEL B FATIMA,Santa Rosa Del Aguaray,SAN PEDRO,CIA INTERAMERICANA SERVICIOS,(+9) 86887772,07:00-20:00,07:00-20:00,07:00-20:00,-23.826492,-56.520632,SAN PEDRO,SANTA ROSA DEL AGUARAY-1,Municipalidad Santa Rosa del Aguaray
+DESPENSA NAE,Ruta Py 08 Dr Blas Garay Km 425,AL LADO DE LA CHIPERIA ÑA NENA,Santa Rosa Del Aguaray,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.818468,-56.513157,SAN PEDRO,SANTA ROSA DEL AGUARAY-1,Municipalidad Santa Rosa del Aguaray
+DESPENSA Y CARNICERIA 2 HERMANAS,Villa Del Maestro Km324,A 500 METROS DE LA RUTA NACIONAL PY 08,Santa Rosa Del Aguaray,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.823841,-56.512295,SAN PEDRO,SANTA ROSA DEL AGUARAY-1,Municipalidad Santa Rosa del Aguaray
+DISTRIBUIDORA LA FAMILIA,Ruta Nacional Py 11 Juana De Lara Km 138,AL LADO DEL JUZGADO DE PRIMERA INSTANCIA,Santa Rosa Del Aguaray,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.824428,-56.530554,SAN PEDRO,SANTA ROSA DEL AGUARAY-1,Municipalidad Santa Rosa del Aguaray
+EMMA CELL,Ruta Py11 Juana De Lara,CASI RUTA PY08 DR. BLAS GARAY,Santa Rosa Del Aguaray,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.827938,-56.518452,SAN PEDRO,SANTA ROSA DEL AGUARAY-1,Municipalidad Santa Rosa del Aguaray
+EUCA PLAK,Ruta 8 Doctor Blas Garay Km 423,AL LADO DE LA IGLESIA SANTA ROSA,Santa Rosa Del Aguaray,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.820704,-56.51638,SAN PEDRO,SANTA ROSA DEL AGUARAY-1,Municipalidad Santa Rosa del Aguaray
+FENIX MOTOREPUESTOS Y EQUIPAMIENTOS,Ruta Nacional Py08 Dr Blas Garay,ESQUINA CALLE 111,Santa Rosa Del Aguaray,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.822835,-56.517841,SAN PEDRO,SANTA ROSA DEL AGUARAY-1,Municipalidad Santa Rosa del Aguaray
+GAP BEER CHOP,Ruta Nº 8 Dr Blas Garay,,Santa Rosa Del Aguaray,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-18:00,07:00-18:00,07:00-18:00,-23.827176,-56.518485,SAN PEDRO,SANTA ROSA DEL AGUARAY-1,Municipalidad Santa Rosa del Aguaray
+GATO INSTALACIONES,Calle Sin Nombre,INGRESANDO 50 METROS DESDE TTL TRANSPORT,Santa Rosa Del Aguaray,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.823332,-56.518973,SAN PEDRO,SANTA ROSA DEL AGUARAY-1,Municipalidad Santa Rosa del Aguaray
+GIMENEZ NAVARRO JESSICA ADRIANA,Ruta 8 Dr Blas Garay Km 327,A 100 METROS DE LA FERRETERIA SAN PEDRO,Santa Rosa Del Aguaray,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.811654,-56.504594,SAN PEDRO,SANTA ROSA DEL AGUARAY-1,Municipalidad Santa Rosa del Aguaray
+HD SERVICIOS CONTABLES,Ruta 11 Juana Maria De Lara,CASI RUTA 3 GRAL. AQUINO,Sta Rosa Del Aguaray,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.827642,-56.517982,SAN PEDRO,SANTA ROSA DEL AGUARAY-1,Municipalidad Santa Rosa del Aguaray
+HG COMERCIAL,Ruta 11 Juana Maria De Lara A 100 Metros,DE LA IGLESIA MOVIMIENTO MISIONERO,Santa Rosa Del Aguaray,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.830397,-56.42819,SAN PEDRO,SANTA ROSA DEL AGUARAY-1,Municipalidad Santa Rosa del Aguaray
+INVERFIN SANTA ROSA DEL AGUARAY,Ruta Iii Km.324,,Santa Rosa Del Aguaray,SAN PEDRO,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,07:00-18:00,07:00-18:00,Cerrado,-23.829403,-56.518715,SAN PEDRO,SANTA ROSA DEL AGUARAY-1,Municipalidad Santa Rosa del Aguaray
+L Y G COMERCIAL,Calle San Isidro,A 688 M DE LA ESCUELA SAN ISIDRO,Santa Rosa Del Aguaray,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.852689,-56.298021,SAN PEDRO,SANTA ROSA DEL AGUARAY-1,Municipalidad Santa Rosa del Aguaray
+MARYCELL,Ruta Py 08 Dr Blas Garay Km 322,CASI RUTA PY 11,Santa Rosa Del Aguaray,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.828808,-56.519043,SAN PEDRO,SANTA ROSA DEL AGUARAY-1,Municipalidad Santa Rosa del Aguaray
+MINIMARKET CELY,Ruta Nro 8 Dr Blas Garay,KM 326,Santa Rosa Del Aguaray,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 981123139,08:00-18:00,08:00-18:00,Cerrado,-23.814817,-56.508072,SAN PEDRO,SANTA ROSA DEL AGUARAY-1,Municipalidad Santa Rosa del Aguaray
+NOVEDADES BEA,Ruta Py08,ESQUINA CALLE SIN NOMBRE,Santa Rosa Del Aguaray,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.779283,-56.499009,SAN PEDRO,SANTA ROSA DEL AGUARAY-1,Municipalidad Santa Rosa del Aguaray
+PELOZO SARTORIO MOISES,Ruta 11 Juana Maria De Lara Km 130,CASI CALLE 129,Santa Rosa Del Aguaray,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.824704,-56.503192,SAN PEDRO,SANTA ROSA DEL AGUARAY-1,Municipalidad Santa Rosa del Aguaray
+SAN ROQUE CELL,Ruta Nro 8 Blas Garay Km 327,A 200 METROS DE PUMA ENERGY,Santa Rosa Del Aguaray,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.807589,-56.50495,SAN PEDRO,SANTA ROSA DEL AGUARAY-1,Municipalidad Santa Rosa del Aguaray
+SANTA ROSA ABICELL CELULARES,Dr. Candia C/ Primeros Concejales,,Santa Rosa Del Aguaray,SAN PEDRO,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,07:00-17:00,07:00-17:00,Cerrado,-23.828795,-56.520015,SAN PEDRO,SANTA ROSA DEL AGUARAY-1,Municipalidad Santa Rosa del Aguaray
+SANTA ROSA PAGOS FACIL 2H,Ruta 8 Dr Blas Garay Km 326,,Santa Rosa Del Aguaray,SAN PEDRO,NUESTRA SENORA DE LA ASUNCION,(+595) 2891000,07:00-18:00,07:00-18:00,Cerrado,-23.810589,-56.505652,SAN PEDRO,SANTA ROSA DEL AGUARAY-1,Municipalidad Santa Rosa del Aguaray
+STA ROSA NOVAIMPERIO,Py08 Y Py11,CRUCE SANTA ROSA,Santa Rosa Del Aguaray,SAN PEDRO,NUESTRA SENORA DE LA ASUNCION,(+595) 021-2891000,07:00-18:00,07:00-18:00,Cerrado,-23.827885,-56.518602,SAN PEDRO,SANTA ROSA DEL AGUARAY-1,Municipalidad Santa Rosa del Aguaray
+UENO X SANTA ROSA DEL AGUARAY,Ruta Gral. Aquino C Prof. Pedro Gonzalez,,Santa Rosa Del Aguaray,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,00:00-23:59,00:00-23:59,00:00-23:59,-23.830326,-56.51677,SAN PEDRO,SANTA ROSA DEL AGUARAY-1,Municipalidad Santa Rosa del Aguaray
+VARIEDADES STORE,Avenida Santa Barbara,A 54 M TALLER Y LAVADERO SANTY,Santa Rosa Del Aguaray,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.841225,-56.281284,SAN PEDRO,SANTA ROSA DEL AGUARAY-1,Municipalidad Santa Rosa del Aguaray
+COMERCIAL ARACELI,Calle Sin Nombre,800 METROS DE LA ESCUELA ASENT JAGUARETE,Santa Rosa Del Aguaray,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.777582,-56.030154,SAN PEDRO,SANTA ROSA DEL AGUARAY-2,Municipalidad de Santa Rosa
+COMERCIAL AVALOS,Calle Nucleo 5 162 Asent Felipe Osorio,FRENTE A VAZQUEZ CONSTRUCCIONES,Santa Rosa,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.793223,-56.082257,SAN PEDRO,SANTA ROSA DEL AGUARAY-2,Municipalidad de Santa Rosa
+DESPENSA MELI,Ruta Py 11 Km 89 Maria Auxiliadora,,Santa Rosa Del Aguaray,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-20:00,07:00-20:00,07:00-20:00,-23.793299,-56.083476,SAN PEDRO,SANTA ROSA DEL AGUARAY-2,Municipalidad de Santa Rosa
+DESPENSA Y CARNICERIA HILDA,Ruta 11 Juana M. De Lara Km 50,,Santa Rosa Del Aguaray,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 0981123139,07:00-20:00,07:00-20:00,07:00-20:00,-23.810353,-56.062042,SAN PEDRO,SANTA ROSA DEL AGUARAY-2,Municipalidad de Santa Rosa
+JORDAM CELL,Santa Rosa Del Aguaray,SANTA ROSA DEL AGUARAY,Santa Rosa Del Aguaray,SAN PEDRO,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-23.63506,-56.025609,SAN PEDRO,SANTA ROSA DEL AGUARAY-2,Municipalidad de Santa Rosa
+BODEGA KIKE JOSU CELL,Ruta Departamental D002 Ex Calle Ypane,CASI AQUIDABAN,Tacuati,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.45384,-56.736683,SAN PEDRO,TACUATÍ-2,Municipalidad de Tacuati
+FARMACIA SAN LUCAS DANIEL,Tacuati Poty 2da Calle,TACUATI,Tacuati,SAN PEDRO,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-23.49725,-56.806658,SAN PEDRO,TACUATÍ-2,Municipalidad de Tacuati
+FOTOCOPIADORA AMPARITO,Calle Amambay,ENTRE MCAL ESTIGARRIBIA Y AQUIDABAN,Tacuati,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.454474,-56.735535,SAN PEDRO,TACUATÍ-2,Municipalidad de Tacuati
+Fronteras Comercial,Cruce Tacuati 892,,Tacuati,San Pedro,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-23.467817,-56.488611,SAN PEDRO,TACUATÍ-2,Municipalidad de Tacuati
+H Y M EMPRENDIMIENTOS,Calle Sin Nombre,A 109 METROS DE LA RUTA D002,Tacuati,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.463397,-56.739221,SAN PEDRO,TACUATÍ-2,Municipalidad de Tacuati
+RODRIGUEZ BURGOS RIGOBERTO,Calle Sin Nombre,A 400 METROS DE LA RUTA NACIONAL PY22,Tacuati,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-23.698671,-56.887816,SAN PEDRO,TACUATÍ-2,Municipalidad de Tacuati
+ROPERIA ADRI,Ypane,SAN PEDRO,Tacuati,SAN PEDRO,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-23.66691,-56.62132,SAN PEDRO,TACUATÍ-2,Municipalidad de Tacuati
+BODEGA LA PREVIA,Defensores Del Chaco,,San Juan Del Paraná,ITAPUA,FINANCIERA EL COMERCIO SAECA,(+595) 981-123139,07:00-18:00,07:00-18:00,Cerrado,-24.479724,-56.086355,SAN PEDRO,YRYBUCUA,Oficina de tekopora de Yrybucua
+COMERCIAL ELIE,Defensores Del Chaco,CASI SAN ISIDRO,Yrybucua,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.479557,-56.08382,SAN PEDRO,YRYBUCUA,Oficina de tekopora de Yrybucua
+DARIO CELL,Defensores Del Chaco Y San Roque,,Yrybycua,SAN PEDRO,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,07:00-17:00,07:00-17:00,Cerrado,-24.479658,-56.08284,SAN PEDRO,YRYBUCUA,Oficina de tekopora de Yrybucua
+DESPENSA Y CARNICERIA SAN ISIDRO,Centro,U YARENDA,Yrybucua,SAN PEDRO,TECHNOLOGIES DEVELOPMENT OF PA,(+595) 976157000,08:00-17:00,07:00-12:00,Cerrado,-24.50961,-56.183615,SAN PEDRO,YRYBUCUA,Oficina de tekopora de Yrybucua
+LOPEZ BAEZ DEISY MARIELA,Calle Vya Renda,A 120 MTS DEL CLUB SPORT VY A RENDA,Yrybucua,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.514931,-56.185095,SAN PEDRO,YRYBUCUA,Oficina de tekopora de Yrybucua
+MEDICFARMA,Avda San Roque Gonzalez De Sta Cruz Y,DEFENSORES DEL CHACO,Yrybucua,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 976-252964,07:00-18:00,07:00-18:00,Cerrado,-24.480101,-56.083608,SAN PEDRO,YRYBUCUA,Oficina de tekopora de Yrybucua
+NOVEDADES LAS GEMELAS,Ruta Nacional 03 Gral. Aquino,,Yrybucua,SAN PEDRO,FINANCIERA EL COMERCIO SAECA,(+595) 973-883045,08:00-18:00,08:00-18:00,Cerrado,-24.52303,-56.050618,SAN PEDRO,YRYBUCUA,Oficina de tekopora de Yrybucua
+PARRA ORUE PRICILIANO,Calle Sin Nombre,A 77 M DE LA HACIENDA FELICIDAD SALVAD,Yrybucua,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.441276,-56.163357,SAN PEDRO,YRYBUCUA,Oficina de tekopora de Yrybucua
+SAN PEDRO YRYBYCUA - NOVEDADES ROBINSON,San Roque Gonzalez Y Mayor Otano,,Yrybycua,SAN PEDRO,NUESTRA SENORA DE LA ASUNCION,(+595) 21-2891000,07:00-18:00,07:00-18:00,07:00-18:00,-24.480574,-56.082781,SAN PEDRO,YRYBUCUA,Oficina de tekopora de Yrybucua
+TELEFONIA VICTOR II,San Roque Gonzalez De Santacruz,CASI MAYOR OTAÑO,Yrybucua,SAN PEDRO,NETEL INTERNACIONAL SA,(+595) 4195000,07:00-23:00,07:00-23:00,07:00-23:00,-24.481117,-56.082874,SAN PEDRO,YRYBUCUA,Oficina de tekopora de Yrybucua

@@ -1,40 +1,40 @@
-Codigo,Letras,Local_entrega,Distrito,Departamento,Tecnicos,Participantes,Latitud,Longitud
-A,"A, C",Credito Agricola de Cruce Itakyry,Hernandarias / Mbaracayu,Alto Paraná,Jose Torres + Juan Carlos Cristaldo,35,-25.094666,-54.958805
-B,B,Local de Ministerio de Agricultura de Itakyry,Itakyry,Alto Paraná,Jose Torres + Juan Carlos Cristaldo + Apoyo 4,171,-24.98586,-55.15774
+﻿Codigo,Letras,Local_entrega,Distrito,Departamento,Tecnicos,Participantes,Latitud,Longitud
+A,"A, C",Credito Agricola de Cruce Itakyry,Hernandarias / Mbaracayú,Alto Paraná,Juan Carlos Cristaldo,35,-25.094666,-54.958805
+B,B,Local de Ministerio de Agricultura de Itakyry,Itakyry,Alto Paraná,José Torres + Apoyo 4,171,-24.98586,-55.15774
 D,D,Salón Multiuso Juan Eulogio Estigarribia,Dr. J. Eulogio Estigarribia,Caaguazú,Gricelda + Norma Sosa,59,-25.373329,-55.701914
 E,E,Polideportivo Cristo Rey Nueva Toledo,Nueva Toledo,Caaguazú,Gricelda,1,-24.971183,-55.623436
 F,F,Municipalidad Raúl Arsenio Oviedo,Raúl Arsenio Oviedo,Caaguazú,Gricelda + Norma Sosa,42,-25.195642,-55.606173
-G,G,ALAT Repatriacion Agencia Local De Asistencia Tecnica,Repatriacion,Caaguazú,Rita Lugo,18,-25.538173,-55.990696
-H,H,Tinglado Municipal San Joaquin Piri Poty,San Joaquin,Caaguazú,Bercelio Candia + Diego Benitez,110,-25.039853,-56.062373
-I,I,Municipalidad de Yhú.,Yhú,Caaguazú,Bercelio Candia + Diego Benitez,76,-25.054138,-55.917533
-J,J,La casa de la cultura,Abai,Caazapá,Mirna Ovelar + Rocio Amarilla,124,-26.04473,-55.945647
-K,K,Centro Comercial y Cultural de Tava'i,Tavaí,Caazapá,Guido Mendez + Rodolfo Ruiz,91,-26.177059,-55.496157
-L,L,Municipalidad de Maracana,Maracana,Canindeyú,Isidro,63,-24.188592,-56.085437
-M,M,Centro Comunitario Fortuna,Villa Curuguaty,Canindeyú,Elizabet + Federico + Victor Adams,198,-24.418486,-55.721399
+G,G,ALAT Repatriacion Agencia Local De Asistencia Tecnica,Repatriación,Caaguazú,Rita Lugo,18,-25.538173,-55.990696
+H,H,Tinglado Municipal San Joaquin Piri Poty,San Joaquín,Caaguazú,Diego Benitez + Bercelio Candia,110,-25.039853,-56.062373
+I,I,Municipalidad de Yhú.,Yhú,Caaguazú,Bercelio Candia,76,-25.054138,-55.917533
+J,J,La casa de la cultura,Abaí,Caazapá,Mirna Ovelar + Rocío Amarilla,124,-26.04473,-55.945647
+K,K,Centro Comercial y Cultural de Tava'i,Tavaí,Caazapá,Rodolfo Ruiz,91,-26.177059,-55.496157
+L,L,Municipalidad de Maracana,Maracaná,Canindeyú,Isidro,63,-24.188592,-56.085437
+M,M,Centro Comunitario Fortuna,Villa Curuguaty,Canindeyú,Elizabet + Federico,198,-24.418486,-55.721399
 N,N,Municipalidad de Curuguaty,Villa Curuguaty,Canindeyú,Victor Adams + Apoyo 3,99,-24.471451,-55.69498
 O,O,Municipalidad De Villa Ygatimi- Tinglado Municipal,Villa Ygatimí,Canindeyú,Pablo + Apoyo 1,315,-24.120135,-55.641181
 P,P,Asociación de productores APAPY Yasy Cañy,Yasy Cañy,Canindeyú,Francisco Olmedo + Isidro,118,-24.531933,-55.890507
-Q,Q,Oficina distrital tekopora,Yby Pyta,Canindeyú,Francisco Olmedo + Apoyo 3,79,-24.291555,-55.274567
-R,R,Municipalidad de Ypejhu,Ypejhú,Canindeyú,Gregorio + Apoyo 2 + Pablo,124,-23.887665,-55.439358
+Q,Q,Oficina distrital tekopora,Yby Pytá,Canindeyú,Francisco Olmedo + Apoyo 3,79,-24.291555,-55.274567
+R,R,Municipalidad de Ypejhu,Ypejhú,Canindeyú,Gregorio + Apoyo 2,124,-23.887665,-55.439358
 S,S,Salón municipal de Arroyito,Arroyito,Concepción,Daniel,28,-23.174621,-56.778458
-T,T,Municipalidad de Azote´y,Azotey,Concepción,Daniel + Roque,69,-23.318534,-56.488551
+T,T,Municipalidad de Azote´y,Azotey,Concepción,Roque + Daniel,69,-23.318534,-56.488551
 U,U,Secretaria de la Gobernación del distrito de Horqueta,Horqueta,Concepción,Roque,11,-23.353631,-57.052184
 V,V,Casa del segundo Cacique Victor Fernandez,Paso Barreto,Concepción,Daniel + Roque,21,-22.871008,-56.854209
-W,W,Municipalidad De Carayaó,Carayao,Caaguazú,Diego Benitez,31,-25.195189,-56.399831
+W,W,Municipalidad De Carayaó,Carayaó,Caaguazú,Diego Benitez,31,-25.195189,-56.399831
 X,X,Terminal de Omnibus de Paso Yobai,Paso Yobai,Guairá,Cesar Matias + Duilio,52,-25.723115,-56.002515
-Y,Y,Municipalidad De Alto Vera,Alto Vera,Itapúa,Guido Mendez + Rodolfo Ruiz,48,-26.75227,-55.765571
+Y,Y,Municipalidad De Alto Vera,Alto Verá,Itapúa,Guido Mendez,48,-26.75227,-55.765571
 Z,Z,Asociacion de mujeres Ara poty,Capiibary,San Pedro,Federico,72,-24.626151,-56.028417
 AA,AA,Local del INDERT,Capiibary,San Pedro,Elizabet + Emanuel,115,-24.725437,-56.01723
-AB,AB,Municipalidad De Choré,Chore,San Pedro,Leticia + Sergio Garcete,46,-24.185413,-56.579766
-AC,AC,Municipalidad Cruce Liberacion,Cruce Liberacion,San Pedro,Leticia,15,-24.206276,-56.433284
-AD,AD,Tinglado Multiuso Naranjito,General Francisco Isidoro Resquín,San Pedro,Fabio + Sergio Garcete,71,-24.005863,-56.290695
+AB,AB,Municipalidad De Choré,Choré,San Pedro,Sergio Garcete,46,-24.185413,-56.579766
+AC,AC,Municipalidad Cruce Liberacion,Liberación,San Pedro,Leticia,15,-24.206276,-56.433284
+AD,AD,Tinglado Multiuso Naranjito,General Francisco Isidoro Resquín,San Pedro,Fabio,71,-24.005863,-56.290695
 AE,AE,Municipalidad de General Resquin,General Francisco Isidoro Resquín,San Pedro,Fabio,23,-24.063477,-56.452585
-AF,AF,Ministerio de Agricultura y Ganaderia,Guayaibi,San Pedro,Leticia + Ramón González,96,-24.533928,-56.404121
+AF,AF,Ministerio de Agricultura y Ganaderia,Guayaibí,San Pedro,Leticia + Ramón González,96,-24.533928,-56.404121
 AG,AG,Municipalidad de Lima,Lima,San Pedro,Fabio,28,-23.880204,-56.484266
 AH,AH,Municipalidad de San Pablo,San Pablo Kokuere,San Pedro,Rita Lugo,19,-24.103709,-56.863971
 AI,AI,Polideportivo Municipal-San vicente pancholo,San Vicente Pancholo,San Pedro,Victor Adams,15,-24.007521,-56.135688
-AJ,AJ,Municipalidad Santa Rosa del Aguaray,Santa Rosa Del Aguaray,San Pedro,Fabio,53,-23.830115,-56.522625
-AK,AK,Municipalidad de Santa Rosa,Santa Rosa Del Aguaray,San Pedro,Fabio,19,-23.830115,-56.522625
-AL,AL,Comunidad indigena Yvamindy,Tacuati,San Pedro,Daniel,32,-23.482,-56.28943
-AM,AM,Municipalidad de Tacuati,Tacuati,San Pedro,Roque,18,-23.455018,-56.737171
-AN,AN,Oficina de tekopora de Yrybucua,Yrybucua,San Pedro,Federico + Emanuel,120,-24.479278,-56.0875
+AJ,AJ,Municipalidad Santa Rosa del Aguaray,Santa Rosa del Aguaray,San Pedro,Fabio,53,-23.830115,-56.522625
+AK,AK,Municipalidad de Santa Rosa,Santa Rosa del Aguaray,San Pedro,Fabio,19,-23.830115,-56.522625
+AL,AL,Comunidad indigena Yvamindy,Tacuatí,San Pedro,Daniel,32,-23.482,-56.28943
+AM,AM,Municipalidad de Tacuati,Tacuatí,San Pedro,Roque,18,-23.455018,-56.737171
+AN,AN,Oficina de tekopora de Yrybucua,Yrybucuá,San Pedro,Federico + Emanuel,120,-24.479278,-56.0875
